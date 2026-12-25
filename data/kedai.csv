@@ -1,0 +1,1435 @@
+id,tanggal,jam,cabang,produk,kategori,jumlah,harga,bayar
+2026,14/11/2026,12,Kaliurang,Kopi Susu,Kopi,1.0,18000,Kartu
+1706,31/10/2026,11,Seturan,Americano,Kopi,1.0,15000,Tunai
+1712,31/10/2026,17,Seturan,Matcha,Non-kopi,2.0,25000,QRIS
+2371,29/11/2026,9,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+1316,15/10/2026,12,UGM,Kopi Susu,Kopi,,18000,QRIS
+1138,06/10/2026,14,Seturan,Americano,Kopi,2.0,15000,
+1797,04/11/2026,18,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1286,13/10/2026,8,UGM,Americano,Kopi,1.0,15000,Tunai
+1576,25/10/2026,18,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2239,24/11/2026,21,UGM,Kopi Susu,Kopi,2.0,18000,Kartu
+2101,17/11/2026,11,Kaliurang,Kopi Susu,Kopi,4.0,18000,QRIS
+2078,16/11/2026,10,Kaliurang,Americano,Kopi,2.0,15000,Tunai
+2290,26/11/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2254,25/11/2026,16,ugm,Latte,Kopi,1.0,Rp24.000,QRIS
+2403,30/11/2026,18,Seturan,Americano,Kopi,1.0,15000,Kartu
+2398,30/11/2026,10,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1458,21/10/2026,17,UGM,Americano,Kopi,2.0,Rp15.000,QRIS
+1696,30/10/2026,9,Seturan,Americano,Kopi,4.0,15000,Kartu
+1259,12/10/2026,20,UGM,Kopi Susu,Kopi,4.0,Rp18.000,Tunai
+2302,26/11/2026,17,kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1102,04/10/2026,13,Kaliurang,Croissant,Makanan,2.0,22000,QRIS
+1931,10/11/2026,20,UGM,Croissant,Makanan,,22000,QRIS
+1811,05/11/2026,8,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+1789,04/11/2026,12,UGM,Latte,Kopi,3.0,Rp24.000,QRIS
+1478,21/10/2026,9,Kaliurang,Latte,Kopi,2.0,24000,Kartu
+1983,12/11/2026,7,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1143,06/10/2026,18,Seturan ,Latte,Kopi,1.0,24000,QRIS
+2098,17/11/2026,11,Kaliurang,Latte,Kopi,1.0,Rp24.000,Kartu
+1269,12/10/2026,7,Seturan ,Croissant,Makanan,1.0,22000,QRIS
+2372,29/11/2026,11,seturan,Latte,Kopi,1.0,24000,QRIS
+1583,26/10/2026,19,UGM,Roti Bakar,Makanan,2.0,16000,QRIS
+2231,24/11/2026,11,UGM,Latte,Kopi,1.0,24000,QRIS
+1764,02/11/2026,9,Kaliurang,Americano,Kopi,4.0,15000,QRIS
+2149,20/11/2026,10,UGM,Croissant,Makanan,1.0,Rp22.000,Tunai
+1956,11/11/2026,13,Seturan,Croissant,Makanan,2.0,22000,Tunai
+1874,08/11/2026,8,Seturan,Croissant,Makanan,2.0,22000,QRIS
+1288,13/10/2026,8,Seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+1273,12/10/2026,9,Kaliurang,Latte,Kopi,1.0,Rp24.000,Tunai
+1370,17/10/2026,21,KALIURANG,Roti Bakar,Makanan,1.0,16000,Kartu
+1554,25/10/2026,19,UGM,Latte,Kopi,1.0,Rp24.000,QRIS
+1168,07/10/2026,12,Kaliurang,Americano,Kopi,2.0,15000,QRIS
+1015,01/10/2026,19,Seturan,Matcha,Non-kopi,1.0,25000,Tunai
+1371,17/10/2026,14,kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1892,08/11/2026,10,Kaliurang,Croissant,Makanan,1.0,Rp22.000,Tunai
+2340,28/11/2026,8,Seturan,Latte,Kopi,1.0,Rp24.000,QRIS
+1705,31/10/2026,14,Seturan,Kopi Susu,Kopi,2.0,Rp18.000,QRIS
+1473,21/10/2026,12,Seturan ,Matcha,Non-kopi,,25000,QRIS
+2067,16/11/2026,7,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1072,03/10/2026,9,Kaliurang,Croissant,Makanan,1.0,22000,Tunai
+2328,27/11/2026,13,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1981,12/11/2026,9,Seturan,Latte,Kopi,2.0,24000,QRIS
+2233,24/11/2026,9,UGM,Croissant,Makanan,4.0,22000,QRIS
+1070,03/10/2026,19,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1059,03/10/2026,14,Seturan,Matcha,Non-kopi,3.0,25000,QRIS
+1357,17/10/2026,13,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+2351,28/11/2026,12,Kaliurang,Matcha,Non-kopi,1.0,25000,Tunai
+1923,10/11/2026,8,UGM,Croissant,Makanan,1.0,Rp22.000,Tunai
+1827,06/11/2026,17,ugm,Kopi Susu,Kopi,1.0,18000,QRIS
+2301,26/11/2026,9,kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1257,12/10/2026,19,UGM,Americano,Kopi,1.0,15000,Kartu
+2137,19/11/2026,17,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1069,03/10/2026,17,kaliurang,Americano,Kopi,1.0,15000,Kartu
+1601,27/10/2026,10,UGM,Americano,Kopi,4.0,15000,Tunai
+2079,16/11/2026,15,kaliurang,Croissant,Makanan,1.0,22000,Kartu
+1644,28/10/2026,21,Seturan,Americano,Kopi,2.0,15000,Tunai
+1628,28/10/2026,9,UGM,Americano,Kopi,1.0,15000,
+1066,03/10/2026,15,Kaliurang,Americano,Kopi,2.0,15000,QRIS
+1324,15/10/2026,8,Kaliurang,Croissant,Makanan,2.0,22000,Tunai
+2325,27/11/2026,15,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1158,07/10/2026,13,UGM,Latte,Kopi,3.0,24000,QRIS
+1144,06/10/2026,14,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+1432,20/10/2026,12,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+2382,29/11/2026,20,Seturan,Kopi Susu,Kopi,3.0,18000,Tunai
+2038,15/11/2026,21,Seturan ,Roti Bakar,Makanan,1.0,Rp16.000,QRIS
+1880,08/11/2026,16,Seturan,Americano,Kopi,1.0,15000,QRIS
+1667,29/10/2026,18,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+1205,09/10/2026,13,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1548,24/10/2026,17,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+2085,17/11/2026,9,ugm,Latte,Kopi,1.0,24000,QRIS
+1685,30/10/2026,19,UGM,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+2062,16/11/2026,18,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1513,23/10/2026,15,UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1780,03/11/2026,21,Seturan,Kopi Susu,Kopi,2.0,18000,Tunai
+2243,24/11/2026,11,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+2339,28/11/2026,19,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1966,12/11/2026,20,UGM,Kopi Susu,Kopi,1.0,Rp18.000,
+1419,20/10/2026,11,UGM,Latte,Kopi,4.0,24000,Tunai
+2175,21/11/2026,11,Seturan,Americano,Kopi,1.0,15000,QRIS
+2153,20/11/2026,15,UGM,Latte,Kopi,2.0,24000,Kartu
+2059,16/11/2026,14,UGM,Croissant,Makanan,1.0,22000,QRIS
+2212,23/11/2026,14,UGM,Roti Bakar,Makanan,2.0,16000,QRIS
+2066,16/11/2026,9,UGM,Croissant,Makanan,1.0,22000,QRIS
+1336,16/10/2026,7,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+2219,23/11/2026,20,seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1663,29/10/2026,8,UGM,Matcha,Non-kopi,1.0,25000,Tunai
+1742,01/11/2026,8,KALIURANG,Kopi Susu,Kopi,1.0,18000,Tunai
+2326,27/11/2026,10,seturan,Latte,Kopi,1.0,24000,QRIS
+1146,06/10/2026,8,KALIURANG,Croissant,Makanan,1.0,22000,
+1399,18/10/2026,14,Kaliurang,Matcha,Non-kopi,2.0,25000,QRIS
+2162,20/11/2026,7,Kaliurang,Americano,Kopi,2.0,Rp15.000,Kartu
+2361,29/11/2026,11,UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+2167,21/11/2026,17,seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1733,01/11/2026,17,Seturan,Roti Bakar,Makanan,3.0,16000,QRIS
+2045,15/11/2026,17,Seturan,Matcha,Non-kopi,1.0,25000,Tunai
+1735,01/11/2026,21,Seturan ,Kopi Susu,Kopi,1.0,18000,QRIS
+1558,25/10/2026,9,UGM,Latte,Kopi,1.0,24000,QRIS
+1730,01/11/2026,10,Seturan,Latte,Kopi,1.0,24000,Tunai
+1046,02/10/2026,16,Kaliurang,Kopi Susu,Kopi,2.0,18000,Tunai
+1200,09/10/2026,8,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+2164,21/11/2026,18,ugm,Latte,Kopi,2.0,24000,QRIS
+2090,17/11/2026,13,UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+1463,21/10/2026,14,UGM,Matcha,Non-kopi,2.0,25000,Tunai
+1189,08/10/2026,21,Seturan,Latte,Kopi,1.0,24000,QRIS
+1184,08/10/2026,7,Seturan,Croissant,Makanan,,22000,Tunai
+2080,17/11/2026,18,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+1530,24/10/2026,8,Seturan,Latte,Kopi,1.0,24000,QRIS
+2135,19/11/2026,16,Kaliurang,Latte,Kopi,1.0,24000,QRIS
+2285,26/11/2026,16,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1820,05/11/2026,10,Kaliurang,Kopi Susu,Kopi,,18000,Tunai
+2065,16/11/2026,10,UGM,Latte,Kopi,1.0,24000,QRIS
+1334,16/10/2026,20,UGM,Kopi Susu,Kopi,1.0,18000,
+1557,25/10/2026,20,UGM,Roti Bakar,Makanan,2.0,16000,
+1213,10/10/2026,18,UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+1982,12/11/2026,20,kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1505,23/10/2026,17,ugm,Latte,Kopi,1.0,24000,QRIS
+2400,30/11/2026,10,Seturan,Latte,Kopi,1.0,24000,QRIS
+1495,22/10/2026,16,Seturan,Americano,Kopi,1.0,Rp15.000,QRIS
+1664,29/10/2026,11,UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+1908,09/11/2026,18,UGM,Croissant,Makanan,1.0,22000,QRIS
+1652,28/10/2026,20,Kaliurang,Americano,Kopi,1.0,15000,Tunai
+1758,02/11/2026,8,Seturan,Americano,Kopi,1.0,15000,QRIS
+1018,01/10/2026,16,Seturan,Latte,Kopi,1.0,24000,QRIS
+1485,22/10/2026,15,UGM,Latte,Kopi,3.0,Rp24.000,Tunai
+1333,16/10/2026,10,UGM,Latte,Kopi,1.0,24000,Kartu
+2040,15/11/2026,19,Seturan,Kopi Susu,Kopi,3.0,Rp18.000,QRIS
+1970,12/11/2026,13,UGM,Americano,Kopi,1.0,15000,Tunai
+1917,09/11/2026,11,Seturan ,Latte,Kopi,1.0,24000,Tunai
+1556,25/10/2026,16, UGM,Americano,Kopi,1.0,Rp15.000,Tunai
+1626,28/10/2026,19, UGM,Latte,Kopi,2.0,24000,QRIS
+2035,15/11/2026,7, UGM,Kopi Susu,Kopi,1.0,18000,Kartu
+1368,17/10/2026,12,Kaliurang,Matcha,Non-kopi,2.0,25000,QRIS
+1550,24/10/2026,9,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1978,12/11/2026,21,Seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+1545,24/10/2026,19,Kaliurang,Americano,Kopi,1.0,15000,
+1720,01/11/2026,17,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+2259,25/11/2026,21,UGM,Kopi Susu,Kopi,1.0,18000,Kartu
+1862,08/11/2026,19,UGM,Croissant,Makanan,1.0,22000,QRIS
+1918,09/11/2026,18,Seturan,Americano,Kopi,1.0,15000,
+1739,01/11/2026,10,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1281,13/10/2026,9,UGM,Croissant,Makanan,2.0,22000,Tunai
+1452,21/10/2026,21, UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+2083,17/11/2026,13,ugm,Kopi Susu,Kopi,3.0,Rp18.000,QRIS
+1242,11/10/2026,20,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1356,17/10/2026,9,Seturan,Kopi Susu,Kopi,4.0,18000,
+1094,04/10/2026,18,Seturan ,Americano,Kopi,1.0,15000,Tunai
+2224,23/11/2026,21,Kaliurang,Matcha,Non-kopi,1.0,25000,Kartu
+1774,03/11/2026,18,UGM,Latte,Kopi,1.0,24000,QRIS
+1660,29/10/2026,13,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+2000,13/11/2026,8,Seturan,Croissant,Makanan,4.0,22000,Tunai
+2097,17/11/2026,8,Kaliurang,Croissant,Makanan,1.0,22000,
+1882,08/11/2026,10,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1858,07/11/2026,15,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2235,24/11/2026,9,UGM,Latte,Kopi,1.0,24000,QRIS
+2202,23/11/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1449,20/10/2026,21,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1437,20/10/2026,9,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+1569,25/10/2026,10,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1231,10/10/2026,12,Kaliurang,Latte,Kopi,1.0,24000,Kartu
+1412,19/10/2026,8,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1182,08/10/2026,7,Seturan,Croissant,Makanan,1.0,22000,
+1308,14/10/2026,12,seturan,Americano,Kopi,1.0,15000,Tunai
+1482,21/10/2026,12,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+2089,17/11/2026,19,UGM,Croissant,Makanan,2.0,Rp22.000,
+2316,27/11/2026,9,UGM,Croissant,Makanan,2.0,Rp22.000,QRIS
+1227,10/10/2026,19,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1888,08/11/2026,7,Kaliurang,Kopi Susu,Kopi,1.0,18000,Kartu
+1598,27/10/2026,9,UGM,Croissant,Makanan,3.0,22000,Kartu
+1504,23/10/2026,13,UGM,Matcha,Non-kopi,1.0,25000,Tunai
+1019,01/10/2026,9,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,
+1802,04/11/2026,16,Kaliurang,Latte,Kopi,2.0,24000,QRIS
+1319,15/10/2026,9,UGM,Croissant,Makanan,1.0,22000,QRIS
+1992,13/11/2026,16,UGM,Americano,Kopi,2.0,15000,QRIS
+1362,17/10/2026,19,Kaliurang,Roti Bakar,Makanan,2.0,16000,Kartu
+1182,08/10/2026,7,Seturan,Croissant,Makanan,1.0,22000,
+2260,25/11/2026,8,ugm,Roti Bakar,Makanan,1.0,16000,
+1355,17/10/2026,9,Seturan,Latte,Kopi,3.0,24000,QRIS
+2215,23/11/2026,14,Seturan,Latte,Kopi,1.0,24000,QRIS
+1910,09/11/2026,11,Seturan,Matcha,Non-kopi,3.0,25000,QRIS
+1762,02/11/2026,16,KALIURANG,Croissant,Makanan,1.0,Rp22.000,Tunai
+2009,13/11/2026,12,kaliurang,Croissant,Makanan,3.0,22000,Tunai
+1691,30/10/2026,11,UGM,Croissant,Makanan,1.0,22000,QRIS
+1887,08/11/2026,19,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1772,03/11/2026,11,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1885,08/11/2026,14,seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+1955,11/11/2026,19,seturan,Latte,Kopi,2.0,24000,Kartu
+1828,06/11/2026,9,ugm,Croissant,Makanan,,22000,
+1418,20/10/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,
+1047,02/10/2026,19,Kaliurang,Croissant,Makanan,1.0,Rp22.000,
+1509,23/10/2026,20,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1676,29/10/2026,14,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1465,21/10/2026,10,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1845,07/11/2026,21,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2265,25/11/2026,17, UGM,Matcha,Non-kopi,1.0,25000,
+1240,11/10/2026,11,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+1350,17/10/2026,21,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1454,21/10/2026,18,UGM,Latte,Kopi,1.0,24000,QRIS
+1022,02/10/2026,16, UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1309,14/10/2026,7,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1795,04/11/2026,18,seturan,Americano,Kopi,2.0,15000,QRIS
+1366,17/10/2026,11,Kaliurang,Americano,Kopi,2.0,15000,QRIS
+1591,26/10/2026,18,Kaliurang,Kopi Susu,Kopi,2.0,Rp18.000,Kartu
+2131,19/11/2026,18,Seturan,Americano,Kopi,2.0,Rp15.000,
+1574,25/10/2026,17,Kaliurang,Croissant,Makanan,1.0,Rp22.000,Tunai
+2247,24/11/2026,9,KALIURANG,Roti Bakar,Makanan,2.0,16000,Tunai
+2170,21/11/2026,7,Seturan,Latte,Kopi,,24000,QRIS
+1926,10/11/2026,12,ugm,Americano,Kopi,,Rp15.000,QRIS
+1071,03/10/2026,9,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1375,18/10/2026,13,ugm,Latte,Kopi,1.0,24000,QRIS
+2282,26/11/2026,13,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+2246,24/11/2026,16,Kaliurang,Latte,Kopi,4.0,24000,QRIS
+1599,27/10/2026,9,UGM,Roti Bakar,Makanan,2.0,16000,Kartu
+1264,12/10/2026,15,Seturan,Latte,Kopi,3.0,24000,Kartu
+1021,01/10/2026,21,Kaliurang,Matcha,Non-kopi,100.0,25000,QRIS
+2210,23/11/2026,11,UGM,Americano,Kopi,3.0,15000,QRIS
+1466,21/10/2026,7,Seturan,Matcha,Non-kopi,2.0,Rp25.000,Tunai
+2355,28/11/2026,18,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+2337,27/11/2026,17,Kaliurang,Americano,Kopi,1.0,15000,Tunai
+2240,24/11/2026,20, UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1991,13/11/2026,8,UGM,Americano,Kopi,1.0,15000,Kartu
+2248,24/11/2026,18,KALIURANG,Croissant,Makanan,2.0,Rp22.000,QRIS
+1287,13/10/2026,21,Seturan,Americano,Kopi,1.0,Rp15.000,Kartu
+1480,21/10/2026,19,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+2183,22/11/2026,11, UGM,Croissant,Makanan,1.0,22000,QRIS
+2015,14/11/2026,11,ugm,Kopi Susu,Kopi,1.0,18000,Tunai
+2063,16/11/2026,10, UGM,Americano,Kopi,1.0,15000,QRIS
+1129,06/10/2026,18,UGM,Latte,Kopi,1.0,24000,Tunai
+1499,22/10/2026,16,Kaliurang,Roti Bakar,Makanan,,16000,QRIS
+1388,18/10/2026,10,Seturan,Latte,Kopi,1.0,24000,Tunai
+1085,04/10/2026,18,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+2134,19/11/2026,9,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1732,01/11/2026,8,Seturan,Croissant,Makanan,1.0,22000,
+1400,19/10/2026,18,UGM,Latte,Kopi,2.0,24000,QRIS
+1916,09/11/2026,19,Seturan,Croissant,Makanan,3.0,22000,QRIS
+1249,11/10/2026,18,Kaliurang,Matcha,Non-kopi,1.0,25000,QRIS
+1906,09/11/2026,16,UGM,Americano,Kopi,2.0,15000,
+2334,27/11/2026,15,kaliurang,Matcha,Non-kopi,2.0,25000,QRIS
+2221,23/11/2026,8,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1198,09/10/2026,17,UGM,Americano,Kopi,1.0,15000,Kartu
+1274,12/10/2026,18,KALIURANG,Kopi Susu,Kopi,1.0,18000,Tunai
+1594,26/10/2026,11,Kaliurang,Kopi Susu,Kopi,3.0,18000,QRIS
+2379,29/11/2026,18,Seturan,Americano,Kopi,2.0,15000,QRIS
+1284,13/10/2026,12, UGM,Americano,Kopi,2.0,15000,Tunai
+1997,13/11/2026,19,UGM,Croissant,Makanan,1.0,22000,Kartu
+1456,21/10/2026,18,ugm,Kopi Susu,Kopi,1.0,18000,QRIS
+1236,11/10/2026,8,UGM,Croissant,Makanan,1.0,22000,Tunai
+1491,22/10/2026,7,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1008,01/10/2026,17,UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1260,12/10/2026,18,UGM,Latte,Kopi,3.0,24000,QRIS
+1749,02/11/2026,16,UGM,Americano,Kopi,2.0,15000,
+1729,01/11/2026,13,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1889,08/11/2026,16,Kaliurang,Latte,Kopi,2.0,24000,
+1817,05/11/2026,13,Kaliurang,Americano,Kopi,1.0,15000,Tunai
+1103,05/10/2026,12,UGM,Latte,Kopi,1.0,24000,QRIS
+2182,22/11/2026,18,UGM,Latte,Kopi,2.0,24000,QRIS
+2306,26/11/2026,15,Kaliurang,Latte,Kopi,1.0,24000,Kartu
+1048,02/10/2026,19,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1279,13/10/2026,9,UGM,Kopi Susu,Kopi,1.0,18000,
+1186,08/10/2026,13,Seturan ,Kopi Susu,Kopi,2.0,18000,QRIS
+1172,08/10/2026,10,UGM,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1312,14/10/2026,13,kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1453,21/10/2026,18,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+2268,25/11/2026,12,Seturan,Kopi Susu,Kopi,1.0,18000,
+1062,03/10/2026,16,Seturan,Kopi Susu,Kopi,2.0,Rp18.000,Tunai
+2305,26/11/2026,9,Kaliurang,Croissant,Makanan,,22000,Tunai
+1038,02/10/2026,20,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1195,09/10/2026,14,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+2223,23/11/2026,17,Kaliurang,Kopi Susu,Kopi,3.0,18000,Kartu
+1581,26/10/2026,12,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2008,13/11/2026,7,Kaliurang,Americano,Kopi,2.0,15000,QRIS
+1471,21/10/2026,21,Seturan,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+1989,13/11/2026,18,ugm,Kopi Susu,Kopi,1.0,18000,QRIS
+2249,24/11/2026,19,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1932,10/11/2026,12,UGM,Latte,Kopi,1.0,24000,Kartu
+1954,11/11/2026,21,Seturan,Kopi Susu,Kopi,3.0,18000,
+2274,25/11/2026,9,Kaliurang,Americano,Kopi,1.0,15000,Tunai
+1987,12/11/2026,17,Kaliurang,Latte,Kopi,1.0,Rp24.000,Tunai
+2179,21/11/2026,13,Kaliurang,Roti Bakar,Makanan,1.0,16000,Tunai
+1477,21/10/2026,9,Kaliurang,Kopi Susu,Kopi,3.0,Rp18.000,QRIS
+2245,24/11/2026,10,Seturan,Croissant,Makanan,3.0,22000,
+2068,16/11/2026,8,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1128,06/10/2026,15,UGM,Croissant,Makanan,,22000,QRIS
+2391,30/11/2026,17,UGM,Latte,Kopi,2.0,24000,Tunai
+1650,28/10/2026,20,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1170,08/10/2026,10,UGM,Americano,Kopi,1.0,15000,QRIS
+1120,05/10/2026,17,Seturan,Matcha,Non-kopi,1.0,25000,Kartu
+1872,08/11/2026,12,seturan,Kopi Susu,Kopi,3.0,18000,Kartu
+1944,11/11/2026,20,UGM,Americano,Kopi,1.0,15000,Kartu
+2095,17/11/2026,7,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1738,01/11/2026,20,Seturan,Americano,Kopi,3.0,15000,QRIS
+1815,05/11/2026,9,Seturan,Croissant,Makanan,1.0,22000,
+1587,26/10/2026,14,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1201,09/10/2026,21,UGM,Roti Bakar,Makanan,3.0,Rp16.000,Tunai
+2329,27/11/2026,21,kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1974,12/11/2026,20,UGM,Americano,Kopi,1.0,15000,
+1147,06/10/2026,9,Kaliurang,Croissant,Makanan,1.0,Rp22.000,QRIS
+1654,28/10/2026,18,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+1364,17/10/2026,17,Kaliurang,Matcha,Non-kopi,1.0,25000,Kartu
+1142,06/10/2026,11,Seturan,Latte,Kopi,2.0,24000,QRIS
+2303,26/11/2026,8,KALIURANG,Croissant,Makanan,4.0,22000,QRIS
+2093,17/11/2026,7,Seturan,Croissant,Makanan,1.0,22000,
+1489,22/10/2026,12,UGM,Roti Bakar,Makanan,3.0,16000,Tunai
+1068,03/10/2026,13,kaliurang,Kopi Susu,Kopi,,18000,QRIS
+2289,26/11/2026,8,UGM,Roti Bakar,Makanan,4.0,16000,QRIS
+2392,30/11/2026,21,UGM,Kopi Susu,Kopi,2.0,Rp18.000,QRIS
+1968,12/11/2026,10,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+2052,15/11/2026,18,Kaliurang,Latte,Kopi,4.0,24000,Tunai
+2198,22/11/2026,20,Kaliurang,Americano,Kopi,2.0,Rp15.000,QRIS
+1016,01/10/2026,20,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1159,07/10/2026,8,Seturan ,Americano,Kopi,100.0,15000,Kartu
+1403,19/10/2026,9,UGM,Latte,Kopi,1.0,24000,QRIS
+1493,22/10/2026,17,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1722,01/11/2026,17,ugm,Croissant,Makanan,4.0,22000,QRIS
+2189,22/11/2026,10,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+1469,21/10/2026,12,Seturan ,Kopi Susu,Kopi,,Rp18.000,Tunai
+1506,23/10/2026,9,UGM,Croissant,Makanan,1.0,22000,QRIS
+2342,28/11/2026,17,Seturan,Latte,Kopi,1.0,24000,Tunai
+2387,29/11/2026,9,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1527,24/10/2026,10,UGM,Croissant,Makanan,2.0,22000,QRIS
+2258,25/11/2026,18,UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1878,08/11/2026,9,Seturan,Americano,Kopi,1.0,15000,QRIS
+2385,29/11/2026,8,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1100,04/10/2026,19,Kaliurang,Latte,Kopi,2.0,Rp24.000,QRIS
+1329,16/10/2026,20,UGM,Latte,Kopi,1.0,24000,QRIS
+1692,30/10/2026,10,UGM,Croissant,Makanan,1.0,Rp22.000,QRIS
+1084,04/10/2026,11,Seturan,Matcha,Non-kopi,,25000,QRIS
+1003,01/10/2026,13,UGM,Latte,Kopi,1.0,24000,Kartu
+1960,12/11/2026,20,UGM,Americano,Kopi,1.0,15000,Tunai
+1766,03/11/2026,10,UGM,Croissant,Makanan,1.0,Rp22.000,QRIS
+1927,10/11/2026,18,ugm,Americano,Kopi,1.0,15000,Kartu
+1950,11/11/2026,17,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1503,22/10/2026,17,Kaliurang,Roti Bakar,Makanan,2.0,16000,
+1216,10/10/2026,20,UGM,Roti Bakar,Makanan,1.0,Rp16.000,
+2186,22/11/2026,14,Seturan ,Latte,Kopi,,24000,QRIS
+1081,04/10/2026,9,UGM,Croissant,Makanan,4.0,22000,QRIS
+1038,02/10/2026,20,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+2345,28/11/2026,19,seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1619,27/10/2026,10,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2191,22/11/2026,9,Seturan,Croissant,Makanan,3.0,22000,Kartu
+1541,24/10/2026,13,Seturan ,Croissant,Makanan,2.0,22000,QRIS
+1183,08/10/2026,18,seturan,Croissant,Makanan,1.0,22000,QRIS
+1406,19/10/2026,21,seturan,Latte,Kopi,1.0,24000,QRIS
+2367,29/11/2026,7,UGM,Kopi Susu,Kopi,1.0,18000,
+1067,03/10/2026,20,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1812,05/11/2026,7,Seturan,Latte,Kopi,1.0,24000,QRIS
+2266,25/11/2026,13,UGM,Kopi Susu,Kopi,3.0,18000,QRIS
+2128,19/11/2026,17,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+2364,29/11/2026,21, UGM,Latte,Kopi,1.0,Rp24.000,QRIS
+2028,14/11/2026,17,Kaliurang,Latte,Kopi,1.0,24000,QRIS
+1173,08/10/2026,21, UGM,Roti Bakar,Makanan,1.0,Rp16.000,QRIS
+2201,23/11/2026,15,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1331,16/10/2026,12,UGM,Croissant,Makanan,1.0,22000,QRIS
+2283,26/11/2026,18,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1857,07/11/2026,19,KALIURANG,Croissant,Makanan,3.0,22000,QRIS
+1602,27/10/2026,17,UGM,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+2276,25/11/2026,15,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+2180,21/11/2026,17,kaliurang,Roti Bakar,Makanan,2.0,16000,QRIS
+1233,10/10/2026,17,KALIURANG,Americano,Kopi,2.0,15000,QRIS
+2217,23/11/2026,13,Seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+1386,18/10/2026,12,Seturan,Matcha,Non-kopi,3.0,Rp25.000,QRIS
+1695,30/10/2026,16,Seturan,Americano,Kopi,1.0,15000,Tunai
+1698,30/10/2026,21,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1796,04/11/2026,10,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1544,24/10/2026,15,Seturan,Matcha,Non-kopi,2.0,Rp25.000,QRIS
+1585,26/10/2026,9,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1769,03/11/2026,7,UGM,Croissant,Makanan,1.0,22000,QRIS
+1271,12/10/2026,16,Seturan,Kopi Susu,Kopi,3.0,Rp18.000,QRIS
+2380,29/11/2026,19,Seturan,Americano,Kopi,1.0,Rp15.000,Tunai
+2072,16/11/2026,8,Seturan ,Americano,Kopi,3.0,Rp15.000,QRIS
+1604,27/10/2026,13,ugm,Americano,Kopi,1.0,Rp15.000,Tunai
+1461,21/10/2026,7,UGM,Croissant,Makanan,2.0,22000,QRIS
+1202,09/10/2026,9,UGM,Croissant,Makanan,2.0,22000,Tunai
+1266,12/10/2026,11,Seturan,Latte,Kopi,1.0,24000,Tunai
+1401,19/10/2026,20,UGM,Americano,Kopi,3.0,Rp15.000,QRIS
+1613,27/10/2026,16,Seturan,Americano,Kopi,1.0,Rp15.000,Tunai
+1904,09/11/2026,19, UGM,Latte,Kopi,2.0,24000,Kartu
+1280,13/10/2026,18,ugm,Roti Bakar,Makanan,,16000,Tunai
+1302,14/10/2026,11,UGM,Latte,Kopi,2.0,Rp24.000,QRIS
+2016,14/11/2026,9,UGM,Croissant,Makanan,1.0,Rp22.000,QRIS
+2060,16/11/2026,8,UGM,Americano,Kopi,3.0,15000,Kartu
+2004,13/11/2026,16,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1130,06/10/2026,13, UGM,Croissant,Makanan,1.0,22000,Tunai
+1241,11/10/2026,8,UGM,Matcha,Non-kopi,3.0,25000,Kartu
+1981,12/11/2026,9,Seturan,Latte,Kopi,2.0,24000,QRIS
+1782,03/11/2026,17,Seturan,Matcha,Non-kopi,3.0,25000,QRIS
+2195,22/11/2026,10,Kaliurang,Kopi Susu,Kopi,2.0,18000,Tunai
+2321,27/11/2026,18,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1497,22/10/2026,10,Seturan,Latte,Kopi,1.0,24000,Tunai
+2148,20/11/2026,9,UGM,Matcha,Non-kopi,2.0,25000,Tunai
+1725,01/11/2026,10,UGM,Croissant,Makanan,1.0,22000,QRIS
+2297,26/11/2026,21,Seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+1127,06/10/2026,18,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1949,11/11/2026,11,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1348,16/10/2026,19,Kaliurang,Kopi Susu,Kopi,1.0,18000,Kartu
+2053,15/11/2026,20,Kaliurang,Croissant,Makanan,2.0,22000,Tunai
+1800,04/11/2026,11,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1542,24/10/2026,10,Seturan,Croissant,Makanan,1.0,22000,
+1894,08/11/2026,11,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1392,18/10/2026,19,kaliurang,Americano,Kopi,2.0,15000,QRIS
+2230,24/11/2026,20,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1117,05/10/2026,17,Seturan,Latte,Kopi,2.0,24000,QRIS
+1105,05/10/2026,18,UGM,Americano,Kopi,1.0,15000,Tunai
+1728,01/11/2026,11,UGM,Latte,Kopi,1.0,24000,QRIS
+1380,18/10/2026,16,UGM,Americano,Kopi,1.0,15000,QRIS
+1659,28/10/2026,9,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+2211,23/11/2026,19,UGM,Kopi Susu,Kopi,2.0,18000,
+2199,22/11/2026,13,Kaliurang,Croissant,Makanan,4.0,22000,Kartu
+1804,04/11/2026,15,kaliurang,Latte,Kopi,3.0,24000,
+1352,17/10/2026,18,Seturan,Americano,Kopi,2.0,15000,Kartu
+1294,13/10/2026,18,Seturan,Latte,Kopi,1.0,24000,QRIS
+1826,06/11/2026,9,UGM,Croissant,Makanan,1.0,22000,QRIS
+1679,29/10/2026,17,Seturan,Croissant,Makanan,,22000,QRIS
+1879,08/11/2026,20,Seturan,Latte,Kopi,1.0,24000,QRIS
+1881,08/11/2026,8,Seturan,Croissant,Makanan,3.0,22000,QRIS
+1092,04/10/2026,13,Seturan,Latte,Kopi,2.0,Rp24.000,Tunai
+1520,23/10/2026,8,Seturan,Americano,Kopi,1.0,15000,Kartu
+1337,16/10/2026,13,UGM,Croissant,Makanan,1.0,22000,QRIS
+1024,02/10/2026,7,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1682,29/10/2026,12,Kaliurang,Kopi Susu,Kopi,3.0,18000,QRIS
+1655,28/10/2026,10,Kaliurang,Croissant,Makanan,,22000,Tunai
+1849,07/11/2026,9,Seturan,Latte,Kopi,1.0,Rp24.000,QRIS
+2206,23/11/2026,18,ugm,Americano,Kopi,1.0,Rp15.000,Tunai
+1091,04/10/2026,18,Seturan ,Matcha,Non-kopi,1.0,25000,Tunai
+1561,25/10/2026,16,UGM,Roti Bakar,Makanan,1.0,16000,Kartu
+1524,24/10/2026,10,UGM,Roti Bakar,Makanan,3.0,16000,QRIS
+2117,18/11/2026,13,KALIURANG,Americano,Kopi,1.0,Rp15.000,Kartu
+1285,13/10/2026,17,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+1110,05/10/2026,8,UGM,Americano,Kopi,1.0,15000,
+1578,26/10/2026,21,UGM,Matcha,Non-kopi,,25000,QRIS
+2147,20/11/2026,7,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+2204,23/11/2026,8,ugm,Croissant,Makanan,2.0,22000,QRIS
+2043,15/11/2026,16,Seturan,Kopi Susu,Kopi,3.0,18000,Tunai
+1408,19/10/2026,17,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+2375,29/11/2026,9,Seturan ,Kopi Susu,Kopi,2.0,18000,QRIS
+2241,24/11/2026,10,Seturan ,Americano,Kopi,1.0,Rp15.000,QRIS
+1533,24/10/2026,18,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1673,29/10/2026,16,seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1945,11/11/2026,19,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1404,19/10/2026,13,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1615,27/10/2026,9,Kaliurang,Latte,Kopi,1.0,Rp24.000,QRIS
+1683,30/10/2026,17,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1546,24/10/2026,9,Kaliurang,Croissant,Makanan,2.0,22000,
+1572,25/10/2026,9,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1543,24/10/2026,17,Seturan ,Roti Bakar,Makanan,2.0,Rp16.000,
+1700,30/10/2026,21,KALIURANG,Kopi Susu,Kopi,2.0,18000,QRIS
+1526,24/10/2026,13,UGM,Latte,Kopi,1.0,24000,QRIS
+1565,25/10/2026,14,Seturan,Americano,Kopi,1.0,15000,Tunai
+1224,10/10/2026,15,Seturan ,Matcha,Non-kopi,2.0,25000,QRIS
+2027,14/11/2026,19,Kaliurang,Matcha,Non-kopi,1.0,25000,Tunai
+1214,10/10/2026,14,UGM,Croissant,Makanan,1.0,22000,QRIS
+1665,29/10/2026,9,UGM,Kopi Susu,Kopi,,18000,QRIS
+1061,03/10/2026,20,Seturan,Croissant,Makanan,2.0,22000,
+1536,24/10/2026,8,Seturan,Croissant,Makanan,1.0,22000,QRIS
+2168,21/11/2026,17,Seturan,Matcha,Non-kopi,2.0,25000,QRIS
+1745,02/11/2026,10,UGM,Matcha,Non-kopi,1.0,25000,
+1078,04/10/2026,18,UGM,Matcha,Non-kopi,2.0,Rp25.000,Tunai
+1580,26/10/2026,13,ugm,Matcha,Non-kopi,1.0,25000,QRIS
+1001,01/10/2026,10,ugm,Croissant,Makanan,2.0,22000,Tunai
+1389,18/10/2026,18,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+2119,18/11/2026,8,KALIURANG,Croissant,Makanan,4.0,22000,QRIS
+1440,20/10/2026,16,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+2056,16/11/2026,17,UGM,Roti Bakar,Makanan,,16000,QRIS
+1843,07/11/2026,14,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2343,28/11/2026,17,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1824,06/11/2026,10,UGM,Croissant,Makanan,2.0,22000,Kartu
+1721,01/11/2026,19,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+2177,21/11/2026,17,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1836,06/11/2026,20,Seturan,Americano,Kopi,1.0,15000,Tunai
+1777,03/11/2026,7,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1625,28/10/2026,13,UGM,Kopi Susu,Kopi,3.0,18000,QRIS
+1964,12/11/2026,17,ugm,Roti Bakar,Makanan,1.0,Rp16.000,Tunai
+1034,02/10/2026,21,UGM,Americano,Kopi,1.0,15000,QRIS
+2397,30/11/2026,21,ugm,Matcha,Non-kopi,2.0,25000,QRIS
+1278,13/10/2026,13,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1998,13/11/2026,18,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2275,25/11/2026,20,Kaliurang,Americano,Kopi,1.0,Rp15.000,QRIS
+1488,22/10/2026,9,UGM,Croissant,Makanan,2.0,22000,Tunai
+1083,04/10/2026,13,Seturan,Americano,Kopi,2.0,15000,Tunai
+1323,15/10/2026,18,Seturan,Croissant,Makanan,2.0,22000,Tunai
+1835,06/11/2026,8,Seturan,Kopi Susu,Kopi,2.0,Rp18.000,Tunai
+1847,07/11/2026,8,seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+1884,08/11/2026,7,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1959,11/11/2026,9,KALIURANG,Roti Bakar,Makanan,2.0,16000,QRIS
+2082,17/11/2026,12,UGM,Croissant,Makanan,1.0,Rp22.000,Kartu
+1702,31/10/2026,16,UGM,Kopi Susu,Kopi,1.0,18000,Kartu
+2094,17/11/2026,17,Seturan,Latte,Kopi,1.0,24000,
+2073,16/11/2026,17,Seturan,Americano,Kopi,2.0,15000,QRIS
+1422,20/10/2026,14,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1808,05/11/2026,9,ugm,Kopi Susu,Kopi,1.0,18000,Tunai
+1420,20/10/2026,14, UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1947,11/11/2026,20,UGM,Kopi Susu,Kopi,2.0,18000,Kartu
+1174,08/10/2026,16,ugm,Matcha,Non-kopi,,25000,QRIS
+1737,01/11/2026,14,Seturan,Latte,Kopi,1.0,24000,QRIS
+2309,27/11/2026,12,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+2103,18/11/2026,12,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1306,14/10/2026,17,UGM,Americano,Kopi,1.0,15000,Kartu
+1948,11/11/2026,9,ugm,Croissant,Makanan,1.0,22000,QRIS
+2368,29/11/2026,21, UGM,Latte,Kopi,1.0,24000,QRIS
+2286,26/11/2026,21,UGM,Kopi Susu,Kopi,3.0,18000,QRIS
+1838,06/11/2026,18,Seturan,Latte,Kopi,3.0,24000,Tunai
+1697,30/10/2026,12,Seturan,Matcha,Non-kopi,2.0,25000,QRIS
+2121,19/11/2026,14,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+1962,12/11/2026,7,UGM,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+2323,27/11/2026,13,Seturan,Latte,Kopi,1.0,24000,Tunai
+2252,24/11/2026,13,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1736,01/11/2026,11,Seturan,Kopi Susu,Kopi,,Rp18.000,Tunai
+2262,25/11/2026,16,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2124,19/11/2026,13, UGM,Croissant,Makanan,2.0,22000,QRIS
+1942,11/11/2026,16,UGM,Matcha,Non-kopi,2.0,25000,Tunai
+1310,14/10/2026,10,Seturan,Croissant,Makanan,2.0,Rp22.000,Tunai
+2037,15/11/2026,17,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1814,05/11/2026,8,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+1282,13/10/2026,19,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1788,04/11/2026,15,ugm,Roti Bakar,Makanan,2.0,Rp16.000,QRIS
+2393,30/11/2026,9,ugm,Roti Bakar,Makanan,1.0,16000,QRIS
+1149,07/10/2026,18,ugm,Americano,Kopi,1.0,15000,QRIS
+1398,18/10/2026,14,Kaliurang,Roti Bakar,Makanan,2.0,16000,QRIS
+1551,24/10/2026,11,KALIURANG,Americano,Kopi,3.0,15000,QRIS
+1328,16/10/2026,17,ugm,Matcha,Non-kopi,2.0,25000,QRIS
+1487,22/10/2026,13,UGM,Matcha,Non-kopi,2.0,25000,Tunai
+2196,22/11/2026,19,KALIURANG,Latte,Kopi,3.0,24000,Tunai
+1523,23/10/2026,13,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1822,06/11/2026,19,UGM,Latte,Kopi,1.0,24000,QRIS
+1552,24/10/2026,19,Kaliurang,Latte,Kopi,1.0,24000,QRIS
+1272,12/10/2026,10,Kaliurang,Matcha,Non-kopi,1.0,25000,Tunai
+2227,23/11/2026,9,Kaliurang,Americano,Kopi,1.0,15000,
+1087,04/10/2026,14,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+1165,07/10/2026,12,Seturan,Matcha,Non-kopi,100.0,25000,QRIS
+2234,24/11/2026,16,UGM,Roti Bakar,Makanan,2.0,Rp16.000,QRIS
+1678,29/10/2026,20,Seturan,Roti Bakar,Makanan,1.0,Rp16.000,Tunai
+1194,09/10/2026,8,UGM,Croissant,Makanan,1.0,Rp22.000,QRIS
+1327,15/10/2026,14,Kaliurang,Americano,Kopi,2.0,15000,QRIS
+1344,16/10/2026,11,Seturan,Kopi Susu,Kopi,1.0,18000,
+1109,05/10/2026,8,UGM,Americano,Kopi,2.0,15000,
+1156,07/10/2026,18,UGM,Americano,Kopi,3.0,Rp15.000,Kartu
+1531,24/10/2026,12,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,Kartu
+2139,19/11/2026,11,Kaliurang,Matcha,Non-kopi,3.0,25000,QRIS
+1376,18/10/2026,19,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1646,28/10/2026,9,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+1933,10/11/2026,9,UGM,Croissant,Makanan,2.0,22000,QRIS
+1481,21/10/2026,19,Kaliurang,Roti Bakar,Makanan,1.0,16000,Tunai
+2229,24/11/2026,15, UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1922,09/11/2026,10,KALIURANG,Matcha,Non-kopi,1.0,25000,Tunai
+2356,29/11/2026,8, UGM,Croissant,Makanan,1.0,22000,Kartu
+2208,23/11/2026,20,UGM,Kopi Susu,Kopi,4.0,18000,Tunai
+1472,21/10/2026,10,Seturan,Roti Bakar,Makanan,1.0,16000,Tunai
+2205,23/11/2026,20,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1017,01/10/2026,9,Seturan ,Roti Bakar,Makanan,1.0,Rp16.000,Kartu
+1958,11/11/2026,9,Kaliurang,Croissant,Makanan,1.0,22000,Tunai
+1609,27/10/2026,20,Seturan,Latte,Kopi,,24000,Kartu
+1076,04/10/2026,11,UGM,Latte,Kopi,1.0,24000,QRIS
+1135,06/10/2026,10,UGM,Croissant,Makanan,1.0,22000,QRIS
+1002,01/10/2026,13,UGM,Americano,Kopi,1.0,15000,QRIS
+1438,20/10/2026,15,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+2256,25/11/2026,9,UGM,Kopi Susu,Kopi,2.0,18000,
+1320,15/10/2026,13,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1929,10/11/2026,9,UGM,Americano,Kopi,2.0,15000,QRIS
+1803,04/11/2026,9,kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1854,07/11/2026,9,Seturan,Croissant,Makanan,1.0,22000,QRIS
+2200,23/11/2026,10, UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+1322,15/10/2026,18,Seturan,Latte,Kopi,1.0,24000,Tunai
+1568,25/10/2026,19,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+1791,04/11/2026,10, UGM,Latte,Kopi,3.0,24000,QRIS
+1252,12/10/2026,8,ugm,Matcha,Non-kopi,1.0,25000,Tunai
+1787,03/11/2026,19,kaliurang,Croissant,Makanan,1.0,22000,QRIS
+2029,15/11/2026,20,ugm,Kopi Susu,Kopi,1.0,18000,Tunai
+2278,25/11/2026,19,Kaliurang,Roti Bakar,Makanan,,16000,Kartu
+1063,03/10/2026,17,Seturan,Americano,Kopi,1.0,15000,QRIS
+2287,26/11/2026,17,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1090,04/10/2026,9,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+2106,18/11/2026,9, UGM,Croissant,Makanan,4.0,22000,QRIS
+2159,20/11/2026,13,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1157,07/10/2026,11,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1442,20/10/2026,13,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+1740,01/11/2026,11,Kaliurang,Latte,Kopi,2.0,24000,QRIS
+1415,20/10/2026,19,UGM,Matcha,Non-kopi,1.0,Rp25.000,Tunai
+1756,02/11/2026,9,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1553,24/10/2026,17,Kaliurang,Latte,Kopi,2.0,24000,QRIS
+1512,23/10/2026,9,UGM,Croissant,Makanan,2.0,22000,Kartu
+1522,23/10/2026,12,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2214,23/11/2026,9,Seturan,Matcha,Non-kopi,1.0,25000,Kartu
+1612,27/10/2026,20,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1620,27/10/2026,19,Kaliurang,Americano,Kopi,1.0,15000,Tunai
+1474,21/10/2026,7,Seturan,Kopi Susu,Kopi,3.0,18000,Tunai
+1941,11/11/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1666,29/10/2026,21,UGM,Croissant,Makanan,3.0,22000,QRIS
+1181,08/10/2026,11,UGM,Americano,Kopi,1.0,15000,Tunai
+2096,17/11/2026,9,kaliurang,Latte,Kopi,2.0,Rp24.000,QRIS
+2184,22/11/2026,18,Seturan,Latte,Kopi,1.0,Rp24.000,QRIS
+2292,26/11/2026,21,Seturan,Latte,Kopi,1.0,24000,QRIS
+1402,19/10/2026,15,UGM,Croissant,Makanan,2.0,22000,Tunai
+2049,15/11/2026,20,Kaliurang,Matcha,Non-kopi,1.0,25000,Tunai
+1346,16/10/2026,13,Seturan,Americano,Kopi,1.0,15000,Kartu
+1607,27/10/2026,21,Seturan,Matcha,Non-kopi,1.0,25000,Tunai
+1251,11/10/2026,20,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1296,13/10/2026,19,Kaliurang,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+1860,07/11/2026,18,Kaliurang,Kopi Susu,Kopi,4.0,18000,Kartu
+2115,18/11/2026,20,Seturan,Americano,Kopi,1.0,Rp15.000,QRIS
+1263,12/10/2026,11,UGM,Matcha,Non-kopi,1.0,25000,Tunai
+1121,05/10/2026,16,Seturan,Americano,Kopi,1.0,15000,QRIS
+2048,15/11/2026,17,kaliurang,Americano,Kopi,1.0,Rp15.000,QRIS
+1641,28/10/2026,16,Seturan,Roti Bakar,Makanan,2.0,Rp16.000,QRIS
+1220,10/10/2026,12,seturan,Roti Bakar,Makanan,1.0,16000,Tunai
+1268,12/10/2026,11,Seturan,Latte,Kopi,1.0,Rp24.000,QRIS
+1369,17/10/2026,14,Kaliurang,Latte,Kopi,1.0,Rp24.000,QRIS
+1193,08/10/2026,13,KALIURANG,Roti Bakar,Makanan,1.0,16000,QRIS
+1291,13/10/2026,9,Seturan,Croissant,Makanan,1.0,Rp22.000,
+1930,10/11/2026,21,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2304,26/11/2026,18,KALIURANG,Matcha,Non-kopi,1.0,25000,QRIS
+2007,13/11/2026,14,seturan,Croissant,Makanan,1.0,22000,Tunai
+1771,03/11/2026,17,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1547,24/10/2026,8,Kaliurang,Croissant,Makanan,3.0,Rp22.000,QRIS
+1075,03/10/2026,9,kaliurang,Croissant,Makanan,4.0,Rp22.000,Kartu
+2154,20/11/2026,13,UGM,Americano,Kopi,1.0,15000,QRIS
+2172,21/11/2026,8,Seturan ,Matcha,Non-kopi,1.0,25000,QRIS
+1253,12/10/2026,9,UGM,Americano,Kopi,1.0,15000,Kartu
+1433,20/10/2026,18,Seturan ,Roti Bakar,Makanan,1.0,Rp16.000,Kartu
+1783,03/11/2026,11,Seturan ,Americano,Kopi,1.0,15000,
+1597,27/10/2026,14,UGM,Latte,Kopi,1.0,24000,Kartu
+2338,28/11/2026,13,UGM,Latte,Kopi,1.0,24000,Tunai
+1012,01/10/2026,16,UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1488,22/10/2026,9,UGM,Croissant,Makanan,2.0,22000,Tunai
+1867,08/11/2026,10,ugm,Kopi Susu,Kopi,1.0,18000,QRIS
+1210,09/10/2026,8,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+2331,27/11/2026,17,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+2055,16/11/2026,13,UGM,Americano,Kopi,1.0,15000,Kartu
+2019,14/11/2026,17,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+1180,08/10/2026,8,UGM,Croissant,Makanan,1.0,22000,Kartu
+1514,23/10/2026,14,UGM,Americano,Kopi,1.0,15000,Kartu
+1313,14/10/2026,13,kaliurang,Americano,Kopi,2.0,15000,Tunai
+1441,20/10/2026,21,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1622,27/10/2026,10,Kaliurang,Roti Bakar,Makanan,1.0,16000,Kartu
+1161,07/10/2026,15,Seturan,Matcha,Non-kopi,2.0,25000,Kartu
+1377,18/10/2026,8,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+1206,09/10/2026,12,Seturan ,Americano,Kopi,3.0,15000,QRIS
+1289,13/10/2026,9,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1057,03/10/2026,18,Seturan,Croissant,Makanan,2.0,22000,QRIS
+1385,18/10/2026,19,Seturan,Kopi Susu,Kopi,2.0,18000,Tunai
+1501,22/10/2026,17,kaliurang,Croissant,Makanan,1.0,22000,Kartu
+2169,21/11/2026,16,Seturan,Kopi Susu,Kopi,3.0,18000,Kartu
+1946,11/11/2026,18,ugm,Americano,Kopi,2.0,15000,
+1232,10/10/2026,11,Kaliurang,Americano,Kopi,1.0,15000,Kartu
+2197,22/11/2026,16,KALIURANG,Croissant,Makanan,2.0,22000,Tunai
+2002,13/11/2026,10,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+2141,19/11/2026,17,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1311,14/10/2026,17,Kaliurang,Croissant,Makanan,2.0,22000,Tunai
+1590,26/10/2026,8,seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1238,11/10/2026,14,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+1237,11/10/2026,20,UGM,Croissant,Makanan,1.0,22000,QRIS
+1427,20/10/2026,16,UGM,Latte,Kopi,1.0,24000,QRIS
+1846,07/11/2026,12,UGM,Americano,Kopi,2.0,15000,Kartu
+2273,25/11/2026,10,Seturan,Latte,Kopi,1.0,24000,QRIS
+1582,26/10/2026,19,ugm,Kopi Susu,Kopi,1.0,Rp18.000,Kartu
+2064,16/11/2026,18,UGM,Croissant,Makanan,4.0,Rp22.000,Tunai
+1176,08/10/2026,11,UGM,Kopi Susu,Kopi,1.0,Rp18.000,Kartu
+1718,31/10/2026,21,Kaliurang,Latte,Kopi,2.0,24000,QRIS
+1852,07/11/2026,17,Seturan,Croissant,Makanan,2.0,Rp22.000,QRIS
+1457,21/10/2026,18,UGM,Latte,Kopi,1.0,24000,Kartu
+1716,31/10/2026,12,Kaliurang,Americano,Kopi,2.0,15000,Tunai
+2375,29/11/2026,9,Seturan ,Kopi Susu,Kopi,2.0,18000,QRIS
+2335,27/11/2026,13,Kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,Kartu
+2378,29/11/2026,14,Seturan,Kopi Susu,Kopi,3.0,18000,QRIS
+1318,15/10/2026,9,ugm,Roti Bakar,Makanan,2.0,Rp16.000,QRIS
+1814,05/11/2026,8,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+2032,15/11/2026,18,UGM,Kopi Susu,Kopi,1.0,18000,Kartu
+2388,29/11/2026,15,Kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1886,08/11/2026,16,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1153,07/10/2026,8,UGM,Croissant,Makanan,1.0,22000,QRIS
+1559,25/10/2026,12,UGM,Americano,Kopi,1.0,15000,QRIS
+2047,15/11/2026,18,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+2384,29/11/2026,15,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+1810,05/11/2026,7,Seturan,Latte,Kopi,1.0,Rp24.000,QRIS
+1853,07/11/2026,8,Seturan,Croissant,Makanan,1.0,22000,
+2207,23/11/2026,10,UGM,Americano,Kopi,1.0,15000,QRIS
+2294,26/11/2026,11,Seturan,Matcha,Non-kopi,2.0,25000,Tunai
+1689,30/10/2026,9,UGM,Americano,Kopi,3.0,15000,Tunai
+2280,26/11/2026,18,UGM,Americano,Kopi,2.0,15000,Tunai
+1575,25/10/2026,17,Kaliurang,Kopi Susu,Kopi,3.0,18000,QRIS
+2238,24/11/2026,9,ugm,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1265,12/10/2026,8,Seturan,Matcha,Non-kopi,2.0,Rp25.000,QRIS
+1292,13/10/2026,11,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+2225,23/11/2026,16,kaliurang,Matcha,Non-kopi,2.0,25000,QRIS
+1600,27/10/2026,16,UGM,Latte,Kopi,1.0,24000,QRIS
+1155,07/10/2026,7,UGM,Americano,Kopi,1.0,15000,QRIS
+2366,29/11/2026,12,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1023,02/10/2026,18,UGM,Roti Bakar,Makanan,1.0,16000,Kartu
+1757,02/11/2026,13,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1883,08/11/2026,10,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+1953,11/11/2026,13,Seturan ,Croissant,Makanan,1.0,22000,QRIS
+2333,27/11/2026,9,Kaliurang,Croissant,Makanan,3.0,22000,Tunai
+1709,31/10/2026,18,Seturan,Americano,Kopi,1.0,15000,QRIS
+1259,12/10/2026,20,UGM,Kopi Susu,Kopi,4.0,Rp18.000,Tunai
+1228,10/10/2026,10,Seturan,Americano,Kopi,2.0,15000,Kartu
+1317,15/10/2026,8,UGM,Americano,Kopi,2.0,15000,QRIS
+1830,06/11/2026,13,ugm,Kopi Susu,Kopi,1.0,18000,Tunai
+1108,05/10/2026,21,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2308,27/11/2026,16,UGM,Matcha,Non-kopi,1.0,25000,Tunai
+2092,17/11/2026,18,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1428,20/10/2026,17,UGM,Americano,Kopi,1.0,Rp15.000,QRIS
+1086,04/10/2026,20,Seturan,Americano,Kopi,1.0,15000,Tunai
+1790,04/11/2026,9,ugm,Croissant,Makanan,1.0,22000,QRIS
+2367,29/11/2026,7,UGM,Kopi Susu,Kopi,1.0,18000,
+1957,11/11/2026,8,Kaliurang,Matcha,Non-kopi,3.0,Rp25.000,QRIS
+1593,26/10/2026,19,Kaliurang,Kopi Susu,Kopi,2.0,18000,Tunai
+1611,27/10/2026,8,Seturan,Matcha,Non-kopi,4.0,25000,QRIS
+1792,04/11/2026,15,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1525,24/10/2026,9,UGM,Croissant,Makanan,1.0,22000,QRIS
+1031,02/10/2026,19,UGM,Americano,Kopi,3.0,15000,QRIS
+1011,01/10/2026,8,UGM,Latte,Kopi,3.0,24000,QRIS
+1840,06/11/2026,13,Kaliurang,Roti Bakar,Makanan,1.0,16000,Kartu
+1439,20/10/2026,11,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+1343,16/10/2026,10,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1711,31/10/2026,13,Seturan,Roti Bakar,Makanan,2.0,16000,Kartu
+1999,13/11/2026,16,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+1459,21/10/2026,20,UGM,Kopi Susu,Kopi,4.0,18000,QRIS
+1670,29/10/2026,19,Seturan,Americano,Kopi,3.0,15000,Tunai
+2267,25/11/2026,16,UGM,Latte,Kopi,1.0,24000,QRIS
+1126,06/10/2026,10,UGM,Roti Bakar,Makanan,2.0,16000,QRIS
+1258,12/10/2026,11,UGM,Latte,Kopi,1.0,24000,Tunai
+2122,19/11/2026,19, UGM,Roti Bakar,Makanan,2.0,16000,QRIS
+1744,02/11/2026,8,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+1314,15/10/2026,12,UGM,Americano,Kopi,3.0,15000,
+1785,03/11/2026,20,KALIURANG,Kopi Susu,Kopi,3.0,18000,Tunai
+1979,12/11/2026,10,Seturan,Croissant,Makanan,2.0,Rp22.000,Tunai
+1005,01/10/2026,9,UGM,Croissant,Makanan,1.0,22000,QRIS
+1984,12/11/2026,12,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1199,09/10/2026,8, UGM,Croissant,Makanan,1.0,22000,
+1629,28/10/2026,20,UGM,Kopi Susu,Kopi,1.0,Rp18.000,Kartu
+1410,19/10/2026,14,Kaliurang,Matcha,Non-kopi,2.0,25000,Tunai
+1717,31/10/2026,19,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1746,02/11/2026,9,UGM,Croissant,Makanan,1.0,22000,Tunai
+1175,08/10/2026,7,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2203,23/11/2026,15,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+2264,25/11/2026,9, UGM,Roti Bakar,Makanan,,16000,QRIS
+1470,21/10/2026,7,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1203,09/10/2026,18,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1850,07/11/2026,9,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1596,27/10/2026,17,UGM,Latte,Kopi,1.0,24000,QRIS
+1632,28/10/2026,18,UGM,Croissant,Makanan,1.0,Rp22.000,QRIS
+1178,08/10/2026,10,UGM,Roti Bakar,Makanan,2.0,16000,QRIS
+1276,13/10/2026,12,UGM,Kopi Susu,Kopi,2.0,Rp18.000,QRIS
+1799,04/11/2026,19,Seturan,Latte,Kopi,1.0,24000,QRIS
+1413,19/10/2026,12,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1014,01/10/2026,21,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1484,21/10/2026,18,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+2369,29/11/2026,14,Seturan,Americano,Kopi,1.0,Rp15.000,
+1476,21/10/2026,10,Kaliurang,Kopi Susu,Kopi,2.0,18000,Tunai
+1539,24/10/2026,15,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+1616,27/10/2026,9,KALIURANG,Croissant,Makanan,1.0,22000,QRIS
+1863,08/11/2026,8,UGM,Americano,Kopi,1.0,15000,QRIS
+1118,05/10/2026,20,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1537,24/10/2026,17,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+2057,16/11/2026,18,UGM,Roti Bakar,Makanan,2.0,16000,QRIS
+1642,28/10/2026,15,Seturan,Latte,Kopi,1.0,24000,QRIS
+1603,27/10/2026,8,ugm,Roti Bakar,Makanan,1.0,16000,QRIS
+2133,19/11/2026,17,Seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+2402,30/11/2026,7,Seturan,Americano,Kopi,2.0,15000,Tunai
+1793,04/11/2026,9,UGM,Americano,Kopi,2.0,15000,QRIS
+1164,07/10/2026,20,seturan,Americano,Kopi,3.0,15000,QRIS
+1112,05/10/2026,11, UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1345,16/10/2026,17,Seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+2114,18/11/2026,19,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+2269,25/11/2026,9,Seturan,Matcha,Non-kopi,2.0,25000,Kartu
+1483,21/10/2026,10,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2250,24/11/2026,18,Kaliurang,Latte,Kopi,1.0,24000,Tunai
+2314,27/11/2026,20,UGM,Latte,Kopi,3.0,24000,QRIS
+1131,06/10/2026,16,UGM,Matcha,Non-kopi,1.0,Rp25.000,Tunai
+2213,23/11/2026,10,UGM,Latte,Kopi,1.0,24000,Tunai
+1178,08/10/2026,10,UGM,Roti Bakar,Makanan,2.0,16000,QRIS
+1339,16/10/2026,16,ugm,Kopi Susu,Kopi,2.0,18000,
+2156,20/11/2026,9,Seturan,Matcha,Non-kopi,1.0,25000,
+1985,12/11/2026,8,Kaliurang,Latte,Kopi,1.0,24000,Kartu
+1073,03/10/2026,10,KALIURANG,Latte,Kopi,1.0,24000,Tunai
+1515,23/10/2026,18,UGM,Americano,Kopi,2.0,15000,Tunai
+1848,07/11/2026,17,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+1516,23/10/2026,18,UGM,Latte,Kopi,3.0,24000,QRIS
+2145,20/11/2026,8,ugm,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+2171,21/11/2026,7,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1013,01/10/2026,9, UGM,Croissant,Makanan,4.0,22000,QRIS
+1448,20/10/2026,10,Kaliurang,Roti Bakar,Makanan,3.0,16000,
+1864,08/11/2026,11,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+1209,09/10/2026,10,KALIURANG,Croissant,Makanan,,22000,QRIS
+1304,14/10/2026,21,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1577,25/10/2026,19,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1621,27/10/2026,14,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+2126,19/11/2026,9,Seturan,Croissant,Makanan,1.0,Rp22.000,Tunai
+1566,25/10/2026,17,Seturan,Latte,Kopi,2.0,24000,QRIS
+2295,26/11/2026,8,Seturan,Latte,Kopi,2.0,24000,Tunai
+1694,30/10/2026,10,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1825,06/11/2026,18,UGM,Americano,Kopi,,Rp15.000,QRIS
+1645,28/10/2026,17,Seturan,Matcha,Non-kopi,1.0,25000,Tunai
+1341,16/10/2026,13,Seturan,Latte,Kopi,1.0,24000,QRIS
+1347,16/10/2026,10,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+2242,24/11/2026,11,seturan,Matcha,Non-kopi,1.0,25000,Tunai
+1305,14/10/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1037,02/10/2026,8,Seturan,Roti Bakar,Makanan,3.0,16000,QRIS
+1043,02/10/2026,7,Seturan,Croissant,Makanan,2.0,22000,
+1550,24/10/2026,9,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1965,12/11/2026,10, UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1590,26/10/2026,8,seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+2146,20/11/2026,13,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1734,01/11/2026,14,Seturan,Matcha,Non-kopi,,25000,QRIS
+1460,21/10/2026,18,UGM,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1708,31/10/2026,9,Seturan ,Croissant,Makanan,1.0,22000,QRIS
+1424,20/10/2026,8,UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+2208,23/11/2026,20,UGM,Kopi Susu,Kopi,4.0,18000,Tunai
+2188,22/11/2026,9,Seturan,Croissant,Makanan,2.0,22000,QRIS
+1295,13/10/2026,8,KALIURANG,Croissant,Makanan,3.0,22000,Tunai
+1586,26/10/2026,9,UGM,Croissant,Makanan,3.0,22000,Tunai
+1027,02/10/2026,12,UGM,Kopi Susu,Kopi,1.0,18000,Kartu
+1681,29/10/2026,7,kaliurang,Roti Bakar,Makanan,3.0,16000,Tunai
+1961,12/11/2026,15,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+2284,26/11/2026,14,UGM,Latte,Kopi,2.0,24000,QRIS
+1136,06/10/2026,8,UGM,Croissant,Makanan,2.0,22000,Kartu
+1511,23/10/2026,19,UGM,Latte,Kopi,2.0,24000,QRIS
+1996,13/11/2026,8,UGM,Roti Bakar,Makanan,4.0,16000,QRIS
+1921,09/11/2026,19,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1354,17/10/2026,11,Seturan,Kopi Susu,Kopi,2.0,18000,Tunai
+1844,07/11/2026,10,ugm,Kopi Susu,Kopi,2.0,18000,QRIS
+1056,03/10/2026,12,Seturan,Matcha,Non-kopi,1.0,25000,Tunai
+1464,21/10/2026,10,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2346,28/11/2026,16,Seturan ,Croissant,Makanan,2.0,22000,Tunai
+1217,10/10/2026,16,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2015,14/11/2026,11,ugm,Kopi Susu,Kopi,1.0,18000,Tunai
+1041,02/10/2026,11,Seturan,Roti Bakar,Makanan,1.0,16000,Tunai
+1397,18/10/2026,9,kaliurang,Croissant,Makanan,1.0,22000,QRIS
+2377,29/11/2026,19,Seturan,Latte,Kopi,1.0,24000,
+2358,29/11/2026,19,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+2174,21/11/2026,8,Seturan,Latte,Kopi,3.0,24000,QRIS
+2310,27/11/2026,16,UGM,Matcha,Non-kopi,3.0,25000,Tunai
+2322,27/11/2026,20,Seturan,Americano,Kopi,1.0,15000,Tunai
+1179,08/10/2026,11,UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1177,08/10/2026,13,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1741,01/11/2026,21,kaliurang,Americano,Kopi,3.0,15000,QRIS
+1508,23/10/2026,21,UGM,Roti Bakar,Makanan,1.0,Rp16.000,QRIS
+1571,25/10/2026,12,seturan,Croissant,Makanan,1.0,Rp22.000,QRIS
+2251,24/11/2026,15,Kaliurang,Kopi Susu,Kopi,3.0,Rp18.000,QRIS
+1301,14/10/2026,18,ugm,Roti Bakar,Makanan,1.0,16000,
+2404,30/11/2026,7,Kaliurang,Croissant,Makanan,2.0,22000,Tunai
+2330,27/11/2026,10,Kaliurang,Croissant,Makanan,2.0,22000,Tunai
+1640,28/10/2026,19,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1564,25/10/2026,21,Seturan,Roti Bakar,Makanan,1.0,Rp16.000,QRIS
+2185,22/11/2026,16,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1079,04/10/2026,18,UGM,Americano,Kopi,1.0,15000,Tunai
+1519,23/10/2026,16,Seturan,Croissant,Makanan,2.0,22000,
+2143,20/11/2026,16,UGM,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+1727,01/11/2026,15,UGM,Kopi Susu,Kopi,3.0,18000,QRIS
+1229,10/10/2026,7,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1819,05/11/2026,17,kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2003,13/11/2026,9,seturan,Americano,Kopi,2.0,15000,Kartu
+1051,03/10/2026,12,UGM,Latte,Kopi,1.0,24000,QRIS
+1030,02/10/2026,19,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1634,28/10/2026,8,UGM,Croissant,Makanan,1.0,22000,QRIS
+1657,28/10/2026,20,Kaliurang,Americano,Kopi,1.0,Rp15.000,Kartu
+1562,25/10/2026,12,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+2395,30/11/2026,17,UGM,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+1898,09/11/2026,20,UGM,Americano,Kopi,3.0,15000,QRIS
+1912,09/11/2026,20,Seturan ,Roti Bakar,Makanan,1.0,Rp16.000,Tunai
+1972,12/11/2026,18,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1204,09/10/2026,10,seturan,Croissant,Makanan,1.0,22000,QRIS
+1445,20/10/2026,17,KALIURANG,Croissant,Makanan,1.0,Rp22.000,QRIS
+1372,18/10/2026,12,UGM,Americano,Kopi,1.0,15000,QRIS
+1033,02/10/2026,18,UGM,Matcha,Non-kopi,2.0,25000,Tunai
+2138,19/11/2026,13,Kaliurang,Kopi Susu,Kopi,1.0,18000,Kartu
+1986,12/11/2026,8,Kaliurang,Americano,Kopi,4.0,15000,QRIS
+1669,29/10/2026,16,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+2161,20/11/2026,20,Kaliurang,Latte,Kopi,1.0,24000,Tunai
+1335,16/10/2026,9,UGM,Matcha,Non-kopi,2.0,25000,Tunai
+1383,18/10/2026,13,Seturan,Croissant,Makanan,1.0,22000,Tunai
+2024,14/11/2026,11,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+2077,16/11/2026,9,Kaliurang,Matcha,Non-kopi,1.0,25000,QRIS
+1373,18/10/2026,11,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1152,07/10/2026,9,UGM,Americano,Kopi,1.0,15000,QRIS
+1779,03/11/2026,10,Seturan ,Croissant,Makanan,1.0,22000,Tunai
+2109,18/11/2026,15,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1004,01/10/2026,18,UGM,Latte,Kopi,4.0,Rp24.000,QRIS
+2136,19/11/2026,20,Kaliurang,Latte,Kopi,1.0,24000,QRIS
+1703,31/10/2026,8,UGM,Croissant,Makanan,1.0,22000,QRIS
+1643,28/10/2026,11,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1430,20/10/2026,10,seturan,Latte,Kopi,1.0,24000,
+2144,20/11/2026,20,ugm,Kopi Susu,Kopi,1.0,18000,Tunai
+2272,25/11/2026,17,Seturan,Latte,Kopi,2.0,24000,QRIS
+1446,20/10/2026,9,Kaliurang,Matcha,Non-kopi,2.0,Rp25.000,QRIS
+1855,07/11/2026,18,Kaliurang,Americano,Kopi,2.0,15000,QRIS
+2370,29/11/2026,15,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1042,02/10/2026,17,Seturan,Latte,Kopi,1.0,24000,QRIS
+1834,06/11/2026,20,Seturan,Kopi Susu,Kopi,3.0,18000,QRIS
+1223,10/10/2026,13,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1841,06/11/2026,13,Kaliurang,Kopi Susu,Kopi,4.0,18000,QRIS
+2317,27/11/2026,15,UGM,Americano,Kopi,3.0,Rp15.000,QRIS
+1994,13/11/2026,16,UGM,Latte,Kopi,1.0,24000,Tunai
+1502,22/10/2026,16,Kaliurang,Matcha,Non-kopi,,25000,QRIS
+1114,05/10/2026,9,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1049,02/10/2026,17,Kaliurang,Kopi Susu,Kopi,1.0,18000,Kartu
+1290,13/10/2026,20,Seturan,Latte,Kopi,4.0,24000,Tunai
+1077,04/10/2026,13,UGM,Roti Bakar,Makanan,2.0,Rp16.000,Tunai
+1207,09/10/2026,17,Seturan ,Americano,Kopi,3.0,15000,QRIS
+1995,13/11/2026,8,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1124,05/10/2026,19,kaliurang,Matcha,Non-kopi,2.0,Rp25.000,QRIS
+2132,19/11/2026,10,seturan,Roti Bakar,Makanan,3.0,16000,QRIS
+2399,30/11/2026,14,seturan,Kopi Susu,Kopi,2.0,Rp18.000,QRIS
+1387,18/10/2026,20,seturan,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1226,10/10/2026,8,Seturan,Croissant,Makanan,3.0,22000,Tunai
+2359,29/11/2026,18,UGM,Roti Bakar,Makanan,1.0,Rp16.000,QRIS
+1633,28/10/2026,10,UGM,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1776,03/11/2026,7,Seturan,Croissant,Makanan,1.0,22000,
+1890,08/11/2026,19,Kaliurang,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+2371,29/11/2026,9,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+1900,09/11/2026,14,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1833,06/11/2026,13,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1222,10/10/2026,19,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+2044,15/11/2026,16,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1684,30/10/2026,18,ugm,Americano,Kopi,1.0,Rp15.000,Kartu
+2293,26/11/2026,12,Seturan,Latte,Kopi,1.0,24000,Tunai
+2255,25/11/2026,16,UGM,Kopi Susu,Kopi,3.0,Rp18.000,Tunai
+1618,27/10/2026,13,Kaliurang,Matcha,Non-kopi,,25000,QRIS
+2125,19/11/2026,18,UGM,Latte,Kopi,2.0,Rp24.000,QRIS
+1967,12/11/2026,12,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1686,30/10/2026,20,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+1870,08/11/2026,16,seturan,Kopi Susu,Kopi,1.0,18000,
+2347,28/11/2026,14,Seturan,Latte,Kopi,1.0,Rp24.000,QRIS
+1162,07/10/2026,9,Seturan,Croissant,Makanan,2.0,Rp22.000,Kartu
+1693,30/10/2026,14,Seturan,Latte,Kopi,1.0,24000,QRIS
+1674,29/10/2026,18,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1750,02/11/2026,9,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2155,20/11/2026,13,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+1409,19/10/2026,16,Kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,Tunai
+1630,28/10/2026,10,ugm,Americano,Kopi,1.0,15000,Kartu
+2140,19/11/2026,7,Kaliurang,Croissant,Makanan,3.0,Rp22.000,
+1326,15/10/2026,7,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1653,28/10/2026,9,KALIURANG,Americano,Kopi,1.0,15000,Tunai
+1902,09/11/2026,20,UGM,Americano,Kopi,1.0,15000,Tunai
+1007,01/10/2026,14, UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1672,29/10/2026,14,Seturan,Americano,Kopi,2.0,15000,Kartu
+1952,11/11/2026,12,Seturan,Latte,Kopi,1.0,24000,Kartu
+1115,05/10/2026,9,UGM,Croissant,Makanan,1.0,22000,QRIS
+1753,02/11/2026,7,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1647,28/10/2026,10,Seturan ,Roti Bakar,Makanan,2.0,16000,QRIS
+1668,29/10/2026,9,UGM,Croissant,Makanan,2.0,22000,QRIS
+2181,21/11/2026,14,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1140,06/10/2026,11,Seturan ,Kopi Susu,Kopi,100.0,18000,QRIS
+2054,16/11/2026,12,UGM,Kopi Susu,Kopi,3.0,18000,Kartu
+1914,09/11/2026,10,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1969,12/11/2026,11,UGM,Kopi Susu,Kopi,1.0,18000,Kartu
+1573,25/10/2026,10,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1353,17/10/2026,16,Seturan,Americano,Kopi,3.0,15000,Kartu
+2315,27/11/2026,20,ugm,Matcha,Non-kopi,1.0,25000,Tunai
+1166,07/10/2026,18,Kaliurang,Latte,Kopi,2.0,Rp24.000,Tunai
+1875,08/11/2026,19,Seturan,Croissant,Makanan,1.0,22000,Tunai
+2166,21/11/2026,18,ugm,Kopi Susu,Kopi,2.0,18000,QRIS
+1813,05/11/2026,10,Seturan,Croissant,Makanan,3.0,22000,QRIS
+1215,10/10/2026,10,UGM,Roti Bakar,Makanan,2.0,Rp16.000,QRIS
+2190,22/11/2026,11,seturan,Kopi Susu,Kopi,2.0,Rp18.000,Kartu
+2194,22/11/2026,18,Kaliurang,Roti Bakar,Makanan,3.0,16000,QRIS
+1298,13/10/2026,8,Kaliurang,Kopi Susu,Kopi,2.0,18000,Tunai
+1395,18/10/2026,9,Kaliurang,Kopi Susu,Kopi,3.0,Rp18.000,QRIS
+1132,06/10/2026,17,ugm,Americano,Kopi,1.0,15000,Kartu
+1315,15/10/2026,21,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1139,06/10/2026,10,Seturan,Croissant,Makanan,1.0,22000,Kartu
+2123,19/11/2026,12,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1342,16/10/2026,12,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1417,20/10/2026,19,UGM,Matcha,Non-kopi,1.0,25000,Tunai
+2307,27/11/2026,15,UGM,Roti Bakar,Makanan,1.0,Rp16.000,Tunai
+1039,02/10/2026,10,Seturan,Croissant,Makanan,1.0,22000,
+1250,11/10/2026,9,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+2299,26/11/2026,12,Kaliurang,Kopi Susu,Kopi,2.0,18000,Kartu
+1915,09/11/2026,9,Seturan,Matcha,Non-kopi,2.0,25000,Tunai
+1054,03/10/2026,8,UGM,Croissant,Makanan,1.0,22000,Kartu
+1707,31/10/2026,11,Seturan,Americano,Kopi,1.0,15000,Tunai
+1137,06/10/2026,10,UGM,Latte,Kopi,1.0,24000,QRIS
+2298,26/11/2026,20,Seturan,Latte,Kopi,1.0,24000,QRIS
+2151,20/11/2026,18,UGM,Latte,Kopi,1.0,24000,QRIS
+2165,21/11/2026,11,UGM,Latte,Kopi,2.0,24000,Kartu
+1794,04/11/2026,15,ugm,Latte,Kopi,1.0,24000,Kartu
+1036,02/10/2026,12,Seturan,Matcha,Non-kopi,2.0,25000,Tunai
+1026,02/10/2026,14,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1658,28/10/2026,13,KALIURANG,Croissant,Makanan,1.0,22000,QRIS
+1871,08/11/2026,15,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1379,18/10/2026,14,UGM,Matcha,Non-kopi,3.0,25000,Tunai
+1450,20/10/2026,9,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1579,26/10/2026,18,UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+1237,11/10/2026,20,UGM,Croissant,Makanan,1.0,22000,QRIS
+2022,14/11/2026,20,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+2030,15/11/2026,19,UGM,Croissant,Makanan,2.0,22000,Tunai
+1053,03/10/2026,15,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1378,18/10/2026,18,ugm,Latte,Kopi,3.0,24000,QRIS
+1211,10/10/2026,8,UGM,Latte,Kopi,2.0,24000,QRIS
+2319,27/11/2026,8,ugm,Matcha,Non-kopi,1.0,25000,Kartu
+1303,14/10/2026,9,UGM,Croissant,Makanan,2.0,22000,Tunai
+2336,27/11/2026,19,Kaliurang,Matcha,Non-kopi,1.0,25000,Tunai
+1247,11/10/2026,19,Kaliurang,Latte,Kopi,2.0,24000,Tunai
+2386,29/11/2026,18,Kaliurang,Matcha,Non-kopi,1.0,Rp25.000,Tunai
+1426,20/10/2026,14,UGM,Latte,Kopi,1.0,24000,QRIS
+2091,17/11/2026,18,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1029,02/10/2026,13,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+2116,18/11/2026,8,Seturan,Kopi Susu,Kopi,3.0,18000,QRIS
+1778,03/11/2026,11,Seturan,Americano,Kopi,1.0,15000,QRIS
+2142,20/11/2026,17,ugm,Kopi Susu,Kopi,1.0,18000,Kartu
+2353,28/11/2026,21,Kaliurang,Matcha,Non-kopi,1.0,25000,Tunai
+1245,11/10/2026,8,Seturan,Americano,Kopi,1.0,15000,QRIS
+1104,05/10/2026,17,ugm,Matcha,Non-kopi,1.0,25000,Tunai
+1277,13/10/2026,18,UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+1394,18/10/2026,18,Kaliurang,Americano,Kopi,2.0,15000,QRIS
+1111,05/10/2026,17,UGM,Latte,Kopi,2.0,24000,Tunai
+1589,26/10/2026,14,Seturan,Matcha,Non-kopi,2.0,25000,Kartu
+1160,07/10/2026,16,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1971,12/11/2026,17,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1748,02/11/2026,16,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2257,25/11/2026,11,UGM,Matcha,Non-kopi,1.0,25000,Tunai
+1924,10/11/2026,10,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2041,15/11/2026,19,Seturan,Latte,Kopi,2.0,24000,QRIS
+1113,05/10/2026,9,UGM,Americano,Kopi,1.0,15000,QRIS
+2069,16/11/2026,18,Seturan,Matcha,Non-kopi,2.0,25000,QRIS
+1661,29/10/2026,12,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+2087,17/11/2026,12,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1340,16/10/2026,15,Seturan,Latte,Kopi,1.0,Rp24.000,
+1330,16/10/2026,14, UGM,Latte,Kopi,1.0,24000,QRIS
+1134,06/10/2026,13,UGM,Croissant,Makanan,1.0,Rp22.000,QRIS
+1638,28/10/2026,18,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1168,07/10/2026,12,Kaliurang,Americano,Kopi,2.0,15000,QRIS
+2311,27/11/2026,14,UGM,Americano,Kopi,1.0,15000,QRIS
+1928,10/11/2026,19,UGM,Kopi Susu,Kopi,1.0,18000,
+1861,07/11/2026,21,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+2021,14/11/2026,9,Kaliurang,Croissant,Makanan,3.0,22000,Kartu
+1025,02/10/2026,18, UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+1807,05/11/2026,20,UGM,Roti Bakar,Makanan,1.0,16000,Kartu
+2401,30/11/2026,12,Seturan,Matcha,Non-kopi,3.0,25000,QRIS
+1444,20/10/2026,10,Kaliurang,Kopi Susu,Kopi,3.0,18000,QRIS
+1151,07/10/2026,11,ugm,Croissant,Makanan,1.0,22000,Tunai
+2228,24/11/2026,8,UGM,Croissant,Makanan,1.0,22000,Tunai
+1095,04/10/2026,12,Kaliurang,Croissant,Makanan,1.0,Rp22.000,QRIS
+2271,25/11/2026,14,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1218,10/10/2026,15,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1382,18/10/2026,10,Seturan,Americano,Kopi,1.0,15000,QRIS
+1781,03/11/2026,8,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1901,09/11/2026,17,UGM,Americano,Kopi,1.0,Rp15.000,Tunai
+2349,28/11/2026,12,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1865,08/11/2026,11,UGM,Latte,Kopi,2.0,24000,Tunai
+1293,13/10/2026,13,Seturan,Kopi Susu,Kopi,2.0,Rp18.000,QRIS
+1713,31/10/2026,13,KALIURANG,Americano,Kopi,1.0,15000,QRIS
+1101,04/10/2026,19,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+2050,15/11/2026,17,KALIURANG,Kopi Susu,Kopi,1.0,18000,QRIS
+1784,03/11/2026,16,KALIURANG,Roti Bakar,Makanan,1.0,16000,Tunai
+2218,23/11/2026,12,seturan,Americano,Kopi,1.0,15000,Kartu
+1490,22/10/2026,12,UGM,Latte,Kopi,1.0,24000,Tunai
+1701,30/10/2026,20,KALIURANG,Matcha,Non-kopi,1.0,25000,QRIS
+2362,29/11/2026,18,ugm,Americano,Kopi,2.0,15000,QRIS
+1751,02/11/2026,14,UGM,Matcha,Non-kopi,3.0,25000,Kartu
+1963,12/11/2026,20,UGM,Kopi Susu,Kopi,3.0,18000,QRIS
+2013,13/11/2026,8,KALIURANG,Latte,Kopi,1.0,24000,Tunai
+1243,11/10/2026,20,Seturan,Roti Bakar,Makanan,2.0,Rp16.000,Tunai
+1169,08/10/2026,16,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1074,03/10/2026,14,KALIURANG,Americano,Kopi,2.0,15000,Tunai
+1560,25/10/2026,9,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+2237,24/11/2026,13,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+1289,13/10/2026,9,Seturan,Croissant,Makanan,1.0,22000,QRIS
+2192,22/11/2026,13,Seturan,Roti Bakar,Makanan,1.0,16000,
+1119,05/10/2026,7,Seturan,Croissant,Makanan,4.0,22000,Tunai
+1521,23/10/2026,14,Kaliurang,Roti Bakar,Makanan,1.0,16000,Kartu
+1714,31/10/2026,16,Kaliurang,Croissant,Makanan,1.0,Rp22.000,QRIS
+1993,13/11/2026,15,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1006,01/10/2026,13,UGM,Roti Bakar,Makanan,2.0,16000,QRIS
+1255,12/10/2026,12,UGM,Americano,Kopi,1.0,15000,QRIS
+2039,15/11/2026,11,Seturan,Kopi Susu,Kopi,4.0,18000,QRIS
+1384,18/10/2026,10,Seturan ,Americano,Kopi,2.0,Rp15.000,Kartu
+1517,23/10/2026,8,UGM,Kopi Susu,Kopi,,18000,QRIS
+1055,03/10/2026,10,UGM,Americano,Kopi,1.0,15000,QRIS
+1468,21/10/2026,20,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1267,12/10/2026,16,Seturan,Matcha,Non-kopi,1.0,25000,
+2034,15/11/2026,17,ugm,Croissant,Makanan,1.0,22000,QRIS
+1584,26/10/2026,15, UGM,Latte,Kopi,1.0,Rp24.000,QRIS
+1767,03/11/2026,9,UGM,Latte,Kopi,2.0,24000,QRIS
+1538,24/10/2026,17,Seturan,Matcha,Non-kopi,2.0,25000,Tunai
+2354,28/11/2026,18,KALIURANG,Americano,Kopi,1.0,15000,QRIS
+1060,03/10/2026,9,Seturan,Croissant,Makanan,2.0,22000,Kartu
+2102,17/11/2026,10,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1167,07/10/2026,9,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+2187,22/11/2026,9,Seturan,Kopi Susu,Kopi,2.0,18000,Tunai
+1816,05/11/2026,7,kaliurang,Latte,Kopi,1.0,Rp24.000,QRIS
+1332,16/10/2026,13,UGM,Kopi Susu,Kopi,1.0,18000,Kartu
+1248,11/10/2026,7,kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1374,18/10/2026,15,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+2132,19/11/2026,10,seturan,Roti Bakar,Makanan,3.0,16000,QRIS
+1500,22/10/2026,17,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+2130,19/11/2026,18,Seturan ,Roti Bakar,Makanan,1.0,16000,QRIS
+2105,18/11/2026,15, UGM,Americano,Kopi,1.0,15000,Tunai
+1637,28/10/2026,12,UGM,Americano,Kopi,2.0,15000,Tunai
+1617,27/10/2026,19,Kaliurang,Americano,Kopi,2.0,Rp15.000,Tunai
+2099,17/11/2026,16,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1567,25/10/2026,17,Seturan,Roti Bakar,Makanan,3.0,16000,Kartu
+1235,10/10/2026,10,Kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1627,28/10/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1431,20/10/2026,11,Seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+2011,13/11/2026,9,kaliurang,Kopi Susu,Kopi,1.0,18000,
+2281,26/11/2026,14,UGM,Latte,Kopi,1.0,24000,Tunai
+1192,08/10/2026,18,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+2112,18/11/2026,10,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1436,20/10/2026,14,Seturan ,Americano,Kopi,2.0,15000,Kartu
+1837,06/11/2026,19,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+2178,21/11/2026,19,kaliurang,Roti Bakar,Makanan,,16000,QRIS
+2017,14/11/2026,16,UGM,Croissant,Makanan,2.0,22000,QRIS
+1185,08/10/2026,12,Seturan,Americano,Kopi,1.0,Rp15.000,QRIS
+1688,30/10/2026,20, UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1639,28/10/2026,21,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1570,25/10/2026,8,Seturan,Croissant,Makanan,2.0,22000,QRIS
+1934,10/11/2026,21,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1534,24/10/2026,15,Seturan,Croissant,Makanan,4.0,22000,Kartu
+1559,25/10/2026,12,UGM,Americano,Kopi,1.0,15000,QRIS
+2157,20/11/2026,19,Seturan,Americano,Kopi,1.0,15000,Tunai
+1743,01/11/2026,17,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1197,09/10/2026,19,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1660,29/10/2026,13,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1496,22/10/2026,9,Seturan ,Americano,Kopi,1.0,15000,QRIS
+1592,26/10/2026,7,kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1937,10/11/2026,11,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+2042,15/11/2026,8,Seturan,Americano,Kopi,3.0,15000,Tunai
+1980,12/11/2026,19,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1381,18/10/2026,20,ugm,Croissant,Makanan,2.0,22000,Kartu
+1028,02/10/2026,15, UGM,Americano,Kopi,1.0,15000,Kartu
+1396,18/10/2026,10,Kaliurang,Latte,Kopi,2.0,Rp24.000,QRIS
+1321,15/10/2026,12,Seturan,Latte,Kopi,1.0,24000,QRIS
+1148,06/10/2026,9,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+1798,04/11/2026,16,Seturan,Matcha,Non-kopi,4.0,25000,QRIS
+1624,28/10/2026,7,ugm,Croissant,Makanan,1.0,22000,Tunai
+1239,11/10/2026,20,UGM,Americano,Kopi,1.0,15000,QRIS
+2010,13/11/2026,17,Kaliurang,Croissant,Makanan,1.0,22000,Kartu
+1911,09/11/2026,19,Seturan,Croissant,Makanan,3.0,22000,QRIS
+1896,09/11/2026,19,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+2253,25/11/2026,18,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1107,05/10/2026,13,UGM,Latte,Kopi,2.0,24000,QRIS
+1351,17/10/2026,7, UGM,Croissant,Makanan,3.0,22000,Tunai
+1651,28/10/2026,10,Kaliurang,Americano,Kopi,1.0,15000,Kartu
+1390,18/10/2026,20,Seturan,Croissant,Makanan,1.0,Rp22.000,QRIS
+2005,13/11/2026,9,Seturan,Croissant,Makanan,1.0,22000,Tunai
+2118,18/11/2026,11,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+1555,25/10/2026,9,UGM,Latte,Kopi,1.0,24000,QRIS
+2352,28/11/2026,19,KALIURANG,Matcha,Non-kopi,4.0,25000,Tunai
+1171,08/10/2026,17,UGM,Kopi Susu,Kopi,4.0,Rp18.000,QRIS
+2176,21/11/2026,9,Seturan,Latte,Kopi,2.0,24000,Tunai
+1307,14/10/2026,13,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1416,20/10/2026,19,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2396,30/11/2026,18,UGM,Americano,Kopi,1.0,15000,QRIS
+2216,23/11/2026,11,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1429,20/10/2026,18,UGM,Americano,Kopi,1.0,15000,Kartu
+1187,08/10/2026,19,Seturan,Roti Bakar,Makanan,1.0,16000,
+2006,13/11/2026,14,Seturan,Latte,Kopi,1.0,Rp24.000,Kartu
+1909,09/11/2026,11,Seturan,Latte,Kopi,4.0,24000,Tunai
+1270,12/10/2026,17,Seturan ,Roti Bakar,Makanan,1.0,16000,QRIS
+1868,08/11/2026,7,Seturan,Croissant,Makanan,2.0,22000,QRIS
+1631,28/10/2026,19,UGM,Croissant,Makanan,1.0,22000,QRIS
+1951,11/11/2026,19,Seturan,Matcha,Non-kopi,1.0,25000,Tunai
+1163,07/10/2026,21,Seturan,Kopi Susu,Kopi,1.0,18000,
+1414,20/10/2026,20,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+2261,25/11/2026,12, UGM,Kopi Susu,Kopi,1.0,18000,
+1096,04/10/2026,17,Kaliurang,Matcha,Non-kopi,1.0,25000,QRIS
+1099,04/10/2026,20,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+2031,15/11/2026,12,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1877,08/11/2026,11,Seturan,Kopi Susu,Kopi,1.0,18000,Tunai
+1818,05/11/2026,17,Kaliurang,Roti Bakar,Makanan,2.0,16000,Kartu
+1823,06/11/2026,10,UGM,Latte,Kopi,,24000,QRIS
+1208,09/10/2026,14,seturan,Croissant,Makanan,2.0,Rp22.000,QRIS
+1975,12/11/2026,17,UGM,Roti Bakar,Makanan,1.0,16000,
+1687,30/10/2026,7,UGM,Americano,Kopi,1.0,15000,Tunai
+1873,08/11/2026,7,Seturan,Croissant,Makanan,,22000,QRIS
+1246,11/10/2026,20,Seturan,Kopi Susu,Kopi,4.0,18000,Kartu
+1230,10/10/2026,14,Seturan ,Matcha,Non-kopi,2.0,25000,QRIS
+1907,09/11/2026,18,UGM,Croissant,Makanan,1.0,Rp22.000,Kartu
+1009,01/10/2026,19,UGM,Kopi Susu,Kopi,1.0,18000,Kartu
+1897,09/11/2026,11,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+2332,27/11/2026,17,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2360,29/11/2026,8,UGM,Latte,Kopi,1.0,24000,QRIS
+1866,08/11/2026,19, UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2222,23/11/2026,17,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1792,04/11/2026,15,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+2023,14/11/2026,10,Kaliurang,Croissant,Makanan,1.0,Rp22.000,Kartu
+1190,08/10/2026,14,Seturan ,Americano,Kopi,3.0,15000,Kartu
+1261,12/10/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1145,06/10/2026,12,Kaliurang,Latte,Kopi,2.0,24000,QRIS
+1829,06/11/2026,13,UGM,Croissant,Makanan,1.0,22000,QRIS
+1699,30/10/2026,20,Kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1920,09/11/2026,9,KALIURANG,Croissant,Makanan,1.0,22000,QRIS
+2324,27/11/2026,12,seturan,Croissant,Makanan,1.0,22000,
+1938,10/11/2026,8,Kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+2036,15/11/2026,16,UGM,Latte,Kopi,1.0,24000,QRIS
+2291,26/11/2026,17,Seturan,Roti Bakar,Makanan,2.0,16000,QRIS
+1891,08/11/2026,9,Kaliurang,Americano,Kopi,1.0,15000,Kartu
+1595,26/10/2026,10,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+1532,24/10/2026,13,Seturan,Kopi Susu,Kopi,3.0,18000,Kartu
+1895,09/11/2026,14,ugm,Americano,Kopi,2.0,15000,QRIS
+2394,30/11/2026,14,UGM,Kopi Susu,Kopi,1.0,Rp18.000,
+2152,20/11/2026,21, UGM,Americano,Kopi,2.0,15000,
+1058,03/10/2026,8,Seturan,Latte,Kopi,1.0,24000,QRIS
+2058,16/11/2026,14, UGM,Roti Bakar,Makanan,1.0,Rp16.000,Tunai
+1283,13/10/2026,11,UGM,Americano,Kopi,1.0,15000,QRIS
+1935,10/11/2026,16,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1363,17/10/2026,10,KALIURANG,Croissant,Makanan,1.0,22000,QRIS
+1244,11/10/2026,19,Seturan,Americano,Kopi,1.0,15000,
+1093,04/10/2026,16,Seturan,Americano,Kopi,1.0,15000,QRIS
+1338,16/10/2026,10,UGM,Croissant,Makanan,1.0,Rp22.000,QRIS
+2014,13/11/2026,12,Kaliurang,Kopi Susu,Kopi,3.0,18000,QRIS
+1948,11/11/2026,9,ugm,Croissant,Makanan,1.0,22000,QRIS
+2110,18/11/2026,21,UGM,Americano,Kopi,1.0,15000,QRIS
+1191,08/10/2026,16,Kaliurang,Matcha,Non-kopi,1.0,Rp25.000,
+1040,02/10/2026,16,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1976,12/11/2026,8,Seturan,Americano,Kopi,3.0,15000,Tunai
+1635,28/10/2026,20,UGM,Americano,Kopi,1.0,15000,Tunai
+1765,02/11/2026,8,Kaliurang,Latte,Kopi,1.0,24000,
+1724,01/11/2026,10, UGM,Roti Bakar,Makanan,1.0,16000,
+2129,19/11/2026,8,Seturan,Croissant,Makanan,2.0,22000,QRIS
+1064,03/10/2026,7,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1234,10/10/2026,21,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+1677,29/10/2026,10,Seturan,Latte,Kopi,1.0,Rp24.000,Kartu
+1106,05/10/2026,10,UGM,Latte,Kopi,2.0,24000,QRIS
+1754,02/11/2026,9,Seturan ,Latte,Kopi,2.0,24000,QRIS
+1903,09/11/2026,13,UGM,Roti Bakar,Makanan,2.0,Rp16.000,QRIS
+1254,12/10/2026,17,UGM,Americano,Kopi,2.0,15000,
+1423,20/10/2026,13,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1775,03/11/2026,8,Seturan,Croissant,Makanan,,Rp22.000,QRIS
+1859,07/11/2026,10,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+1925,10/11/2026,12,UGM,Roti Bakar,Makanan,1.0,16000,
+1080,04/10/2026,9, UGM,Roti Bakar,Makanan,1.0,16000,Kartu
+1990,13/11/2026,16,UGM,Americano,Kopi,2.0,Rp15.000,Kartu
+2107,18/11/2026,9,ugm,Kopi Susu,Kopi,3.0,18000,Tunai
+1498,22/10/2026,21,Kaliurang,Croissant,Makanan,1.0,22000,Tunai
+2374,29/11/2026,7,Seturan,Croissant,Makanan,1.0,22000,Kartu
+1088,04/10/2026,15,Seturan,Roti Bakar,Makanan,1.0,16000,QRIS
+1065,03/10/2026,8,Kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,
+1606,27/10/2026,14, UGM,Croissant,Makanan,1.0,22000,QRIS
+1275,13/10/2026,9,UGM,Americano,Kopi,3.0,15000,QRIS
+2171,21/11/2026,7,Seturan,Croissant,Makanan,1.0,22000,Tunai
+2279,26/11/2026,13,UGM,Kopi Susu,Kopi,,18000,QRIS
+2357,29/11/2026,8,UGM,Kopi Susu,Kopi,,18000,QRIS
+1154,07/10/2026,13,UGM,Americano,Kopi,1.0,15000,QRIS
+1614,27/10/2026,9,Seturan,Latte,Kopi,3.0,24000,QRIS
+1411,19/10/2026,9,kaliurang,Croissant,Makanan,1.0,22000,QRIS
+1831,06/11/2026,11,UGM,Matcha,Non-kopi,1.0,25000,Tunai
+1913,09/11/2026,8,Seturan,Latte,Kopi,2.0,24000,Tunai
+1518,23/10/2026,17,Seturan,Americano,Kopi,1.0,15000,Kartu
+1045,02/10/2026,18,Seturan,Americano,Kopi,2.0,Rp15.000,Tunai
+1391,18/10/2026,13,Seturan,Kopi Susu,Kopi,,18000,QRIS
+1221,10/10/2026,17,Seturan,Kopi Susu,Kopi,2.0,18000,QRIS
+1141,06/10/2026,8,Seturan,Latte,Kopi,1.0,24000,Tunai
+1358,17/10/2026,19,Seturan,Kopi Susu,Kopi,3.0,18000,Tunai
+1723,01/11/2026,8,UGM,Latte,Kopi,1.0,24000,Tunai
+2158,20/11/2026,17,Seturan,Roti Bakar,Makanan,1.0,16000,Tunai
+1262,12/10/2026,9,UGM,Kopi Susu,Kopi,2.0,18000,Tunai
+1899,09/11/2026,7,ugm,Kopi Susu,Kopi,1.0,18000,
+2104,18/11/2026,9,UGM,Latte,Kopi,2.0,24000,QRIS
+1196,09/10/2026,20,UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+1116,05/10/2026,20,Seturan,Roti Bakar,Makanan,,16000,QRIS
+2076,16/11/2026,7,Kaliurang,Croissant,Makanan,2.0,22000,Tunai
+2074,16/11/2026,9,Seturan,Kopi Susu,Kopi,1.0,18000,Kartu
+1719,01/11/2026,8,UGM,Croissant,Makanan,1.0,22000,QRIS
+2383,29/11/2026,20,Seturan,Americano,Kopi,1.0,15000,Kartu
+2209,23/11/2026,13,UGM,Croissant,Makanan,1.0,22000,QRIS
+2277,25/11/2026,21,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1359,17/10/2026,9,Seturan,Latte,Kopi,2.0,Rp24.000,QRIS
+2061,16/11/2026,8,UGM,Croissant,Makanan,,22000,QRIS
+2020,14/11/2026,16,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+2001,13/11/2026,8,Seturan,Latte,Kopi,1.0,24000,Tunai
+1936,10/11/2026,11,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1755,02/11/2026,19,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+1421,20/10/2026,18,ugm,Croissant,Makanan,1.0,22000,QRIS
+1150,07/10/2026,21, UGM,Matcha,Non-kopi,1.0,25000,Tunai
+1010,01/10/2026,14,UGM,Croissant,Makanan,2.0,22000,Tunai
+2070,16/11/2026,13,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+2120,19/11/2026,12,UGM,Latte,Kopi,4.0,Rp24.000,Tunai
+2363,29/11/2026,10,ugm,Roti Bakar,Makanan,2.0,16000,QRIS
+1535,24/10/2026,11,Seturan,Latte,Kopi,1.0,24000,QRIS
+1549,24/10/2026,17,Kaliurang,Kopi Susu,Kopi,2.0,Rp18.000,QRIS
+1299,13/10/2026,17,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1977,12/11/2026,8,Seturan ,Americano,Kopi,1.0,15000,Tunai
+1123,05/10/2026,9,Kaliurang,Americano,Kopi,3.0,Rp15.000,QRIS
+2313,27/11/2026,7, UGM,Croissant,Makanan,2.0,22000,Kartu
+2160,20/11/2026,10,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+2320,27/11/2026,13,UGM,Americano,Kopi,4.0,15000,QRIS
+1710,31/10/2026,16,Seturan,Roti Bakar,Makanan,3.0,16000,QRIS
+2300,26/11/2026,20,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1770,03/11/2026,14,ugm,Kopi Susu,Kopi,2.0,18000,QRIS
+1089,04/10/2026,16,Seturan,Latte,Kopi,1.0,Rp24.000,QRIS
+2365,29/11/2026,8,UGM,Croissant,Makanan,1.0,22000,QRIS
+2033,15/11/2026,9,UGM,Croissant,Makanan,4.0,22000,QRIS
+1098,04/10/2026,11,kaliurang,Americano,Kopi,1.0,15000,QRIS
+2226,23/11/2026,19,Kaliurang,Latte,Kopi,1.0,Rp24.000,QRIS
+1349,16/10/2026,20,Kaliurang,Roti Bakar,Makanan,2.0,16000,QRIS
+1510,23/10/2026,18,UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1212,10/10/2026,21,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1704,31/10/2026,14,UGM,Americano,Kopi,1.0,Rp15.000,Tunai
+1747,02/11/2026,20,ugm,Kopi Susu,Kopi,4.0,18000,QRIS
+2046,15/11/2026,18,Kaliurang,Latte,Kopi,1.0,24000,QRIS
+1940,11/11/2026,11,UGM,Roti Bakar,Makanan,3.0,16000,QRIS
+2373,29/11/2026,9,Seturan,Latte,Kopi,1.0,24000,QRIS
+1840,06/11/2026,13,Kaliurang,Roti Bakar,Makanan,1.0,16000,Kartu
+2318,27/11/2026,17,UGM,Roti Bakar,Makanan,1.0,16000,Tunai
+1479,21/10/2026,12,Kaliurang,Kopi Susu,Kopi,3.0,18000,Tunai
+1492,22/10/2026,16,Seturan,Americano,Kopi,2.0,15000,Tunai
+1842,07/11/2026,8,UGM,Croissant,Makanan,1.0,Rp22.000,Kartu
+2071,16/11/2026,8,Seturan,Roti Bakar,Makanan,1.0,16000,Tunai
+1365,17/10/2026,10,KALIURANG,Kopi Susu,Kopi,3.0,18000,Tunai
+1297,13/10/2026,13,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+1050,02/10/2026,12,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+1225,10/10/2026,16,Seturan,Roti Bakar,Makanan,1.0,16000,Tunai
+2244,24/11/2026,7,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+2389,29/11/2026,19,Kaliurang,Americano,Kopi,1.0,15000,QRIS
+1851,07/11/2026,19,Seturan,Matcha,Non-kopi,1.0,25000,QRIS
+1648,28/10/2026,8,seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+2226,23/11/2026,19,Kaliurang,Latte,Kopi,1.0,Rp24.000,QRIS
+1563,25/10/2026,8,Seturan,Croissant,Makanan,1.0,22000,Tunai
+1623,28/10/2026,9,UGM,Latte,Kopi,1.0,24000,QRIS
+1621,27/10/2026,14,Kaliurang,Kopi Susu,Kopi,1.0,18000,Tunai
+2088,17/11/2026,18,UGM,Latte,Kopi,,24000,QRIS
+1805,05/11/2026,14,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1605,27/10/2026,10, UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2270,25/11/2026,9,Seturan,Roti Bakar,Makanan,1.0,16000,Kartu
+1443,20/10/2026,19,Seturan,Americano,Kopi,1.0,15000,Kartu
+2390,30/11/2026,17,UGM,Matcha,Non-kopi,3.0,25000,Tunai
+2025,14/11/2026,13,Kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1540,24/10/2026,18,Seturan,Kopi Susu,Kopi,1.0,18000,
+1768,03/11/2026,14,UGM,Matcha,Non-kopi,2.0,25000,QRIS
+1763,02/11/2026,17,kaliurang,Americano,Kopi,1.0,15000,Tunai
+1869,08/11/2026,7,seturan,Latte,Kopi,1.0,24000,
+1690,30/10/2026,7,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1188,08/10/2026,20,Seturan,Latte,Kopi,1.0,24000,QRIS
+1407,19/10/2026,9,Seturan,Americano,Kopi,1.0,15000,Tunai
+2012,13/11/2026,14,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2173,21/11/2026,11,Seturan,Croissant,Makanan,2.0,22000,QRIS
+1752,02/11/2026,18, UGM,Americano,Kopi,3.0,15000,Tunai
+2051,15/11/2026,12,Kaliurang,Americano,Kopi,1.0,15000,Tunai
+1462,21/10/2026,14,UGM,Americano,Kopi,1.0,Rp15.000,Kartu
+1671,29/10/2026,18,Seturan,Croissant,Makanan,4.0,Rp22.000,Kartu
+1656,28/10/2026,16,kaliurang,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+1786,03/11/2026,16,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+2084,17/11/2026,16,UGM,Roti Bakar,Makanan,3.0,16000,QRIS
+1715,31/10/2026,10,Kaliurang,Latte,Kopi,1.0,24000,Tunai
+1425,20/10/2026,13,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1044,02/10/2026,11,seturan,Americano,Kopi,1.0,15000,Tunai
+1662,29/10/2026,18,UGM,Americano,Kopi,2.0,15000,Tunai
+1636,28/10/2026,21,UGM,Croissant,Makanan,2.0,22000,QRIS
+1529,24/10/2026,20,UGM,Americano,Kopi,1.0,15000,QRIS
+1988,13/11/2026,14,UGM,Matcha,Non-kopi,2.0,Rp25.000,QRIS
+1219,10/10/2026,16,UGM,Croissant,Makanan,3.0,22000,QRIS
+1821,05/11/2026,12,KALIURANG,Americano,Kopi,1.0,15000,Kartu
+2173,21/11/2026,11,Seturan,Croissant,Makanan,2.0,22000,QRIS
+2381,29/11/2026,19,seturan,Latte,Kopi,3.0,24000,Tunai
+1856,07/11/2026,18,kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1610,27/10/2026,12,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1486,22/10/2026,8,UGM,Croissant,Makanan,2.0,22000,QRIS
+2150,20/11/2026,16,UGM,Latte,Kopi,1.0,24000,Tunai
+2018,14/11/2026,13,Kaliurang,Latte,Kopi,2.0,24000,QRIS
+2086,17/11/2026,9,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+1082,04/10/2026,18,Seturan,Matcha,Non-kopi,2.0,25000,Kartu
+1325,15/10/2026,18,kaliurang,Kopi Susu,Kopi,2.0,18000,Tunai
+2081,17/11/2026,7,UGM,Croissant,Makanan,2.0,22000,QRIS
+1020,01/10/2026,11,Seturan,Matcha,Non-kopi,1.0,Rp25.000,QRIS
+1455,21/10/2026,14,ugm,Kopi Susu,Kopi,2.0,18000,QRIS
+2111,18/11/2026,12,ugm,Latte,Kopi,2.0,Rp24.000,Kartu
+1839,06/11/2026,7,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1759,02/11/2026,9,Seturan ,Kopi Susu,Kopi,1.0,18000,Tunai
+2341,28/11/2026,17,Seturan,Croissant,Makanan,1.0,22000,QRIS
+1035,02/10/2026,8,UGM,Kopi Susu,Kopi,2.0,18000,
+1809,05/11/2026,13,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+2163,21/11/2026,9,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1905,09/11/2026,15, UGM,Roti Bakar,Makanan,1.0,16000,QRIS
+1801,04/11/2026,13,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+1097,04/10/2026,9,KALIURANG,Kopi Susu,Kopi,1.0,18000,Kartu
+2108,18/11/2026,9,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+1447,20/10/2026,21,Kaliurang,Croissant,Makanan,1.0,22000,Tunai
+1475,21/10/2026,18,seturan,Kopi Susu,Kopi,,18000,Kartu
+1367,17/10/2026,18,Kaliurang,Croissant,Makanan,1.0,22000,Kartu
+2385,29/11/2026,8,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS
+1761,02/11/2026,18,KALIURANG,Croissant,Makanan,1.0,22000,QRIS
+1919,09/11/2026,17,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1760,02/11/2026,13,Seturan,Latte,Kopi,1.0,24000,QRIS
+1393,18/10/2026,14,Kaliurang,Roti Bakar,Makanan,1.0,16000,QRIS
+2296,26/11/2026,14,seturan,Matcha,Non-kopi,1.0,Rp25.000,Tunai
+1507,23/10/2026,14,UGM,Latte,Kopi,,Rp24.000,Tunai
+1435,20/10/2026,17,seturan,Matcha,Non-kopi,2.0,25000,QRIS
+1649,28/10/2026,11,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1943,11/11/2026,12,UGM,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+2232,24/11/2026,18, UGM,Kopi Susu,Kopi,2.0,Rp18.000,Tunai
+2344,28/11/2026,9,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1384,18/10/2026,10,Seturan ,Americano,Kopi,2.0,Rp15.000,Kartu
+1133,06/10/2026,17,UGM,Kopi Susu,Kopi,2.0,18000,QRIS
+2075,16/11/2026,8,kaliurang,Americano,Kopi,1.0,15000,QRIS
+1973,12/11/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+2263,25/11/2026,19,UGM,Americano,Kopi,1.0,15000,Kartu
+1451,21/10/2026,11,UGM,Croissant,Makanan,2.0,22000,Tunai
+1032,02/10/2026,13,UGM,Latte,Kopi,3.0,24000,QRIS
+1122,05/10/2026,17,Seturan,Matcha,Non-kopi,1.0,25000,Tunai
+2236,24/11/2026,20,UGM,Latte,Kopi,1.0,24000,Tunai
+2376,29/11/2026,9,Seturan,Matcha,Non-kopi,1.0,25000,Tunai
+2327,27/11/2026,20,Seturan ,Kopi Susu,Kopi,1.0,18000,Tunai
+2113,18/11/2026,12, UGM,Americano,Kopi,1.0,Rp15.000,QRIS
+2350,28/11/2026,15,Kaliurang,Roti Bakar,Makanan,3.0,16000,QRIS
+2348,28/11/2026,19,KALIURANG,Matcha,Non-kopi,1.0,25000,QRIS
+1256,12/10/2026,10,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1893,08/11/2026,8,Kaliurang,Croissant,Makanan,1.0,22000,Tunai
+1360,17/10/2026,12,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1052,03/10/2026,11,ugm,Americano,Kopi,1.0,15000,Tunai
+1876,08/11/2026,20,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1939,10/11/2026,20,Kaliurang,Kopi Susu,Kopi,2.0,18000,QRIS
+1773,03/11/2026,17,UGM,Kopi Susu,Kopi,1.0,18000,QRIS
+2127,19/11/2026,10,Seturan,Croissant,Makanan,2.0,22000,Kartu
+2220,23/11/2026,9,Seturan,Croissant,Makanan,2.0,22000,QRIS
+1680,29/10/2026,16,Kaliurang,Latte,Kopi,2.0,24000,Tunai
+1806,05/11/2026,11,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1125,05/10/2026,7,Kaliurang,Croissant,Makanan,1.0,22000,Tunai
+1405,19/10/2026,9,seturan,Americano,Kopi,1.0,15000,Tunai
+1731,01/11/2026,18,seturan,Latte,Kopi,1.0,24000,Kartu
+2312,27/11/2026,16,UGM,Croissant,Makanan,1.0,22000,QRIS
+1832,06/11/2026,9,ugm,Latte,Kopi,2.0,24000,QRIS
+2072,16/11/2026,8,Seturan ,Americano,Kopi,3.0,Rp15.000,QRIS
+1726,01/11/2026,10,ugm,Latte,Kopi,2.0,24000,Kartu
+1588,26/10/2026,7,Seturan,Roti Bakar,Makanan,1.0,16000,Tunai
+1608,27/10/2026,13,Seturan,Kopi Susu,Kopi,1.0,18000,QRIS
+1434,20/10/2026,10,Seturan,Roti Bakar,Makanan,1.0,16000,Tunai
+1675,29/10/2026,14,Seturan,Kopi Susu,Kopi,1.0,Rp18.000,QRIS
+2288,26/11/2026,18,UGM,Kopi Susu,Kopi,1.0,18000,Tunai
+1361,17/10/2026,18,Kaliurang,Kopi Susu,Kopi,2.0,18000,Tunai
+2100,17/11/2026,13,Kaliurang,Kopi Susu,Kopi,1.0,18000,
+1467,21/10/2026,19,Seturan,Latte,Kopi,2.0,24000,Tunai
+1300,14/10/2026,21,UGM,Matcha,Non-kopi,1.0,25000,QRIS
+1494,22/10/2026,20,Seturan,Latte,Kopi,3.0,Rp24.000,Tunai
+1528,24/10/2026,17, UGM,Americano,Kopi,1.0,15000,
+2193,22/11/2026,16,Kaliurang,Kopi Susu,Kopi,1.0,18000,QRIS

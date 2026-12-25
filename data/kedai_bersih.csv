@@ -1,0 +1,1405 @@
+id,tanggal,jam,cabang,produk,kategori,jumlah,harga,bayar
+1001,2026-10-01,10,UGM,Croissant,Makanan,2,22000,Tunai
+1002,2026-10-01,13,UGM,Americano,Kopi,1,15000,QRIS
+1003,2026-10-01,13,UGM,Latte,Kopi,1,24000,Kartu
+1004,2026-10-01,18,UGM,Latte,Kopi,4,24000,QRIS
+1005,2026-10-01,9,UGM,Croissant,Makanan,1,22000,QRIS
+1006,2026-10-01,13,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1007,2026-10-01,14,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1008,2026-10-01,17,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1009,2026-10-01,19,UGM,Kopi Susu,Kopi,1,18000,Kartu
+1010,2026-10-01,14,UGM,Croissant,Makanan,2,22000,Tunai
+1011,2026-10-01,8,UGM,Latte,Kopi,3,24000,QRIS
+1012,2026-10-01,16,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1013,2026-10-01,9,UGM,Croissant,Makanan,4,22000,QRIS
+1014,2026-10-01,21,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1015,2026-10-01,19,Seturan,Matcha,Non-kopi,1,25000,Tunai
+1016,2026-10-01,20,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1017,2026-10-01,9,Seturan,Roti Bakar,Makanan,1,16000,Kartu
+1018,2026-10-01,16,Seturan,Latte,Kopi,1,24000,QRIS
+1019,2026-10-01,9,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1020,2026-10-01,11,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1021,2026-10-01,21,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1022,2026-10-02,16,UGM,Matcha,Non-kopi,1,25000,QRIS
+1023,2026-10-02,18,UGM,Roti Bakar,Makanan,1,16000,Kartu
+1024,2026-10-02,7,UGM,Matcha,Non-kopi,1,25000,QRIS
+1025,2026-10-02,18,UGM,Kopi Susu,Kopi,2,18000,Tunai
+1026,2026-10-02,14,UGM,Matcha,Non-kopi,1,25000,QRIS
+1027,2026-10-02,12,UGM,Kopi Susu,Kopi,1,18000,Kartu
+1028,2026-10-02,15,UGM,Americano,Kopi,1,15000,Kartu
+1029,2026-10-02,13,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1030,2026-10-02,19,UGM,Matcha,Non-kopi,1,25000,QRIS
+1031,2026-10-02,19,UGM,Americano,Kopi,3,15000,QRIS
+1032,2026-10-02,13,UGM,Latte,Kopi,3,24000,QRIS
+1033,2026-10-02,18,UGM,Matcha,Non-kopi,2,25000,Tunai
+1034,2026-10-02,21,UGM,Americano,Kopi,1,15000,QRIS
+1035,2026-10-02,8,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1036,2026-10-02,12,Seturan,Matcha,Non-kopi,2,25000,Tunai
+1037,2026-10-02,8,Seturan,Roti Bakar,Makanan,3,16000,QRIS
+1038,2026-10-02,20,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1039,2026-10-02,10,Seturan,Croissant,Makanan,1,22000,QRIS
+1040,2026-10-02,16,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1041,2026-10-02,11,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+1042,2026-10-02,17,Seturan,Latte,Kopi,1,24000,QRIS
+1043,2026-10-02,7,Seturan,Croissant,Makanan,2,22000,QRIS
+1044,2026-10-02,11,Seturan,Americano,Kopi,1,15000,Tunai
+1045,2026-10-02,18,Seturan,Americano,Kopi,2,15000,Tunai
+1046,2026-10-02,16,Kaliurang,Kopi Susu,Kopi,2,18000,Tunai
+1047,2026-10-02,19,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1048,2026-10-02,19,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1049,2026-10-02,17,Kaliurang,Kopi Susu,Kopi,1,18000,Kartu
+1050,2026-10-02,12,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1051,2026-10-03,12,UGM,Latte,Kopi,1,24000,QRIS
+1052,2026-10-03,11,UGM,Americano,Kopi,1,15000,Tunai
+1053,2026-10-03,15,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1054,2026-10-03,8,UGM,Croissant,Makanan,1,22000,Kartu
+1055,2026-10-03,10,UGM,Americano,Kopi,1,15000,QRIS
+1056,2026-10-03,12,Seturan,Matcha,Non-kopi,1,25000,Tunai
+1057,2026-10-03,18,Seturan,Croissant,Makanan,2,22000,QRIS
+1058,2026-10-03,8,Seturan,Latte,Kopi,1,24000,QRIS
+1059,2026-10-03,14,Seturan,Matcha,Non-kopi,3,25000,QRIS
+1060,2026-10-03,9,Seturan,Croissant,Makanan,2,22000,Kartu
+1061,2026-10-03,20,Seturan,Croissant,Makanan,2,22000,QRIS
+1062,2026-10-03,16,Seturan,Kopi Susu,Kopi,2,18000,Tunai
+1063,2026-10-03,17,Seturan,Americano,Kopi,1,15000,QRIS
+1064,2026-10-03,7,Seturan,Croissant,Makanan,1,22000,QRIS
+1065,2026-10-03,8,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1066,2026-10-03,15,Kaliurang,Americano,Kopi,2,15000,QRIS
+1067,2026-10-03,20,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1068,2026-10-03,13,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1069,2026-10-03,17,Kaliurang,Americano,Kopi,1,15000,Kartu
+1070,2026-10-03,19,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1071,2026-10-03,9,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1072,2026-10-03,9,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1073,2026-10-03,10,Kaliurang,Latte,Kopi,1,24000,Tunai
+1074,2026-10-03,14,Kaliurang,Americano,Kopi,2,15000,Tunai
+1075,2026-10-03,9,Kaliurang,Croissant,Makanan,4,22000,Kartu
+1076,2026-10-04,11,UGM,Latte,Kopi,1,24000,QRIS
+1077,2026-10-04,13,UGM,Roti Bakar,Makanan,2,16000,Tunai
+1078,2026-10-04,18,UGM,Matcha,Non-kopi,2,25000,Tunai
+1079,2026-10-04,18,UGM,Americano,Kopi,1,15000,Tunai
+1080,2026-10-04,9,UGM,Roti Bakar,Makanan,1,16000,Kartu
+1081,2026-10-04,9,UGM,Croissant,Makanan,4,22000,QRIS
+1082,2026-10-04,18,Seturan,Matcha,Non-kopi,2,25000,Kartu
+1083,2026-10-04,13,Seturan,Americano,Kopi,2,15000,Tunai
+1084,2026-10-04,11,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1085,2026-10-04,18,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1086,2026-10-04,20,Seturan,Americano,Kopi,1,15000,Tunai
+1087,2026-10-04,14,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1088,2026-10-04,15,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1089,2026-10-04,16,Seturan,Latte,Kopi,1,24000,QRIS
+1090,2026-10-04,9,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1091,2026-10-04,18,Seturan,Matcha,Non-kopi,1,25000,Tunai
+1092,2026-10-04,13,Seturan,Latte,Kopi,2,24000,Tunai
+1093,2026-10-04,16,Seturan,Americano,Kopi,1,15000,QRIS
+1094,2026-10-04,18,Seturan,Americano,Kopi,1,15000,Tunai
+1095,2026-10-04,12,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1096,2026-10-04,17,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1097,2026-10-04,9,Kaliurang,Kopi Susu,Kopi,1,18000,Kartu
+1098,2026-10-04,11,Kaliurang,Americano,Kopi,1,15000,QRIS
+1099,2026-10-04,20,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1100,2026-10-04,19,Kaliurang,Latte,Kopi,2,24000,QRIS
+1101,2026-10-04,19,Kaliurang,Americano,Kopi,1,15000,QRIS
+1102,2026-10-04,13,Kaliurang,Croissant,Makanan,2,22000,QRIS
+1103,2026-10-05,12,UGM,Latte,Kopi,1,24000,QRIS
+1104,2026-10-05,17,UGM,Matcha,Non-kopi,1,25000,Tunai
+1105,2026-10-05,18,UGM,Americano,Kopi,1,15000,Tunai
+1106,2026-10-05,10,UGM,Latte,Kopi,2,24000,QRIS
+1107,2026-10-05,13,UGM,Latte,Kopi,2,24000,QRIS
+1108,2026-10-05,21,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1109,2026-10-05,8,UGM,Americano,Kopi,2,15000,QRIS
+1110,2026-10-05,8,UGM,Americano,Kopi,1,15000,Kartu
+1111,2026-10-05,17,UGM,Latte,Kopi,2,24000,Tunai
+1112,2026-10-05,11,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1113,2026-10-05,9,UGM,Americano,Kopi,1,15000,QRIS
+1114,2026-10-05,9,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1115,2026-10-05,9,UGM,Croissant,Makanan,1,22000,QRIS
+1116,2026-10-05,20,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+1117,2026-10-05,17,Seturan,Latte,Kopi,2,24000,QRIS
+1118,2026-10-05,20,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1119,2026-10-05,7,Seturan,Croissant,Makanan,4,22000,Tunai
+1120,2026-10-05,17,Seturan,Matcha,Non-kopi,1,25000,Kartu
+1121,2026-10-05,16,Seturan,Americano,Kopi,1,15000,QRIS
+1122,2026-10-05,17,Seturan,Matcha,Non-kopi,1,25000,Tunai
+1123,2026-10-05,9,Kaliurang,Americano,Kopi,3,15000,QRIS
+1124,2026-10-05,19,Kaliurang,Matcha,Non-kopi,2,25000,QRIS
+1125,2026-10-05,7,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1126,2026-10-06,10,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1127,2026-10-06,18,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1128,2026-10-06,15,UGM,Croissant,Makanan,1,22000,QRIS
+1129,2026-10-06,18,UGM,Latte,Kopi,1,24000,Tunai
+1130,2026-10-06,13,UGM,Croissant,Makanan,1,22000,Tunai
+1131,2026-10-06,16,UGM,Matcha,Non-kopi,1,25000,Tunai
+1132,2026-10-06,17,UGM,Americano,Kopi,1,15000,Kartu
+1133,2026-10-06,17,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1134,2026-10-06,13,UGM,Croissant,Makanan,1,22000,QRIS
+1135,2026-10-06,10,UGM,Croissant,Makanan,1,22000,QRIS
+1136,2026-10-06,8,UGM,Croissant,Makanan,2,22000,Kartu
+1137,2026-10-06,10,UGM,Latte,Kopi,1,24000,QRIS
+1138,2026-10-06,14,Seturan,Americano,Kopi,2,15000,QRIS
+1139,2026-10-06,10,Seturan,Croissant,Makanan,1,22000,Kartu
+1140,2026-10-06,11,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1141,2026-10-06,8,Seturan,Latte,Kopi,1,24000,Tunai
+1142,2026-10-06,11,Seturan,Latte,Kopi,2,24000,QRIS
+1143,2026-10-06,18,Seturan,Latte,Kopi,1,24000,QRIS
+1144,2026-10-06,14,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1145,2026-10-06,12,Kaliurang,Latte,Kopi,2,24000,QRIS
+1146,2026-10-06,8,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1147,2026-10-06,9,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1148,2026-10-06,9,Kaliurang,Americano,Kopi,1,15000,QRIS
+1149,2026-10-07,18,UGM,Americano,Kopi,1,15000,QRIS
+1150,2026-10-07,21,UGM,Matcha,Non-kopi,1,25000,Tunai
+1151,2026-10-07,11,UGM,Croissant,Makanan,1,22000,Tunai
+1152,2026-10-07,9,UGM,Americano,Kopi,1,15000,QRIS
+1153,2026-10-07,8,UGM,Croissant,Makanan,1,22000,QRIS
+1154,2026-10-07,13,UGM,Americano,Kopi,1,15000,QRIS
+1155,2026-10-07,7,UGM,Americano,Kopi,1,15000,QRIS
+1156,2026-10-07,18,UGM,Americano,Kopi,3,15000,Kartu
+1157,2026-10-07,11,UGM,Matcha,Non-kopi,1,25000,QRIS
+1158,2026-10-07,13,UGM,Latte,Kopi,3,24000,QRIS
+1159,2026-10-07,8,Seturan,Americano,Kopi,1,15000,Kartu
+1160,2026-10-07,16,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1161,2026-10-07,15,Seturan,Matcha,Non-kopi,2,25000,Kartu
+1162,2026-10-07,9,Seturan,Croissant,Makanan,2,22000,Kartu
+1163,2026-10-07,21,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+1164,2026-10-07,20,Seturan,Americano,Kopi,3,15000,QRIS
+1165,2026-10-07,12,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1166,2026-10-07,18,Kaliurang,Latte,Kopi,2,24000,Tunai
+1167,2026-10-07,9,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1168,2026-10-07,12,Kaliurang,Americano,Kopi,2,15000,QRIS
+1169,2026-10-08,16,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1170,2026-10-08,10,UGM,Americano,Kopi,1,15000,QRIS
+1171,2026-10-08,17,UGM,Kopi Susu,Kopi,4,18000,QRIS
+1172,2026-10-08,10,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1173,2026-10-08,21,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1174,2026-10-08,16,UGM,Matcha,Non-kopi,1,25000,QRIS
+1175,2026-10-08,7,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1176,2026-10-08,11,UGM,Kopi Susu,Kopi,1,18000,Kartu
+1177,2026-10-08,13,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1178,2026-10-08,10,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1179,2026-10-08,11,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1180,2026-10-08,8,UGM,Croissant,Makanan,1,22000,Kartu
+1181,2026-10-08,11,UGM,Americano,Kopi,1,15000,Tunai
+1182,2026-10-08,7,Seturan,Croissant,Makanan,1,22000,Tunai
+1183,2026-10-08,18,Seturan,Croissant,Makanan,1,22000,QRIS
+1184,2026-10-08,7,Seturan,Croissant,Makanan,1,22000,Tunai
+1185,2026-10-08,12,Seturan,Americano,Kopi,1,15000,QRIS
+1186,2026-10-08,13,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1187,2026-10-08,19,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1188,2026-10-08,20,Seturan,Latte,Kopi,1,24000,QRIS
+1189,2026-10-08,21,Seturan,Latte,Kopi,1,24000,QRIS
+1190,2026-10-08,14,Seturan,Americano,Kopi,3,15000,Kartu
+1191,2026-10-08,16,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1192,2026-10-08,18,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1193,2026-10-08,13,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1194,2026-10-09,8,UGM,Croissant,Makanan,1,22000,QRIS
+1195,2026-10-09,14,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1196,2026-10-09,20,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1197,2026-10-09,19,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1198,2026-10-09,17,UGM,Americano,Kopi,1,15000,Kartu
+1199,2026-10-09,8,UGM,Croissant,Makanan,1,22000,QRIS
+1200,2026-10-09,8,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1201,2026-10-09,21,UGM,Roti Bakar,Makanan,3,16000,Tunai
+1202,2026-10-09,9,UGM,Croissant,Makanan,2,22000,Tunai
+1203,2026-10-09,18,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1204,2026-10-09,10,Seturan,Croissant,Makanan,1,22000,QRIS
+1205,2026-10-09,13,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1206,2026-10-09,12,Seturan,Americano,Kopi,3,15000,QRIS
+1207,2026-10-09,17,Seturan,Americano,Kopi,3,15000,QRIS
+1208,2026-10-09,14,Seturan,Croissant,Makanan,2,22000,QRIS
+1209,2026-10-09,10,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1210,2026-10-09,8,Kaliurang,Americano,Kopi,1,15000,QRIS
+1211,2026-10-10,8,UGM,Latte,Kopi,2,24000,QRIS
+1212,2026-10-10,21,UGM,Matcha,Non-kopi,1,25000,QRIS
+1213,2026-10-10,18,UGM,Kopi Susu,Kopi,2,18000,Tunai
+1214,2026-10-10,14,UGM,Croissant,Makanan,1,22000,QRIS
+1215,2026-10-10,10,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1216,2026-10-10,20,UGM,Roti Bakar,Makanan,1,16000,Kartu
+1217,2026-10-10,16,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1218,2026-10-10,15,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1219,2026-10-10,16,UGM,Croissant,Makanan,3,22000,QRIS
+1220,2026-10-10,12,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+1221,2026-10-10,17,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1222,2026-10-10,19,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1223,2026-10-10,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1224,2026-10-10,15,Seturan,Matcha,Non-kopi,2,25000,QRIS
+1225,2026-10-10,16,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+1226,2026-10-10,8,Seturan,Croissant,Makanan,3,22000,Tunai
+1227,2026-10-10,19,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1228,2026-10-10,10,Seturan,Americano,Kopi,2,15000,Kartu
+1229,2026-10-10,7,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1230,2026-10-10,14,Seturan,Matcha,Non-kopi,2,25000,QRIS
+1231,2026-10-10,12,Kaliurang,Latte,Kopi,1,24000,Kartu
+1232,2026-10-10,11,Kaliurang,Americano,Kopi,1,15000,Kartu
+1233,2026-10-10,17,Kaliurang,Americano,Kopi,2,15000,QRIS
+1234,2026-10-10,21,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1235,2026-10-10,10,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1236,2026-10-11,8,UGM,Croissant,Makanan,1,22000,Tunai
+1237,2026-10-11,20,UGM,Croissant,Makanan,1,22000,QRIS
+1238,2026-10-11,14,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1239,2026-10-11,20,UGM,Americano,Kopi,1,15000,QRIS
+1240,2026-10-11,11,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1241,2026-10-11,8,UGM,Matcha,Non-kopi,3,25000,Kartu
+1242,2026-10-11,20,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1243,2026-10-11,20,Seturan,Roti Bakar,Makanan,2,16000,Tunai
+1244,2026-10-11,19,Seturan,Americano,Kopi,1,15000,Tunai
+1245,2026-10-11,8,Seturan,Americano,Kopi,1,15000,QRIS
+1246,2026-10-11,20,Seturan,Kopi Susu,Kopi,4,18000,Kartu
+1247,2026-10-11,19,Kaliurang,Latte,Kopi,2,24000,Tunai
+1248,2026-10-11,7,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1249,2026-10-11,18,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1250,2026-10-11,9,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1251,2026-10-11,20,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1252,2026-10-12,8,UGM,Matcha,Non-kopi,1,25000,Tunai
+1253,2026-10-12,9,UGM,Americano,Kopi,1,15000,Kartu
+1254,2026-10-12,17,UGM,Americano,Kopi,2,15000,QRIS
+1255,2026-10-12,12,UGM,Americano,Kopi,1,15000,QRIS
+1256,2026-10-12,10,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1257,2026-10-12,19,UGM,Americano,Kopi,1,15000,Kartu
+1258,2026-10-12,11,UGM,Latte,Kopi,1,24000,Tunai
+1259,2026-10-12,20,UGM,Kopi Susu,Kopi,4,18000,Tunai
+1260,2026-10-12,18,UGM,Latte,Kopi,3,24000,QRIS
+1261,2026-10-12,17,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1262,2026-10-12,9,UGM,Kopi Susu,Kopi,2,18000,Tunai
+1263,2026-10-12,11,UGM,Matcha,Non-kopi,1,25000,Tunai
+1264,2026-10-12,15,Seturan,Latte,Kopi,3,24000,Kartu
+1265,2026-10-12,8,Seturan,Matcha,Non-kopi,2,25000,QRIS
+1266,2026-10-12,11,Seturan,Latte,Kopi,1,24000,Tunai
+1267,2026-10-12,16,Seturan,Matcha,Non-kopi,1,25000,Tunai
+1268,2026-10-12,11,Seturan,Latte,Kopi,1,24000,QRIS
+1269,2026-10-12,7,Seturan,Croissant,Makanan,1,22000,QRIS
+1270,2026-10-12,17,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1271,2026-10-12,16,Seturan,Kopi Susu,Kopi,3,18000,QRIS
+1272,2026-10-12,10,Kaliurang,Matcha,Non-kopi,1,25000,Tunai
+1273,2026-10-12,9,Kaliurang,Latte,Kopi,1,24000,Tunai
+1274,2026-10-12,18,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1275,2026-10-13,9,UGM,Americano,Kopi,3,15000,QRIS
+1276,2026-10-13,12,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1277,2026-10-13,18,UGM,Kopi Susu,Kopi,2,18000,Tunai
+1278,2026-10-13,13,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1279,2026-10-13,9,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1280,2026-10-13,18,UGM,Roti Bakar,Makanan,2,16000,Tunai
+1281,2026-10-13,9,UGM,Croissant,Makanan,2,22000,Tunai
+1282,2026-10-13,19,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1283,2026-10-13,11,UGM,Americano,Kopi,1,15000,QRIS
+1284,2026-10-13,12,UGM,Americano,Kopi,2,15000,Tunai
+1285,2026-10-13,17,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1286,2026-10-13,8,UGM,Americano,Kopi,1,15000,Tunai
+1287,2026-10-13,21,Seturan,Americano,Kopi,1,15000,Kartu
+1288,2026-10-13,8,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+1289,2026-10-13,9,Seturan,Croissant,Makanan,1,22000,QRIS
+1290,2026-10-13,20,Seturan,Latte,Kopi,4,24000,Tunai
+1291,2026-10-13,9,Seturan,Croissant,Makanan,1,22000,Kartu
+1292,2026-10-13,11,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1293,2026-10-13,13,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1294,2026-10-13,18,Seturan,Latte,Kopi,1,24000,QRIS
+1295,2026-10-13,8,Kaliurang,Croissant,Makanan,3,22000,Tunai
+1296,2026-10-13,19,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1297,2026-10-13,13,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1298,2026-10-13,8,Kaliurang,Kopi Susu,Kopi,2,18000,Tunai
+1299,2026-10-13,17,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1300,2026-10-14,21,UGM,Matcha,Non-kopi,1,25000,QRIS
+1301,2026-10-14,18,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1302,2026-10-14,11,UGM,Latte,Kopi,2,24000,QRIS
+1303,2026-10-14,9,UGM,Croissant,Makanan,2,22000,Tunai
+1304,2026-10-14,21,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1305,2026-10-14,17,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1306,2026-10-14,17,UGM,Americano,Kopi,1,15000,Kartu
+1307,2026-10-14,13,UGM,Matcha,Non-kopi,1,25000,QRIS
+1308,2026-10-14,12,Seturan,Americano,Kopi,1,15000,Tunai
+1309,2026-10-14,7,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1310,2026-10-14,10,Seturan,Croissant,Makanan,2,22000,Tunai
+1311,2026-10-14,17,Kaliurang,Croissant,Makanan,2,22000,Tunai
+1312,2026-10-14,13,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1313,2026-10-14,13,Kaliurang,Americano,Kopi,2,15000,Tunai
+1314,2026-10-15,12,UGM,Americano,Kopi,3,15000,Kartu
+1315,2026-10-15,21,UGM,Matcha,Non-kopi,2,25000,QRIS
+1316,2026-10-15,12,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1317,2026-10-15,8,UGM,Americano,Kopi,2,15000,QRIS
+1318,2026-10-15,9,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1319,2026-10-15,9,UGM,Croissant,Makanan,1,22000,QRIS
+1320,2026-10-15,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1321,2026-10-15,12,Seturan,Latte,Kopi,1,24000,QRIS
+1322,2026-10-15,18,Seturan,Latte,Kopi,1,24000,Tunai
+1323,2026-10-15,18,Seturan,Croissant,Makanan,2,22000,Tunai
+1324,2026-10-15,8,Kaliurang,Croissant,Makanan,2,22000,Tunai
+1325,2026-10-15,18,Kaliurang,Kopi Susu,Kopi,2,18000,Tunai
+1326,2026-10-15,7,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1327,2026-10-15,14,Kaliurang,Americano,Kopi,2,15000,QRIS
+1328,2026-10-16,17,UGM,Matcha,Non-kopi,2,25000,QRIS
+1329,2026-10-16,20,UGM,Latte,Kopi,1,24000,QRIS
+1330,2026-10-16,14,UGM,Latte,Kopi,1,24000,QRIS
+1331,2026-10-16,12,UGM,Croissant,Makanan,1,22000,QRIS
+1332,2026-10-16,13,UGM,Kopi Susu,Kopi,1,18000,Kartu
+1333,2026-10-16,10,UGM,Latte,Kopi,1,24000,Kartu
+1334,2026-10-16,20,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1335,2026-10-16,9,UGM,Matcha,Non-kopi,2,25000,Tunai
+1336,2026-10-16,7,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1337,2026-10-16,13,UGM,Croissant,Makanan,1,22000,QRIS
+1338,2026-10-16,10,UGM,Croissant,Makanan,1,22000,QRIS
+1339,2026-10-16,16,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1340,2026-10-16,15,Seturan,Latte,Kopi,1,24000,Tunai
+1341,2026-10-16,13,Seturan,Latte,Kopi,1,24000,QRIS
+1342,2026-10-16,12,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1343,2026-10-16,10,Seturan,Croissant,Makanan,1,22000,QRIS
+1344,2026-10-16,11,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1345,2026-10-16,17,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+1346,2026-10-16,13,Seturan,Americano,Kopi,1,15000,Kartu
+1347,2026-10-16,10,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1348,2026-10-16,19,Kaliurang,Kopi Susu,Kopi,1,18000,Kartu
+1349,2026-10-16,20,Kaliurang,Roti Bakar,Makanan,2,16000,QRIS
+1350,2026-10-17,21,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1351,2026-10-17,7,UGM,Croissant,Makanan,3,22000,Tunai
+1352,2026-10-17,18,Seturan,Americano,Kopi,2,15000,Kartu
+1353,2026-10-17,16,Seturan,Americano,Kopi,3,15000,Kartu
+1354,2026-10-17,11,Seturan,Kopi Susu,Kopi,2,18000,Tunai
+1355,2026-10-17,9,Seturan,Latte,Kopi,3,24000,QRIS
+1356,2026-10-17,9,Seturan,Kopi Susu,Kopi,4,18000,QRIS
+1357,2026-10-17,13,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1358,2026-10-17,19,Seturan,Kopi Susu,Kopi,3,18000,Tunai
+1359,2026-10-17,9,Seturan,Latte,Kopi,2,24000,QRIS
+1360,2026-10-17,12,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1361,2026-10-17,18,Kaliurang,Kopi Susu,Kopi,2,18000,Tunai
+1362,2026-10-17,19,Kaliurang,Roti Bakar,Makanan,2,16000,Kartu
+1363,2026-10-17,10,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1364,2026-10-17,17,Kaliurang,Matcha,Non-kopi,1,25000,Kartu
+1365,2026-10-17,10,Kaliurang,Kopi Susu,Kopi,3,18000,Tunai
+1366,2026-10-17,11,Kaliurang,Americano,Kopi,2,15000,QRIS
+1367,2026-10-17,18,Kaliurang,Croissant,Makanan,1,22000,Kartu
+1368,2026-10-17,12,Kaliurang,Matcha,Non-kopi,2,25000,QRIS
+1369,2026-10-17,14,Kaliurang,Latte,Kopi,1,24000,QRIS
+1370,2026-10-17,21,Kaliurang,Roti Bakar,Makanan,1,16000,Kartu
+1371,2026-10-17,14,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1372,2026-10-18,12,UGM,Americano,Kopi,1,15000,QRIS
+1373,2026-10-18,11,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1374,2026-10-18,15,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1375,2026-10-18,13,UGM,Latte,Kopi,1,24000,QRIS
+1376,2026-10-18,19,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1377,2026-10-18,8,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1378,2026-10-18,18,UGM,Latte,Kopi,3,24000,QRIS
+1379,2026-10-18,14,UGM,Matcha,Non-kopi,3,25000,Tunai
+1380,2026-10-18,16,UGM,Americano,Kopi,1,15000,QRIS
+1381,2026-10-18,20,UGM,Croissant,Makanan,2,22000,Kartu
+1382,2026-10-18,10,Seturan,Americano,Kopi,1,15000,QRIS
+1383,2026-10-18,13,Seturan,Croissant,Makanan,1,22000,Tunai
+1384,2026-10-18,10,Seturan,Americano,Kopi,2,15000,Kartu
+1385,2026-10-18,19,Seturan,Kopi Susu,Kopi,2,18000,Tunai
+1386,2026-10-18,12,Seturan,Matcha,Non-kopi,3,25000,QRIS
+1387,2026-10-18,20,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1388,2026-10-18,10,Seturan,Latte,Kopi,1,24000,Tunai
+1389,2026-10-18,18,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1390,2026-10-18,20,Seturan,Croissant,Makanan,1,22000,QRIS
+1391,2026-10-18,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1392,2026-10-18,19,Kaliurang,Americano,Kopi,2,15000,QRIS
+1393,2026-10-18,14,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1394,2026-10-18,18,Kaliurang,Americano,Kopi,2,15000,QRIS
+1395,2026-10-18,9,Kaliurang,Kopi Susu,Kopi,3,18000,QRIS
+1396,2026-10-18,10,Kaliurang,Latte,Kopi,2,24000,QRIS
+1397,2026-10-18,9,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1398,2026-10-18,14,Kaliurang,Roti Bakar,Makanan,2,16000,QRIS
+1399,2026-10-18,14,Kaliurang,Matcha,Non-kopi,2,25000,QRIS
+1400,2026-10-19,18,UGM,Latte,Kopi,2,24000,QRIS
+1401,2026-10-19,20,UGM,Americano,Kopi,3,15000,QRIS
+1402,2026-10-19,15,UGM,Croissant,Makanan,2,22000,Tunai
+1403,2026-10-19,9,UGM,Latte,Kopi,1,24000,QRIS
+1404,2026-10-19,13,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1405,2026-10-19,9,Seturan,Americano,Kopi,1,15000,Tunai
+1406,2026-10-19,21,Seturan,Latte,Kopi,1,24000,QRIS
+1407,2026-10-19,9,Seturan,Americano,Kopi,1,15000,Tunai
+1408,2026-10-19,17,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1409,2026-10-19,16,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1410,2026-10-19,14,Kaliurang,Matcha,Non-kopi,2,25000,Tunai
+1411,2026-10-19,9,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1412,2026-10-19,8,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1413,2026-10-19,12,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1414,2026-10-20,20,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1415,2026-10-20,19,UGM,Matcha,Non-kopi,1,25000,Tunai
+1416,2026-10-20,19,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1417,2026-10-20,19,UGM,Matcha,Non-kopi,1,25000,Tunai
+1418,2026-10-20,17,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1419,2026-10-20,11,UGM,Latte,Kopi,4,24000,Tunai
+1420,2026-10-20,14,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1421,2026-10-20,18,UGM,Croissant,Makanan,1,22000,QRIS
+1422,2026-10-20,14,UGM,Matcha,Non-kopi,1,25000,QRIS
+1423,2026-10-20,13,UGM,Matcha,Non-kopi,1,25000,QRIS
+1424,2026-10-20,8,UGM,Kopi Susu,Kopi,2,18000,Tunai
+1425,2026-10-20,13,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1426,2026-10-20,14,UGM,Latte,Kopi,1,24000,QRIS
+1427,2026-10-20,16,UGM,Latte,Kopi,1,24000,QRIS
+1428,2026-10-20,17,UGM,Americano,Kopi,1,15000,QRIS
+1429,2026-10-20,18,UGM,Americano,Kopi,1,15000,Kartu
+1430,2026-10-20,10,Seturan,Latte,Kopi,1,24000,Kartu
+1431,2026-10-20,11,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+1432,2026-10-20,12,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1433,2026-10-20,18,Seturan,Roti Bakar,Makanan,1,16000,Kartu
+1434,2026-10-20,10,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+1435,2026-10-20,17,Seturan,Matcha,Non-kopi,2,25000,QRIS
+1436,2026-10-20,14,Seturan,Americano,Kopi,2,15000,Kartu
+1437,2026-10-20,9,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1438,2026-10-20,15,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1439,2026-10-20,11,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1440,2026-10-20,16,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+1441,2026-10-20,21,Seturan,Croissant,Makanan,1,22000,Tunai
+1442,2026-10-20,13,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+1443,2026-10-20,19,Seturan,Americano,Kopi,1,15000,Kartu
+1444,2026-10-20,10,Kaliurang,Kopi Susu,Kopi,3,18000,QRIS
+1445,2026-10-20,17,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1446,2026-10-20,9,Kaliurang,Matcha,Non-kopi,2,25000,QRIS
+1447,2026-10-20,21,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1448,2026-10-20,10,Kaliurang,Roti Bakar,Makanan,3,16000,QRIS
+1449,2026-10-20,21,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1450,2026-10-20,9,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1451,2026-10-21,11,UGM,Croissant,Makanan,2,22000,Tunai
+1452,2026-10-21,21,UGM,Kopi Susu,Kopi,2,18000,Tunai
+1453,2026-10-21,18,UGM,Matcha,Non-kopi,1,25000,QRIS
+1454,2026-10-21,18,UGM,Latte,Kopi,1,24000,QRIS
+1455,2026-10-21,14,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1456,2026-10-21,18,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1457,2026-10-21,18,UGM,Latte,Kopi,1,24000,Kartu
+1458,2026-10-21,17,UGM,Americano,Kopi,2,15000,QRIS
+1459,2026-10-21,20,UGM,Kopi Susu,Kopi,4,18000,QRIS
+1460,2026-10-21,18,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1461,2026-10-21,7,UGM,Croissant,Makanan,2,22000,QRIS
+1462,2026-10-21,14,UGM,Americano,Kopi,1,15000,Kartu
+1463,2026-10-21,14,UGM,Matcha,Non-kopi,2,25000,Tunai
+1464,2026-10-21,10,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1465,2026-10-21,10,Seturan,Croissant,Makanan,1,22000,QRIS
+1466,2026-10-21,7,Seturan,Matcha,Non-kopi,2,25000,Tunai
+1467,2026-10-21,19,Seturan,Latte,Kopi,2,24000,Tunai
+1468,2026-10-21,20,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1469,2026-10-21,12,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1470,2026-10-21,7,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1471,2026-10-21,21,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1472,2026-10-21,10,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+1473,2026-10-21,12,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1474,2026-10-21,7,Seturan,Kopi Susu,Kopi,3,18000,Tunai
+1475,2026-10-21,18,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+1476,2026-10-21,10,Kaliurang,Kopi Susu,Kopi,2,18000,Tunai
+1477,2026-10-21,9,Kaliurang,Kopi Susu,Kopi,3,18000,QRIS
+1478,2026-10-21,9,Kaliurang,Latte,Kopi,2,24000,Kartu
+1479,2026-10-21,12,Kaliurang,Kopi Susu,Kopi,3,18000,Tunai
+1480,2026-10-21,19,Kaliurang,Americano,Kopi,1,15000,QRIS
+1481,2026-10-21,19,Kaliurang,Roti Bakar,Makanan,1,16000,Tunai
+1482,2026-10-21,12,Kaliurang,Americano,Kopi,1,15000,QRIS
+1483,2026-10-21,10,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1484,2026-10-21,18,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1485,2026-10-22,15,UGM,Latte,Kopi,3,24000,Tunai
+1486,2026-10-22,8,UGM,Croissant,Makanan,2,22000,QRIS
+1487,2026-10-22,13,UGM,Matcha,Non-kopi,2,25000,Tunai
+1488,2026-10-22,9,UGM,Croissant,Makanan,2,22000,Tunai
+1489,2026-10-22,12,UGM,Roti Bakar,Makanan,3,16000,Tunai
+1490,2026-10-22,12,UGM,Latte,Kopi,1,24000,Tunai
+1491,2026-10-22,7,Seturan,Croissant,Makanan,1,22000,QRIS
+1492,2026-10-22,16,Seturan,Americano,Kopi,2,15000,Tunai
+1493,2026-10-22,17,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1494,2026-10-22,20,Seturan,Latte,Kopi,3,24000,Tunai
+1495,2026-10-22,16,Seturan,Americano,Kopi,1,15000,QRIS
+1496,2026-10-22,9,Seturan,Americano,Kopi,1,15000,QRIS
+1497,2026-10-22,10,Seturan,Latte,Kopi,1,24000,Tunai
+1498,2026-10-22,21,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1499,2026-10-22,16,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1500,2026-10-22,17,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1501,2026-10-22,17,Kaliurang,Croissant,Makanan,1,22000,Kartu
+1502,2026-10-22,16,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1503,2026-10-22,17,Kaliurang,Roti Bakar,Makanan,2,16000,Kartu
+1504,2026-10-23,13,UGM,Matcha,Non-kopi,1,25000,Tunai
+1505,2026-10-23,17,UGM,Latte,Kopi,1,24000,QRIS
+1506,2026-10-23,9,UGM,Croissant,Makanan,1,22000,QRIS
+1507,2026-10-23,14,UGM,Latte,Kopi,3,24000,Tunai
+1508,2026-10-23,21,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1509,2026-10-23,20,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1510,2026-10-23,18,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1511,2026-10-23,19,UGM,Latte,Kopi,2,24000,QRIS
+1512,2026-10-23,9,UGM,Croissant,Makanan,2,22000,Kartu
+1513,2026-10-23,15,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1514,2026-10-23,14,UGM,Americano,Kopi,1,15000,Kartu
+1515,2026-10-23,18,UGM,Americano,Kopi,2,15000,Tunai
+1516,2026-10-23,18,UGM,Latte,Kopi,3,24000,QRIS
+1517,2026-10-23,8,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1518,2026-10-23,17,Seturan,Americano,Kopi,1,15000,Kartu
+1519,2026-10-23,16,Seturan,Croissant,Makanan,2,22000,Kartu
+1520,2026-10-23,8,Seturan,Americano,Kopi,1,15000,Kartu
+1521,2026-10-23,14,Kaliurang,Roti Bakar,Makanan,1,16000,Kartu
+1522,2026-10-23,12,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1523,2026-10-23,13,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1524,2026-10-24,10,UGM,Roti Bakar,Makanan,3,16000,QRIS
+1525,2026-10-24,9,UGM,Croissant,Makanan,1,22000,QRIS
+1526,2026-10-24,13,UGM,Latte,Kopi,1,24000,QRIS
+1527,2026-10-24,10,UGM,Croissant,Makanan,2,22000,QRIS
+1528,2026-10-24,17,UGM,Americano,Kopi,1,15000,QRIS
+1529,2026-10-24,20,UGM,Americano,Kopi,1,15000,QRIS
+1530,2026-10-24,8,Seturan,Latte,Kopi,1,24000,QRIS
+1531,2026-10-24,12,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+1532,2026-10-24,13,Seturan,Kopi Susu,Kopi,3,18000,Kartu
+1533,2026-10-24,18,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1534,2026-10-24,15,Seturan,Croissant,Makanan,4,22000,Kartu
+1535,2026-10-24,11,Seturan,Latte,Kopi,1,24000,QRIS
+1536,2026-10-24,8,Seturan,Croissant,Makanan,1,22000,QRIS
+1537,2026-10-24,17,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1538,2026-10-24,17,Seturan,Matcha,Non-kopi,2,25000,Tunai
+1539,2026-10-24,15,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1540,2026-10-24,18,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1541,2026-10-24,13,Seturan,Croissant,Makanan,2,22000,QRIS
+1542,2026-10-24,10,Seturan,Croissant,Makanan,1,22000,Tunai
+1543,2026-10-24,17,Seturan,Roti Bakar,Makanan,2,16000,Kartu
+1544,2026-10-24,15,Seturan,Matcha,Non-kopi,2,25000,QRIS
+1545,2026-10-24,19,Kaliurang,Americano,Kopi,1,15000,QRIS
+1546,2026-10-24,9,Kaliurang,Croissant,Makanan,2,22000,Kartu
+1547,2026-10-24,8,Kaliurang,Croissant,Makanan,3,22000,QRIS
+1548,2026-10-24,17,Kaliurang,Americano,Kopi,1,15000,QRIS
+1549,2026-10-24,17,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1550,2026-10-24,9,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1551,2026-10-24,11,Kaliurang,Americano,Kopi,3,15000,QRIS
+1552,2026-10-24,19,Kaliurang,Latte,Kopi,1,24000,QRIS
+1553,2026-10-24,17,Kaliurang,Latte,Kopi,2,24000,QRIS
+1554,2026-10-25,19,UGM,Latte,Kopi,1,24000,QRIS
+1555,2026-10-25,9,UGM,Latte,Kopi,1,24000,QRIS
+1556,2026-10-25,16,UGM,Americano,Kopi,1,15000,Tunai
+1557,2026-10-25,20,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1558,2026-10-25,9,UGM,Latte,Kopi,1,24000,QRIS
+1559,2026-10-25,12,UGM,Americano,Kopi,1,15000,QRIS
+1560,2026-10-25,9,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1561,2026-10-25,16,UGM,Roti Bakar,Makanan,1,16000,Kartu
+1562,2026-10-25,12,UGM,Matcha,Non-kopi,2,25000,QRIS
+1563,2026-10-25,8,Seturan,Croissant,Makanan,1,22000,Tunai
+1564,2026-10-25,21,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1565,2026-10-25,14,Seturan,Americano,Kopi,1,15000,Tunai
+1566,2026-10-25,17,Seturan,Latte,Kopi,2,24000,QRIS
+1567,2026-10-25,17,Seturan,Roti Bakar,Makanan,3,16000,Kartu
+1568,2026-10-25,19,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1569,2026-10-25,10,Seturan,Croissant,Makanan,1,22000,QRIS
+1570,2026-10-25,8,Seturan,Croissant,Makanan,2,22000,QRIS
+1571,2026-10-25,12,Seturan,Croissant,Makanan,1,22000,QRIS
+1572,2026-10-25,9,Seturan,Croissant,Makanan,1,22000,Tunai
+1573,2026-10-25,10,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1574,2026-10-25,17,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1575,2026-10-25,17,Kaliurang,Kopi Susu,Kopi,3,18000,QRIS
+1576,2026-10-25,18,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1577,2026-10-25,19,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1578,2026-10-26,21,UGM,Matcha,Non-kopi,1,25000,QRIS
+1579,2026-10-26,18,UGM,Kopi Susu,Kopi,2,18000,Tunai
+1580,2026-10-26,13,UGM,Matcha,Non-kopi,1,25000,QRIS
+1581,2026-10-26,12,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1582,2026-10-26,19,UGM,Kopi Susu,Kopi,1,18000,Kartu
+1583,2026-10-26,19,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1584,2026-10-26,15,UGM,Latte,Kopi,1,24000,QRIS
+1585,2026-10-26,9,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1586,2026-10-26,9,UGM,Croissant,Makanan,3,22000,Tunai
+1587,2026-10-26,14,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1588,2026-10-26,7,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+1589,2026-10-26,14,Seturan,Matcha,Non-kopi,2,25000,Kartu
+1590,2026-10-26,8,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1591,2026-10-26,18,Kaliurang,Kopi Susu,Kopi,2,18000,Kartu
+1592,2026-10-26,7,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1593,2026-10-26,19,Kaliurang,Kopi Susu,Kopi,2,18000,Tunai
+1594,2026-10-26,11,Kaliurang,Kopi Susu,Kopi,3,18000,QRIS
+1595,2026-10-26,10,Kaliurang,Americano,Kopi,1,15000,QRIS
+1596,2026-10-27,17,UGM,Latte,Kopi,1,24000,QRIS
+1597,2026-10-27,14,UGM,Latte,Kopi,1,24000,Kartu
+1598,2026-10-27,9,UGM,Croissant,Makanan,3,22000,Kartu
+1599,2026-10-27,9,UGM,Roti Bakar,Makanan,2,16000,Kartu
+1600,2026-10-27,16,UGM,Latte,Kopi,1,24000,QRIS
+1601,2026-10-27,10,UGM,Americano,Kopi,4,15000,Tunai
+1602,2026-10-27,17,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1603,2026-10-27,8,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1604,2026-10-27,13,UGM,Americano,Kopi,1,15000,Tunai
+1605,2026-10-27,10,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1606,2026-10-27,14,UGM,Croissant,Makanan,1,22000,QRIS
+1607,2026-10-27,21,Seturan,Matcha,Non-kopi,1,25000,Tunai
+1608,2026-10-27,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1609,2026-10-27,20,Seturan,Latte,Kopi,1,24000,Kartu
+1610,2026-10-27,12,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1611,2026-10-27,8,Seturan,Matcha,Non-kopi,4,25000,QRIS
+1612,2026-10-27,20,Seturan,Croissant,Makanan,1,22000,QRIS
+1613,2026-10-27,16,Seturan,Americano,Kopi,1,15000,Tunai
+1614,2026-10-27,9,Seturan,Latte,Kopi,3,24000,QRIS
+1615,2026-10-27,9,Kaliurang,Latte,Kopi,1,24000,QRIS
+1616,2026-10-27,9,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1617,2026-10-27,19,Kaliurang,Americano,Kopi,2,15000,Tunai
+1618,2026-10-27,13,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1619,2026-10-27,10,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1620,2026-10-27,19,Kaliurang,Americano,Kopi,1,15000,Tunai
+1621,2026-10-27,14,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1622,2026-10-27,10,Kaliurang,Roti Bakar,Makanan,1,16000,Kartu
+1623,2026-10-28,9,UGM,Latte,Kopi,1,24000,QRIS
+1624,2026-10-28,7,UGM,Croissant,Makanan,1,22000,Tunai
+1625,2026-10-28,13,UGM,Kopi Susu,Kopi,3,18000,QRIS
+1626,2026-10-28,19,UGM,Latte,Kopi,2,24000,QRIS
+1627,2026-10-28,17,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1628,2026-10-28,9,UGM,Americano,Kopi,1,15000,QRIS
+1629,2026-10-28,20,UGM,Kopi Susu,Kopi,1,18000,Kartu
+1630,2026-10-28,10,UGM,Americano,Kopi,1,15000,Kartu
+1631,2026-10-28,19,UGM,Croissant,Makanan,1,22000,QRIS
+1632,2026-10-28,18,UGM,Croissant,Makanan,1,22000,QRIS
+1633,2026-10-28,10,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1634,2026-10-28,8,UGM,Croissant,Makanan,1,22000,QRIS
+1635,2026-10-28,20,UGM,Americano,Kopi,1,15000,Tunai
+1636,2026-10-28,21,UGM,Croissant,Makanan,2,22000,QRIS
+1637,2026-10-28,12,UGM,Americano,Kopi,2,15000,Tunai
+1638,2026-10-28,18,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1639,2026-10-28,21,Seturan,Croissant,Makanan,1,22000,Tunai
+1640,2026-10-28,19,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1641,2026-10-28,16,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+1642,2026-10-28,15,Seturan,Latte,Kopi,1,24000,QRIS
+1643,2026-10-28,11,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1644,2026-10-28,21,Seturan,Americano,Kopi,2,15000,Tunai
+1645,2026-10-28,17,Seturan,Matcha,Non-kopi,1,25000,Tunai
+1646,2026-10-28,9,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1647,2026-10-28,10,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+1648,2026-10-28,8,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1649,2026-10-28,11,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1650,2026-10-28,20,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1651,2026-10-28,10,Kaliurang,Americano,Kopi,1,15000,Kartu
+1652,2026-10-28,20,Kaliurang,Americano,Kopi,1,15000,Tunai
+1653,2026-10-28,9,Kaliurang,Americano,Kopi,1,15000,Tunai
+1654,2026-10-28,18,Kaliurang,Americano,Kopi,1,15000,QRIS
+1655,2026-10-28,10,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1656,2026-10-28,16,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1657,2026-10-28,20,Kaliurang,Americano,Kopi,1,15000,Kartu
+1658,2026-10-28,13,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1659,2026-10-28,9,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1660,2026-10-29,13,UGM,Matcha,Non-kopi,1,25000,QRIS
+1661,2026-10-29,12,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1662,2026-10-29,18,UGM,Americano,Kopi,2,15000,Tunai
+1663,2026-10-29,8,UGM,Matcha,Non-kopi,1,25000,Tunai
+1664,2026-10-29,11,UGM,Kopi Susu,Kopi,2,18000,Tunai
+1665,2026-10-29,9,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1666,2026-10-29,21,UGM,Croissant,Makanan,3,22000,QRIS
+1667,2026-10-29,18,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1668,2026-10-29,9,UGM,Croissant,Makanan,2,22000,QRIS
+1669,2026-10-29,16,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1670,2026-10-29,19,Seturan,Americano,Kopi,3,15000,Tunai
+1671,2026-10-29,18,Seturan,Croissant,Makanan,4,22000,Kartu
+1672,2026-10-29,14,Seturan,Americano,Kopi,2,15000,Kartu
+1673,2026-10-29,16,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1674,2026-10-29,18,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1675,2026-10-29,14,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1676,2026-10-29,14,Seturan,Croissant,Makanan,1,22000,Tunai
+1677,2026-10-29,10,Seturan,Latte,Kopi,1,24000,Kartu
+1678,2026-10-29,20,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+1679,2026-10-29,17,Seturan,Croissant,Makanan,1,22000,QRIS
+1680,2026-10-29,16,Kaliurang,Latte,Kopi,2,24000,Tunai
+1681,2026-10-29,7,Kaliurang,Roti Bakar,Makanan,3,16000,Tunai
+1682,2026-10-29,12,Kaliurang,Kopi Susu,Kopi,3,18000,QRIS
+1683,2026-10-30,17,UGM,Matcha,Non-kopi,2,25000,QRIS
+1684,2026-10-30,18,UGM,Americano,Kopi,1,15000,Kartu
+1685,2026-10-30,19,UGM,Matcha,Non-kopi,1,25000,QRIS
+1686,2026-10-30,20,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1687,2026-10-30,7,UGM,Americano,Kopi,1,15000,Tunai
+1688,2026-10-30,20,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1689,2026-10-30,9,UGM,Americano,Kopi,3,15000,Tunai
+1690,2026-10-30,7,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1691,2026-10-30,11,UGM,Croissant,Makanan,1,22000,QRIS
+1692,2026-10-30,10,UGM,Croissant,Makanan,1,22000,QRIS
+1693,2026-10-30,14,Seturan,Latte,Kopi,1,24000,QRIS
+1694,2026-10-30,10,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1695,2026-10-30,16,Seturan,Americano,Kopi,1,15000,Tunai
+1696,2026-10-30,9,Seturan,Americano,Kopi,4,15000,Kartu
+1697,2026-10-30,12,Seturan,Matcha,Non-kopi,2,25000,QRIS
+1698,2026-10-30,21,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1699,2026-10-30,20,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1700,2026-10-30,21,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1701,2026-10-30,20,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1702,2026-10-31,16,UGM,Kopi Susu,Kopi,1,18000,Kartu
+1703,2026-10-31,8,UGM,Croissant,Makanan,1,22000,QRIS
+1704,2026-10-31,14,UGM,Americano,Kopi,1,15000,Tunai
+1705,2026-10-31,14,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1706,2026-10-31,11,Seturan,Americano,Kopi,1,15000,Tunai
+1707,2026-10-31,11,Seturan,Americano,Kopi,1,15000,Tunai
+1708,2026-10-31,9,Seturan,Croissant,Makanan,1,22000,QRIS
+1709,2026-10-31,18,Seturan,Americano,Kopi,1,15000,QRIS
+1710,2026-10-31,16,Seturan,Roti Bakar,Makanan,3,16000,QRIS
+1711,2026-10-31,13,Seturan,Roti Bakar,Makanan,2,16000,Kartu
+1712,2026-10-31,17,Seturan,Matcha,Non-kopi,2,25000,QRIS
+1713,2026-10-31,13,Kaliurang,Americano,Kopi,1,15000,QRIS
+1714,2026-10-31,16,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1715,2026-10-31,10,Kaliurang,Latte,Kopi,1,24000,Tunai
+1716,2026-10-31,12,Kaliurang,Americano,Kopi,2,15000,Tunai
+1717,2026-10-31,19,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1718,2026-10-31,21,Kaliurang,Latte,Kopi,2,24000,QRIS
+1719,2026-11-01,8,UGM,Croissant,Makanan,1,22000,QRIS
+1720,2026-11-01,17,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1721,2026-11-01,19,UGM,Matcha,Non-kopi,1,25000,QRIS
+1722,2026-11-01,17,UGM,Croissant,Makanan,4,22000,QRIS
+1723,2026-11-01,8,UGM,Latte,Kopi,1,24000,Tunai
+1724,2026-11-01,10,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1725,2026-11-01,10,UGM,Croissant,Makanan,1,22000,QRIS
+1726,2026-11-01,10,UGM,Latte,Kopi,2,24000,Kartu
+1727,2026-11-01,15,UGM,Kopi Susu,Kopi,3,18000,QRIS
+1728,2026-11-01,11,UGM,Latte,Kopi,1,24000,QRIS
+1729,2026-11-01,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1730,2026-11-01,10,Seturan,Latte,Kopi,1,24000,Tunai
+1731,2026-11-01,18,Seturan,Latte,Kopi,1,24000,Kartu
+1732,2026-11-01,8,Seturan,Croissant,Makanan,1,22000,Tunai
+1733,2026-11-01,17,Seturan,Roti Bakar,Makanan,3,16000,QRIS
+1734,2026-11-01,14,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1735,2026-11-01,21,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1736,2026-11-01,11,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1737,2026-11-01,14,Seturan,Latte,Kopi,1,24000,QRIS
+1738,2026-11-01,20,Seturan,Americano,Kopi,3,15000,QRIS
+1739,2026-11-01,10,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1740,2026-11-01,11,Kaliurang,Latte,Kopi,2,24000,QRIS
+1741,2026-11-01,21,Kaliurang,Americano,Kopi,3,15000,QRIS
+1742,2026-11-01,8,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+1743,2026-11-01,17,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1744,2026-11-02,8,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1745,2026-11-02,10,UGM,Matcha,Non-kopi,1,25000,QRIS
+1746,2026-11-02,9,UGM,Croissant,Makanan,1,22000,Tunai
+1747,2026-11-02,20,UGM,Kopi Susu,Kopi,4,18000,QRIS
+1748,2026-11-02,16,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1749,2026-11-02,16,UGM,Americano,Kopi,2,15000,Kartu
+1750,2026-11-02,9,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1751,2026-11-02,14,UGM,Matcha,Non-kopi,3,25000,Kartu
+1752,2026-11-02,18,UGM,Americano,Kopi,3,15000,Tunai
+1753,2026-11-02,7,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1754,2026-11-02,9,Seturan,Latte,Kopi,2,24000,QRIS
+1755,2026-11-02,19,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1756,2026-11-02,9,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1757,2026-11-02,13,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1758,2026-11-02,8,Seturan,Americano,Kopi,1,15000,QRIS
+1759,2026-11-02,9,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1760,2026-11-02,13,Seturan,Latte,Kopi,1,24000,QRIS
+1761,2026-11-02,18,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1762,2026-11-02,16,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1763,2026-11-02,17,Kaliurang,Americano,Kopi,1,15000,Tunai
+1764,2026-11-02,9,Kaliurang,Americano,Kopi,4,15000,QRIS
+1765,2026-11-02,8,Kaliurang,Latte,Kopi,1,24000,Tunai
+1766,2026-11-03,10,UGM,Croissant,Makanan,1,22000,QRIS
+1767,2026-11-03,9,UGM,Latte,Kopi,2,24000,QRIS
+1768,2026-11-03,14,UGM,Matcha,Non-kopi,2,25000,QRIS
+1769,2026-11-03,7,UGM,Croissant,Makanan,1,22000,QRIS
+1770,2026-11-03,14,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1771,2026-11-03,17,UGM,Matcha,Non-kopi,1,25000,QRIS
+1772,2026-11-03,11,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1773,2026-11-03,17,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1774,2026-11-03,18,UGM,Latte,Kopi,1,24000,QRIS
+1775,2026-11-03,8,Seturan,Croissant,Makanan,1,22000,QRIS
+1776,2026-11-03,7,Seturan,Croissant,Makanan,1,22000,Tunai
+1777,2026-11-03,7,Seturan,Croissant,Makanan,1,22000,QRIS
+1778,2026-11-03,11,Seturan,Americano,Kopi,1,15000,QRIS
+1779,2026-11-03,10,Seturan,Croissant,Makanan,1,22000,Tunai
+1780,2026-11-03,21,Seturan,Kopi Susu,Kopi,2,18000,Tunai
+1781,2026-11-03,8,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1782,2026-11-03,17,Seturan,Matcha,Non-kopi,3,25000,QRIS
+1783,2026-11-03,11,Seturan,Americano,Kopi,1,15000,Tunai
+1784,2026-11-03,16,Kaliurang,Roti Bakar,Makanan,1,16000,Tunai
+1785,2026-11-03,20,Kaliurang,Kopi Susu,Kopi,3,18000,Tunai
+1786,2026-11-03,16,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1787,2026-11-03,19,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1788,2026-11-04,15,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1789,2026-11-04,12,UGM,Latte,Kopi,3,24000,QRIS
+1790,2026-11-04,9,UGM,Croissant,Makanan,1,22000,QRIS
+1791,2026-11-04,10,UGM,Latte,Kopi,3,24000,QRIS
+1792,2026-11-04,15,UGM,Matcha,Non-kopi,1,25000,QRIS
+1793,2026-11-04,9,UGM,Americano,Kopi,2,15000,QRIS
+1794,2026-11-04,15,UGM,Latte,Kopi,1,24000,Kartu
+1795,2026-11-04,18,Seturan,Americano,Kopi,2,15000,QRIS
+1796,2026-11-04,10,Seturan,Croissant,Makanan,1,22000,QRIS
+1797,2026-11-04,18,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1798,2026-11-04,16,Seturan,Matcha,Non-kopi,4,25000,QRIS
+1799,2026-11-04,19,Seturan,Latte,Kopi,1,24000,QRIS
+1800,2026-11-04,11,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1801,2026-11-04,13,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1802,2026-11-04,16,Kaliurang,Latte,Kopi,2,24000,QRIS
+1803,2026-11-04,9,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1804,2026-11-04,15,Kaliurang,Latte,Kopi,3,24000,QRIS
+1805,2026-11-05,14,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1806,2026-11-05,11,UGM,Matcha,Non-kopi,1,25000,QRIS
+1807,2026-11-05,20,UGM,Roti Bakar,Makanan,1,16000,Kartu
+1808,2026-11-05,9,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1809,2026-11-05,13,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1810,2026-11-05,7,Seturan,Latte,Kopi,1,24000,QRIS
+1811,2026-11-05,8,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1812,2026-11-05,7,Seturan,Latte,Kopi,1,24000,QRIS
+1813,2026-11-05,10,Seturan,Croissant,Makanan,3,22000,QRIS
+1814,2026-11-05,8,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1815,2026-11-05,9,Seturan,Croissant,Makanan,1,22000,Tunai
+1816,2026-11-05,7,Kaliurang,Latte,Kopi,1,24000,QRIS
+1817,2026-11-05,13,Kaliurang,Americano,Kopi,1,15000,Tunai
+1818,2026-11-05,17,Kaliurang,Roti Bakar,Makanan,2,16000,Kartu
+1819,2026-11-05,17,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1820,2026-11-05,10,Kaliurang,Kopi Susu,Kopi,2,18000,Tunai
+1821,2026-11-05,12,Kaliurang,Americano,Kopi,1,15000,Kartu
+1822,2026-11-06,19,UGM,Latte,Kopi,1,24000,QRIS
+1823,2026-11-06,10,UGM,Latte,Kopi,1,24000,QRIS
+1824,2026-11-06,10,UGM,Croissant,Makanan,2,22000,Kartu
+1825,2026-11-06,18,UGM,Americano,Kopi,1,15000,QRIS
+1826,2026-11-06,9,UGM,Croissant,Makanan,1,22000,QRIS
+1827,2026-11-06,17,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1828,2026-11-06,9,UGM,Croissant,Makanan,1,22000,QRIS
+1829,2026-11-06,13,UGM,Croissant,Makanan,1,22000,QRIS
+1830,2026-11-06,13,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1831,2026-11-06,11,UGM,Matcha,Non-kopi,1,25000,Tunai
+1832,2026-11-06,9,UGM,Latte,Kopi,2,24000,QRIS
+1833,2026-11-06,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1834,2026-11-06,20,Seturan,Kopi Susu,Kopi,3,18000,QRIS
+1835,2026-11-06,8,Seturan,Kopi Susu,Kopi,2,18000,Tunai
+1836,2026-11-06,20,Seturan,Americano,Kopi,1,15000,Tunai
+1837,2026-11-06,19,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1838,2026-11-06,18,Seturan,Latte,Kopi,3,24000,Tunai
+1839,2026-11-06,7,Seturan,Croissant,Makanan,1,22000,QRIS
+1840,2026-11-06,13,Kaliurang,Roti Bakar,Makanan,1,16000,Kartu
+1841,2026-11-06,13,Kaliurang,Kopi Susu,Kopi,4,18000,QRIS
+1842,2026-11-07,8,UGM,Croissant,Makanan,1,22000,Kartu
+1843,2026-11-07,14,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1844,2026-11-07,10,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1845,2026-11-07,21,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1846,2026-11-07,12,UGM,Americano,Kopi,2,15000,Kartu
+1847,2026-11-07,8,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+1848,2026-11-07,17,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1849,2026-11-07,9,Seturan,Latte,Kopi,1,24000,QRIS
+1850,2026-11-07,9,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1851,2026-11-07,19,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1852,2026-11-07,17,Seturan,Croissant,Makanan,2,22000,QRIS
+1853,2026-11-07,8,Seturan,Croissant,Makanan,1,22000,Kartu
+1854,2026-11-07,9,Seturan,Croissant,Makanan,1,22000,QRIS
+1855,2026-11-07,18,Kaliurang,Americano,Kopi,2,15000,QRIS
+1856,2026-11-07,18,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+1857,2026-11-07,19,Kaliurang,Croissant,Makanan,3,22000,QRIS
+1858,2026-11-07,15,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1859,2026-11-07,10,Kaliurang,Americano,Kopi,1,15000,QRIS
+1860,2026-11-07,18,Kaliurang,Kopi Susu,Kopi,4,18000,Kartu
+1861,2026-11-07,21,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1862,2026-11-08,19,UGM,Croissant,Makanan,1,22000,QRIS
+1863,2026-11-08,8,UGM,Americano,Kopi,1,15000,QRIS
+1864,2026-11-08,11,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1865,2026-11-08,11,UGM,Latte,Kopi,2,24000,Tunai
+1866,2026-11-08,19,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1867,2026-11-08,10,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1868,2026-11-08,7,Seturan,Croissant,Makanan,2,22000,QRIS
+1869,2026-11-08,7,Seturan,Latte,Kopi,1,24000,QRIS
+1870,2026-11-08,16,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1871,2026-11-08,15,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1872,2026-11-08,12,Seturan,Kopi Susu,Kopi,3,18000,Kartu
+1873,2026-11-08,7,Seturan,Croissant,Makanan,1,22000,QRIS
+1874,2026-11-08,8,Seturan,Croissant,Makanan,2,22000,QRIS
+1875,2026-11-08,19,Seturan,Croissant,Makanan,1,22000,Tunai
+1876,2026-11-08,20,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1877,2026-11-08,11,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1878,2026-11-08,9,Seturan,Americano,Kopi,1,15000,QRIS
+1879,2026-11-08,20,Seturan,Latte,Kopi,1,24000,QRIS
+1880,2026-11-08,16,Seturan,Americano,Kopi,1,15000,QRIS
+1881,2026-11-08,8,Seturan,Croissant,Makanan,3,22000,QRIS
+1882,2026-11-08,10,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1883,2026-11-08,10,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1884,2026-11-08,7,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1885,2026-11-08,14,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1886,2026-11-08,16,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1887,2026-11-08,19,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1888,2026-11-08,7,Kaliurang,Kopi Susu,Kopi,1,18000,Kartu
+1889,2026-11-08,16,Kaliurang,Latte,Kopi,2,24000,QRIS
+1890,2026-11-08,19,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+1891,2026-11-08,9,Kaliurang,Americano,Kopi,1,15000,Kartu
+1892,2026-11-08,10,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1893,2026-11-08,8,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1894,2026-11-08,11,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1895,2026-11-09,14,UGM,Americano,Kopi,2,15000,QRIS
+1896,2026-11-09,19,UGM,Matcha,Non-kopi,1,25000,QRIS
+1897,2026-11-09,11,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1898,2026-11-09,20,UGM,Americano,Kopi,3,15000,QRIS
+1899,2026-11-09,7,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1900,2026-11-09,14,UGM,Matcha,Non-kopi,1,25000,QRIS
+1901,2026-11-09,17,UGM,Americano,Kopi,1,15000,Tunai
+1902,2026-11-09,20,UGM,Americano,Kopi,1,15000,Tunai
+1903,2026-11-09,13,UGM,Roti Bakar,Makanan,2,16000,QRIS
+1904,2026-11-09,19,UGM,Latte,Kopi,2,24000,Kartu
+1905,2026-11-09,15,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1906,2026-11-09,16,UGM,Americano,Kopi,2,15000,QRIS
+1907,2026-11-09,18,UGM,Croissant,Makanan,1,22000,Kartu
+1908,2026-11-09,18,UGM,Croissant,Makanan,1,22000,QRIS
+1909,2026-11-09,11,Seturan,Latte,Kopi,4,24000,Tunai
+1910,2026-11-09,11,Seturan,Matcha,Non-kopi,3,25000,QRIS
+1911,2026-11-09,19,Seturan,Croissant,Makanan,3,22000,QRIS
+1912,2026-11-09,20,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+1913,2026-11-09,8,Seturan,Latte,Kopi,2,24000,Tunai
+1914,2026-11-09,10,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1915,2026-11-09,9,Seturan,Matcha,Non-kopi,2,25000,Tunai
+1916,2026-11-09,19,Seturan,Croissant,Makanan,3,22000,QRIS
+1917,2026-11-09,11,Seturan,Latte,Kopi,1,24000,Tunai
+1918,2026-11-09,18,Seturan,Americano,Kopi,1,15000,Tunai
+1919,2026-11-09,17,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1920,2026-11-09,9,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1921,2026-11-09,19,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1922,2026-11-09,10,Kaliurang,Matcha,Non-kopi,1,25000,Tunai
+1923,2026-11-10,8,UGM,Croissant,Makanan,1,22000,Tunai
+1924,2026-11-10,10,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1925,2026-11-10,12,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1926,2026-11-10,12,UGM,Americano,Kopi,1,15000,QRIS
+1927,2026-11-10,18,UGM,Americano,Kopi,1,15000,Kartu
+1928,2026-11-10,19,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1929,2026-11-10,9,UGM,Americano,Kopi,2,15000,QRIS
+1930,2026-11-10,21,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1931,2026-11-10,20,UGM,Croissant,Makanan,1,22000,QRIS
+1932,2026-11-10,12,UGM,Latte,Kopi,1,24000,Kartu
+1933,2026-11-10,9,UGM,Croissant,Makanan,2,22000,QRIS
+1934,2026-11-10,21,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1935,2026-11-10,16,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1936,2026-11-10,11,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1937,2026-11-10,11,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1938,2026-11-10,8,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1939,2026-11-10,20,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1940,2026-11-11,11,UGM,Roti Bakar,Makanan,3,16000,QRIS
+1941,2026-11-11,17,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1942,2026-11-11,16,UGM,Matcha,Non-kopi,2,25000,Tunai
+1943,2026-11-11,12,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1944,2026-11-11,20,UGM,Americano,Kopi,1,15000,Kartu
+1945,2026-11-11,19,UGM,Matcha,Non-kopi,1,25000,QRIS
+1946,2026-11-11,18,UGM,Americano,Kopi,2,15000,QRIS
+1947,2026-11-11,20,UGM,Kopi Susu,Kopi,2,18000,Kartu
+1948,2026-11-11,9,UGM,Croissant,Makanan,1,22000,QRIS
+1949,2026-11-11,11,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1950,2026-11-11,17,UGM,Matcha,Non-kopi,1,25000,QRIS
+1951,2026-11-11,19,Seturan,Matcha,Non-kopi,1,25000,Tunai
+1952,2026-11-11,12,Seturan,Latte,Kopi,1,24000,Kartu
+1953,2026-11-11,13,Seturan,Croissant,Makanan,1,22000,QRIS
+1954,2026-11-11,21,Seturan,Kopi Susu,Kopi,3,18000,Kartu
+1955,2026-11-11,19,Seturan,Latte,Kopi,2,24000,Kartu
+1956,2026-11-11,13,Seturan,Croissant,Makanan,2,22000,Tunai
+1957,2026-11-11,8,Kaliurang,Matcha,Non-kopi,3,25000,QRIS
+1958,2026-11-11,9,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1959,2026-11-11,9,Kaliurang,Roti Bakar,Makanan,2,16000,QRIS
+1960,2026-11-12,20,UGM,Americano,Kopi,1,15000,Tunai
+1961,2026-11-12,15,UGM,Matcha,Non-kopi,2,25000,QRIS
+1962,2026-11-12,7,UGM,Matcha,Non-kopi,1,25000,QRIS
+1963,2026-11-12,20,UGM,Kopi Susu,Kopi,3,18000,QRIS
+1964,2026-11-12,17,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1965,2026-11-12,10,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1966,2026-11-12,20,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1967,2026-11-12,12,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1968,2026-11-12,10,UGM,Matcha,Non-kopi,2,25000,QRIS
+1969,2026-11-12,11,UGM,Kopi Susu,Kopi,1,18000,Kartu
+1970,2026-11-12,13,UGM,Americano,Kopi,1,15000,Tunai
+1971,2026-11-12,17,UGM,Matcha,Non-kopi,2,25000,QRIS
+1972,2026-11-12,18,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1973,2026-11-12,17,UGM,Kopi Susu,Kopi,1,18000,Tunai
+1974,2026-11-12,20,UGM,Americano,Kopi,1,15000,QRIS
+1975,2026-11-12,17,UGM,Roti Bakar,Makanan,1,16000,QRIS
+1976,2026-11-12,8,Seturan,Americano,Kopi,3,15000,Tunai
+1977,2026-11-12,8,Seturan,Americano,Kopi,1,15000,Tunai
+1978,2026-11-12,21,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+1979,2026-11-12,10,Seturan,Croissant,Makanan,2,22000,Tunai
+1980,2026-11-12,19,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+1981,2026-11-12,9,Seturan,Latte,Kopi,2,24000,QRIS
+1982,2026-11-12,20,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+1983,2026-11-12,7,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1984,2026-11-12,12,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+1985,2026-11-12,8,Kaliurang,Latte,Kopi,1,24000,Kartu
+1986,2026-11-12,8,Kaliurang,Americano,Kopi,4,15000,QRIS
+1987,2026-11-12,17,Kaliurang,Latte,Kopi,1,24000,Tunai
+1988,2026-11-13,14,UGM,Matcha,Non-kopi,2,25000,QRIS
+1989,2026-11-13,18,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1990,2026-11-13,16,UGM,Americano,Kopi,2,15000,Kartu
+1991,2026-11-13,8,UGM,Americano,Kopi,1,15000,Kartu
+1992,2026-11-13,16,UGM,Americano,Kopi,2,15000,QRIS
+1993,2026-11-13,15,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1994,2026-11-13,16,UGM,Latte,Kopi,1,24000,Tunai
+1995,2026-11-13,8,UGM,Matcha,Non-kopi,2,25000,QRIS
+1996,2026-11-13,8,UGM,Roti Bakar,Makanan,4,16000,QRIS
+1997,2026-11-13,19,UGM,Croissant,Makanan,1,22000,Kartu
+1998,2026-11-13,18,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1999,2026-11-13,16,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+2000,2026-11-13,8,Seturan,Croissant,Makanan,4,22000,Tunai
+2001,2026-11-13,8,Seturan,Latte,Kopi,1,24000,Tunai
+2002,2026-11-13,10,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+2003,2026-11-13,9,Seturan,Americano,Kopi,2,15000,Kartu
+2004,2026-11-13,16,Seturan,Croissant,Makanan,1,22000,Tunai
+2005,2026-11-13,9,Seturan,Croissant,Makanan,1,22000,Tunai
+2006,2026-11-13,14,Seturan,Latte,Kopi,1,24000,Kartu
+2007,2026-11-13,14,Seturan,Croissant,Makanan,1,22000,Tunai
+2008,2026-11-13,7,Kaliurang,Americano,Kopi,2,15000,QRIS
+2009,2026-11-13,12,Kaliurang,Croissant,Makanan,3,22000,Tunai
+2010,2026-11-13,17,Kaliurang,Croissant,Makanan,1,22000,Kartu
+2011,2026-11-13,9,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2012,2026-11-13,14,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2013,2026-11-13,8,Kaliurang,Latte,Kopi,1,24000,Tunai
+2014,2026-11-13,12,Kaliurang,Kopi Susu,Kopi,3,18000,QRIS
+2015,2026-11-14,11,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2016,2026-11-14,9,UGM,Croissant,Makanan,1,22000,QRIS
+2017,2026-11-14,16,UGM,Croissant,Makanan,2,22000,QRIS
+2018,2026-11-14,13,Kaliurang,Latte,Kopi,2,24000,QRIS
+2019,2026-11-14,17,Kaliurang,Americano,Kopi,1,15000,QRIS
+2020,2026-11-14,16,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+2021,2026-11-14,9,Kaliurang,Croissant,Makanan,3,22000,Kartu
+2022,2026-11-14,20,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+2023,2026-11-14,10,Kaliurang,Croissant,Makanan,1,22000,Kartu
+2024,2026-11-14,11,Kaliurang,Croissant,Makanan,1,22000,QRIS
+2025,2026-11-14,13,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2026,2026-11-14,12,Kaliurang,Kopi Susu,Kopi,1,18000,Kartu
+2027,2026-11-14,19,Kaliurang,Matcha,Non-kopi,1,25000,Tunai
+2028,2026-11-14,17,Kaliurang,Latte,Kopi,1,24000,QRIS
+2029,2026-11-15,20,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2030,2026-11-15,19,UGM,Croissant,Makanan,2,22000,Tunai
+2031,2026-11-15,12,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2032,2026-11-15,18,UGM,Kopi Susu,Kopi,1,18000,Kartu
+2033,2026-11-15,9,UGM,Croissant,Makanan,4,22000,QRIS
+2034,2026-11-15,17,UGM,Croissant,Makanan,1,22000,QRIS
+2035,2026-11-15,7,UGM,Kopi Susu,Kopi,1,18000,Kartu
+2036,2026-11-15,16,UGM,Latte,Kopi,1,24000,QRIS
+2037,2026-11-15,17,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+2038,2026-11-15,21,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+2039,2026-11-15,11,Seturan,Kopi Susu,Kopi,4,18000,QRIS
+2040,2026-11-15,19,Seturan,Kopi Susu,Kopi,3,18000,QRIS
+2041,2026-11-15,19,Seturan,Latte,Kopi,2,24000,QRIS
+2042,2026-11-15,8,Seturan,Americano,Kopi,3,15000,Tunai
+2043,2026-11-15,16,Seturan,Kopi Susu,Kopi,3,18000,Tunai
+2044,2026-11-15,16,Seturan,Croissant,Makanan,1,22000,Tunai
+2045,2026-11-15,17,Seturan,Matcha,Non-kopi,1,25000,Tunai
+2046,2026-11-15,18,Kaliurang,Latte,Kopi,1,24000,QRIS
+2047,2026-11-15,18,Kaliurang,Croissant,Makanan,1,22000,QRIS
+2048,2026-11-15,17,Kaliurang,Americano,Kopi,1,15000,QRIS
+2049,2026-11-15,20,Kaliurang,Matcha,Non-kopi,1,25000,Tunai
+2050,2026-11-15,17,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2051,2026-11-15,12,Kaliurang,Americano,Kopi,1,15000,Tunai
+2052,2026-11-15,18,Kaliurang,Latte,Kopi,4,24000,Tunai
+2053,2026-11-15,20,Kaliurang,Croissant,Makanan,2,22000,Tunai
+2054,2026-11-16,12,UGM,Kopi Susu,Kopi,3,18000,Kartu
+2055,2026-11-16,13,UGM,Americano,Kopi,1,15000,Kartu
+2056,2026-11-16,17,UGM,Roti Bakar,Makanan,2,16000,QRIS
+2057,2026-11-16,18,UGM,Roti Bakar,Makanan,2,16000,QRIS
+2058,2026-11-16,14,UGM,Roti Bakar,Makanan,1,16000,Tunai
+2059,2026-11-16,14,UGM,Croissant,Makanan,1,22000,QRIS
+2060,2026-11-16,8,UGM,Americano,Kopi,3,15000,Kartu
+2061,2026-11-16,8,UGM,Croissant,Makanan,2,22000,QRIS
+2062,2026-11-16,18,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2063,2026-11-16,10,UGM,Americano,Kopi,1,15000,QRIS
+2064,2026-11-16,18,UGM,Croissant,Makanan,4,22000,Tunai
+2065,2026-11-16,10,UGM,Latte,Kopi,1,24000,QRIS
+2066,2026-11-16,9,UGM,Croissant,Makanan,1,22000,QRIS
+2067,2026-11-16,7,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2068,2026-11-16,8,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2069,2026-11-16,18,Seturan,Matcha,Non-kopi,2,25000,QRIS
+2070,2026-11-16,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2071,2026-11-16,8,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+2072,2026-11-16,8,Seturan,Americano,Kopi,3,15000,QRIS
+2073,2026-11-16,17,Seturan,Americano,Kopi,2,15000,QRIS
+2074,2026-11-16,9,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+2075,2026-11-16,8,Kaliurang,Americano,Kopi,1,15000,QRIS
+2076,2026-11-16,7,Kaliurang,Croissant,Makanan,2,22000,Tunai
+2077,2026-11-16,9,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+2078,2026-11-16,10,Kaliurang,Americano,Kopi,2,15000,Tunai
+2079,2026-11-16,15,Kaliurang,Croissant,Makanan,1,22000,Kartu
+2080,2026-11-17,18,UGM,Roti Bakar,Makanan,1,16000,Tunai
+2081,2026-11-17,7,UGM,Croissant,Makanan,2,22000,QRIS
+2082,2026-11-17,12,UGM,Croissant,Makanan,1,22000,Kartu
+2083,2026-11-17,13,UGM,Kopi Susu,Kopi,3,18000,QRIS
+2084,2026-11-17,16,UGM,Roti Bakar,Makanan,3,16000,QRIS
+2085,2026-11-17,9,UGM,Latte,Kopi,1,24000,QRIS
+2086,2026-11-17,9,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2087,2026-11-17,12,UGM,Matcha,Non-kopi,1,25000,QRIS
+2088,2026-11-17,18,UGM,Latte,Kopi,3,24000,QRIS
+2089,2026-11-17,19,UGM,Croissant,Makanan,2,22000,QRIS
+2090,2026-11-17,13,UGM,Kopi Susu,Kopi,2,18000,Tunai
+2091,2026-11-17,18,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2092,2026-11-17,18,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2093,2026-11-17,7,Seturan,Croissant,Makanan,1,22000,Tunai
+2094,2026-11-17,17,Seturan,Latte,Kopi,1,24000,QRIS
+2095,2026-11-17,7,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+2096,2026-11-17,9,Kaliurang,Latte,Kopi,2,24000,QRIS
+2097,2026-11-17,8,Kaliurang,Croissant,Makanan,1,22000,Tunai
+2098,2026-11-17,11,Kaliurang,Latte,Kopi,1,24000,Kartu
+2099,2026-11-17,16,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+2100,2026-11-17,13,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2101,2026-11-17,11,Kaliurang,Kopi Susu,Kopi,4,18000,QRIS
+2102,2026-11-17,10,Kaliurang,Croissant,Makanan,1,22000,QRIS
+2103,2026-11-18,12,UGM,Matcha,Non-kopi,2,25000,QRIS
+2104,2026-11-18,9,UGM,Latte,Kopi,2,24000,QRIS
+2105,2026-11-18,15,UGM,Americano,Kopi,1,15000,Tunai
+2106,2026-11-18,9,UGM,Croissant,Makanan,4,22000,QRIS
+2107,2026-11-18,9,UGM,Kopi Susu,Kopi,3,18000,Tunai
+2108,2026-11-18,9,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2109,2026-11-18,15,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2110,2026-11-18,21,UGM,Americano,Kopi,1,15000,QRIS
+2111,2026-11-18,12,UGM,Latte,Kopi,2,24000,Kartu
+2112,2026-11-18,10,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2113,2026-11-18,12,UGM,Americano,Kopi,1,15000,QRIS
+2114,2026-11-18,19,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2115,2026-11-18,20,Seturan,Americano,Kopi,1,15000,QRIS
+2116,2026-11-18,8,Seturan,Kopi Susu,Kopi,3,18000,QRIS
+2117,2026-11-18,13,Kaliurang,Americano,Kopi,1,15000,Kartu
+2118,2026-11-18,11,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+2119,2026-11-18,8,Kaliurang,Croissant,Makanan,4,22000,QRIS
+2120,2026-11-19,12,UGM,Latte,Kopi,4,24000,Tunai
+2121,2026-11-19,14,UGM,Roti Bakar,Makanan,1,16000,QRIS
+2122,2026-11-19,19,UGM,Roti Bakar,Makanan,2,16000,QRIS
+2123,2026-11-19,12,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2124,2026-11-19,13,UGM,Croissant,Makanan,2,22000,QRIS
+2125,2026-11-19,18,UGM,Latte,Kopi,2,24000,QRIS
+2126,2026-11-19,9,Seturan,Croissant,Makanan,1,22000,Tunai
+2127,2026-11-19,10,Seturan,Croissant,Makanan,2,22000,Kartu
+2128,2026-11-19,17,Seturan,Matcha,Non-kopi,1,25000,QRIS
+2129,2026-11-19,8,Seturan,Croissant,Makanan,2,22000,QRIS
+2130,2026-11-19,18,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+2131,2026-11-19,18,Seturan,Americano,Kopi,2,15000,QRIS
+2132,2026-11-19,10,Seturan,Roti Bakar,Makanan,3,16000,QRIS
+2133,2026-11-19,17,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+2134,2026-11-19,9,Seturan,Croissant,Makanan,1,22000,QRIS
+2135,2026-11-19,16,Kaliurang,Latte,Kopi,1,24000,QRIS
+2136,2026-11-19,20,Kaliurang,Latte,Kopi,1,24000,QRIS
+2137,2026-11-19,17,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+2138,2026-11-19,13,Kaliurang,Kopi Susu,Kopi,1,18000,Kartu
+2139,2026-11-19,11,Kaliurang,Matcha,Non-kopi,3,25000,QRIS
+2140,2026-11-19,7,Kaliurang,Croissant,Makanan,3,22000,QRIS
+2141,2026-11-19,17,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2142,2026-11-20,17,UGM,Kopi Susu,Kopi,1,18000,Kartu
+2143,2026-11-20,16,UGM,Matcha,Non-kopi,1,25000,QRIS
+2144,2026-11-20,20,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2145,2026-11-20,8,UGM,Matcha,Non-kopi,1,25000,QRIS
+2146,2026-11-20,13,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2147,2026-11-20,7,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2148,2026-11-20,9,UGM,Matcha,Non-kopi,2,25000,Tunai
+2149,2026-11-20,10,UGM,Croissant,Makanan,1,22000,Tunai
+2150,2026-11-20,16,UGM,Latte,Kopi,1,24000,Tunai
+2151,2026-11-20,18,UGM,Latte,Kopi,1,24000,QRIS
+2152,2026-11-20,21,UGM,Americano,Kopi,2,15000,QRIS
+2153,2026-11-20,15,UGM,Latte,Kopi,2,24000,Kartu
+2154,2026-11-20,13,UGM,Americano,Kopi,1,15000,QRIS
+2155,2026-11-20,13,UGM,Roti Bakar,Makanan,1,16000,Tunai
+2156,2026-11-20,9,Seturan,Matcha,Non-kopi,1,25000,QRIS
+2157,2026-11-20,19,Seturan,Americano,Kopi,1,15000,Tunai
+2158,2026-11-20,17,Seturan,Roti Bakar,Makanan,1,16000,Tunai
+2159,2026-11-20,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2160,2026-11-20,10,Kaliurang,Americano,Kopi,1,15000,QRIS
+2161,2026-11-20,20,Kaliurang,Latte,Kopi,1,24000,Tunai
+2162,2026-11-20,7,Kaliurang,Americano,Kopi,2,15000,Kartu
+2163,2026-11-21,9,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2164,2026-11-21,18,UGM,Latte,Kopi,2,24000,QRIS
+2165,2026-11-21,11,UGM,Latte,Kopi,2,24000,Kartu
+2166,2026-11-21,18,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2167,2026-11-21,17,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2168,2026-11-21,17,Seturan,Matcha,Non-kopi,2,25000,QRIS
+2169,2026-11-21,16,Seturan,Kopi Susu,Kopi,3,18000,Kartu
+2170,2026-11-21,7,Seturan,Latte,Kopi,1,24000,QRIS
+2171,2026-11-21,7,Seturan,Croissant,Makanan,1,22000,Tunai
+2172,2026-11-21,8,Seturan,Matcha,Non-kopi,1,25000,QRIS
+2173,2026-11-21,11,Seturan,Croissant,Makanan,2,22000,QRIS
+2174,2026-11-21,8,Seturan,Latte,Kopi,3,24000,QRIS
+2175,2026-11-21,11,Seturan,Americano,Kopi,1,15000,QRIS
+2176,2026-11-21,9,Seturan,Latte,Kopi,2,24000,Tunai
+2177,2026-11-21,17,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2178,2026-11-21,19,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+2179,2026-11-21,13,Kaliurang,Roti Bakar,Makanan,1,16000,Tunai
+2180,2026-11-21,17,Kaliurang,Roti Bakar,Makanan,2,16000,QRIS
+2181,2026-11-21,14,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+2182,2026-11-22,18,UGM,Latte,Kopi,2,24000,QRIS
+2183,2026-11-22,11,UGM,Croissant,Makanan,1,22000,QRIS
+2184,2026-11-22,18,Seturan,Latte,Kopi,1,24000,QRIS
+2185,2026-11-22,16,Seturan,Croissant,Makanan,1,22000,Tunai
+2186,2026-11-22,14,Seturan,Latte,Kopi,1,24000,QRIS
+2187,2026-11-22,9,Seturan,Kopi Susu,Kopi,2,18000,Tunai
+2188,2026-11-22,9,Seturan,Croissant,Makanan,2,22000,QRIS
+2189,2026-11-22,10,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+2190,2026-11-22,11,Seturan,Kopi Susu,Kopi,2,18000,Kartu
+2191,2026-11-22,9,Seturan,Croissant,Makanan,3,22000,Kartu
+2192,2026-11-22,13,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+2193,2026-11-22,16,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2194,2026-11-22,18,Kaliurang,Roti Bakar,Makanan,3,16000,QRIS
+2195,2026-11-22,10,Kaliurang,Kopi Susu,Kopi,2,18000,Tunai
+2196,2026-11-22,19,Kaliurang,Latte,Kopi,3,24000,Tunai
+2197,2026-11-22,16,Kaliurang,Croissant,Makanan,2,22000,Tunai
+2198,2026-11-22,20,Kaliurang,Americano,Kopi,2,15000,QRIS
+2199,2026-11-22,13,Kaliurang,Croissant,Makanan,4,22000,Kartu
+2200,2026-11-23,10,UGM,Kopi Susu,Kopi,2,18000,Tunai
+2201,2026-11-23,15,UGM,Matcha,Non-kopi,2,25000,QRIS
+2202,2026-11-23,17,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2203,2026-11-23,15,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2204,2026-11-23,8,UGM,Croissant,Makanan,2,22000,QRIS
+2205,2026-11-23,20,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2206,2026-11-23,18,UGM,Americano,Kopi,1,15000,Tunai
+2207,2026-11-23,10,UGM,Americano,Kopi,1,15000,QRIS
+2208,2026-11-23,20,UGM,Kopi Susu,Kopi,4,18000,Tunai
+2209,2026-11-23,13,UGM,Croissant,Makanan,1,22000,QRIS
+2210,2026-11-23,11,UGM,Americano,Kopi,3,15000,QRIS
+2211,2026-11-23,19,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2212,2026-11-23,14,UGM,Roti Bakar,Makanan,2,16000,QRIS
+2213,2026-11-23,10,UGM,Latte,Kopi,1,24000,Tunai
+2214,2026-11-23,9,Seturan,Matcha,Non-kopi,1,25000,Kartu
+2215,2026-11-23,14,Seturan,Latte,Kopi,1,24000,QRIS
+2216,2026-11-23,11,Seturan,Croissant,Makanan,1,22000,QRIS
+2217,2026-11-23,13,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+2218,2026-11-23,12,Seturan,Americano,Kopi,1,15000,Kartu
+2219,2026-11-23,20,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2220,2026-11-23,9,Seturan,Croissant,Makanan,2,22000,QRIS
+2221,2026-11-23,8,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2222,2026-11-23,17,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+2223,2026-11-23,17,Kaliurang,Kopi Susu,Kopi,3,18000,Kartu
+2224,2026-11-23,21,Kaliurang,Matcha,Non-kopi,1,25000,Kartu
+2225,2026-11-23,16,Kaliurang,Matcha,Non-kopi,2,25000,QRIS
+2226,2026-11-23,19,Kaliurang,Latte,Kopi,1,24000,QRIS
+2227,2026-11-23,9,Kaliurang,Americano,Kopi,1,15000,QRIS
+2228,2026-11-24,8,UGM,Croissant,Makanan,1,22000,Tunai
+2229,2026-11-24,15,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2230,2026-11-24,20,UGM,Matcha,Non-kopi,2,25000,QRIS
+2231,2026-11-24,11,UGM,Latte,Kopi,1,24000,QRIS
+2232,2026-11-24,18,UGM,Kopi Susu,Kopi,2,18000,Tunai
+2233,2026-11-24,9,UGM,Croissant,Makanan,4,22000,QRIS
+2234,2026-11-24,16,UGM,Roti Bakar,Makanan,2,16000,QRIS
+2235,2026-11-24,9,UGM,Latte,Kopi,1,24000,QRIS
+2236,2026-11-24,20,UGM,Latte,Kopi,1,24000,Tunai
+2237,2026-11-24,13,UGM,Roti Bakar,Makanan,1,16000,QRIS
+2238,2026-11-24,9,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2239,2026-11-24,21,UGM,Kopi Susu,Kopi,2,18000,Kartu
+2240,2026-11-24,20,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2241,2026-11-24,10,Seturan,Americano,Kopi,1,15000,QRIS
+2242,2026-11-24,11,Seturan,Matcha,Non-kopi,1,25000,Tunai
+2243,2026-11-24,11,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+2244,2026-11-24,7,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2245,2026-11-24,10,Seturan,Croissant,Makanan,3,22000,QRIS
+2246,2026-11-24,16,Kaliurang,Latte,Kopi,4,24000,QRIS
+2247,2026-11-24,9,Kaliurang,Roti Bakar,Makanan,2,16000,Tunai
+2248,2026-11-24,18,Kaliurang,Croissant,Makanan,2,22000,QRIS
+2249,2026-11-24,19,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+2250,2026-11-24,18,Kaliurang,Latte,Kopi,1,24000,Tunai
+2251,2026-11-24,15,Kaliurang,Kopi Susu,Kopi,3,18000,QRIS
+2252,2026-11-24,13,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+2253,2026-11-25,18,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2254,2026-11-25,16,UGM,Latte,Kopi,1,24000,QRIS
+2255,2026-11-25,16,UGM,Kopi Susu,Kopi,3,18000,Tunai
+2256,2026-11-25,9,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2257,2026-11-25,11,UGM,Matcha,Non-kopi,1,25000,Tunai
+2258,2026-11-25,18,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2259,2026-11-25,21,UGM,Kopi Susu,Kopi,1,18000,Kartu
+2260,2026-11-25,8,UGM,Roti Bakar,Makanan,1,16000,Kartu
+2261,2026-11-25,12,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2262,2026-11-25,16,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2263,2026-11-25,19,UGM,Americano,Kopi,1,15000,Kartu
+2264,2026-11-25,9,UGM,Roti Bakar,Makanan,2,16000,QRIS
+2265,2026-11-25,17,UGM,Matcha,Non-kopi,1,25000,Tunai
+2266,2026-11-25,13,UGM,Kopi Susu,Kopi,3,18000,QRIS
+2267,2026-11-25,16,UGM,Latte,Kopi,1,24000,QRIS
+2268,2026-11-25,12,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2269,2026-11-25,9,Seturan,Matcha,Non-kopi,2,25000,Kartu
+2270,2026-11-25,9,Seturan,Roti Bakar,Makanan,1,16000,Kartu
+2271,2026-11-25,14,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2272,2026-11-25,17,Seturan,Latte,Kopi,2,24000,QRIS
+2273,2026-11-25,10,Seturan,Latte,Kopi,1,24000,QRIS
+2274,2026-11-25,9,Kaliurang,Americano,Kopi,1,15000,Tunai
+2275,2026-11-25,20,Kaliurang,Americano,Kopi,1,15000,QRIS
+2276,2026-11-25,15,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+2277,2026-11-25,21,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+2278,2026-11-25,19,Kaliurang,Roti Bakar,Makanan,1,16000,Kartu
+2279,2026-11-26,13,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2280,2026-11-26,18,UGM,Americano,Kopi,2,15000,Tunai
+2281,2026-11-26,14,UGM,Latte,Kopi,1,24000,Tunai
+2282,2026-11-26,13,UGM,Roti Bakar,Makanan,1,16000,Tunai
+2283,2026-11-26,18,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2284,2026-11-26,14,UGM,Latte,Kopi,2,24000,QRIS
+2285,2026-11-26,16,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2286,2026-11-26,21,UGM,Kopi Susu,Kopi,3,18000,QRIS
+2287,2026-11-26,17,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2288,2026-11-26,18,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2289,2026-11-26,8,UGM,Roti Bakar,Makanan,4,16000,QRIS
+2290,2026-11-26,17,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2291,2026-11-26,17,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+2292,2026-11-26,21,Seturan,Latte,Kopi,1,24000,QRIS
+2293,2026-11-26,12,Seturan,Latte,Kopi,1,24000,Tunai
+2294,2026-11-26,11,Seturan,Matcha,Non-kopi,2,25000,Tunai
+2295,2026-11-26,8,Seturan,Latte,Kopi,2,24000,Tunai
+2296,2026-11-26,14,Seturan,Matcha,Non-kopi,1,25000,Tunai
+2297,2026-11-26,21,Seturan,Roti Bakar,Makanan,2,16000,QRIS
+2298,2026-11-26,20,Seturan,Latte,Kopi,1,24000,QRIS
+2299,2026-11-26,12,Kaliurang,Kopi Susu,Kopi,2,18000,Kartu
+2300,2026-11-26,20,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+2301,2026-11-26,9,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+2302,2026-11-26,17,Kaliurang,Croissant,Makanan,1,22000,QRIS
+2303,2026-11-26,8,Kaliurang,Croissant,Makanan,4,22000,QRIS
+2304,2026-11-26,18,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+2305,2026-11-26,9,Kaliurang,Croissant,Makanan,1,22000,Tunai
+2306,2026-11-26,15,Kaliurang,Latte,Kopi,1,24000,Kartu
+2307,2026-11-27,15,UGM,Roti Bakar,Makanan,1,16000,Tunai
+2308,2026-11-27,16,UGM,Matcha,Non-kopi,1,25000,Tunai
+2309,2026-11-27,12,UGM,Roti Bakar,Makanan,1,16000,QRIS
+2310,2026-11-27,16,UGM,Matcha,Non-kopi,3,25000,Tunai
+2311,2026-11-27,14,UGM,Americano,Kopi,1,15000,QRIS
+2312,2026-11-27,16,UGM,Croissant,Makanan,1,22000,QRIS
+2313,2026-11-27,7,UGM,Croissant,Makanan,2,22000,Kartu
+2314,2026-11-27,20,UGM,Latte,Kopi,3,24000,QRIS
+2315,2026-11-27,20,UGM,Matcha,Non-kopi,1,25000,Tunai
+2316,2026-11-27,9,UGM,Croissant,Makanan,2,22000,QRIS
+2317,2026-11-27,15,UGM,Americano,Kopi,3,15000,QRIS
+2318,2026-11-27,17,UGM,Roti Bakar,Makanan,1,16000,Tunai
+2319,2026-11-27,8,UGM,Matcha,Non-kopi,1,25000,Kartu
+2320,2026-11-27,13,UGM,Americano,Kopi,4,15000,QRIS
+2321,2026-11-27,18,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+2322,2026-11-27,20,Seturan,Americano,Kopi,1,15000,Tunai
+2323,2026-11-27,13,Seturan,Latte,Kopi,1,24000,Tunai
+2324,2026-11-27,12,Seturan,Croissant,Makanan,1,22000,Kartu
+2325,2026-11-27,15,Seturan,Croissant,Makanan,1,22000,Tunai
+2326,2026-11-27,10,Seturan,Latte,Kopi,1,24000,QRIS
+2327,2026-11-27,20,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+2328,2026-11-27,13,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2329,2026-11-27,21,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2330,2026-11-27,10,Kaliurang,Croissant,Makanan,2,22000,Tunai
+2331,2026-11-27,17,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+2332,2026-11-27,17,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2333,2026-11-27,9,Kaliurang,Croissant,Makanan,3,22000,Tunai
+2334,2026-11-27,15,Kaliurang,Matcha,Non-kopi,2,25000,QRIS
+2335,2026-11-27,13,Kaliurang,Kopi Susu,Kopi,1,18000,Kartu
+2336,2026-11-27,19,Kaliurang,Matcha,Non-kopi,1,25000,Tunai
+2337,2026-11-27,17,Kaliurang,Americano,Kopi,1,15000,Tunai
+2338,2026-11-28,13,UGM,Latte,Kopi,1,24000,Tunai
+2339,2026-11-28,19,UGM,Matcha,Non-kopi,2,25000,QRIS
+2340,2026-11-28,8,Seturan,Latte,Kopi,1,24000,QRIS
+2341,2026-11-28,17,Seturan,Croissant,Makanan,1,22000,QRIS
+2342,2026-11-28,17,Seturan,Latte,Kopi,1,24000,Tunai
+2343,2026-11-28,17,Seturan,Croissant,Makanan,1,22000,Tunai
+2344,2026-11-28,9,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2345,2026-11-28,19,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+2346,2026-11-28,16,Seturan,Croissant,Makanan,2,22000,Tunai
+2347,2026-11-28,14,Seturan,Latte,Kopi,1,24000,QRIS
+2348,2026-11-28,19,Kaliurang,Matcha,Non-kopi,1,25000,QRIS
+2349,2026-11-28,12,Kaliurang,Roti Bakar,Makanan,1,16000,QRIS
+2350,2026-11-28,15,Kaliurang,Roti Bakar,Makanan,3,16000,QRIS
+2351,2026-11-28,12,Kaliurang,Matcha,Non-kopi,1,25000,Tunai
+2352,2026-11-28,19,Kaliurang,Matcha,Non-kopi,4,25000,Tunai
+2353,2026-11-28,21,Kaliurang,Matcha,Non-kopi,1,25000,Tunai
+2354,2026-11-28,18,Kaliurang,Americano,Kopi,1,15000,QRIS
+2355,2026-11-28,18,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+2356,2026-11-29,8,UGM,Croissant,Makanan,1,22000,Kartu
+2357,2026-11-29,8,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2358,2026-11-29,19,UGM,Kopi Susu,Kopi,1,18000,Tunai
+2359,2026-11-29,18,UGM,Roti Bakar,Makanan,1,16000,QRIS
+2360,2026-11-29,8,UGM,Latte,Kopi,1,24000,QRIS
+2361,2026-11-29,11,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2362,2026-11-29,18,UGM,Americano,Kopi,2,15000,QRIS
+2363,2026-11-29,10,UGM,Roti Bakar,Makanan,2,16000,QRIS
+2364,2026-11-29,21,UGM,Latte,Kopi,1,24000,QRIS
+2365,2026-11-29,8,UGM,Croissant,Makanan,1,22000,QRIS
+2366,2026-11-29,12,UGM,Kopi Susu,Kopi,1,18000,QRIS
+2367,2026-11-29,7,UGM,Kopi Susu,Kopi,1,18000,Kartu
+2368,2026-11-29,21,UGM,Latte,Kopi,1,24000,QRIS
+2369,2026-11-29,14,Seturan,Americano,Kopi,1,15000,QRIS
+2370,2026-11-29,15,Seturan,Roti Bakar,Makanan,1,16000,QRIS
+2371,2026-11-29,9,Seturan,Kopi Susu,Kopi,1,18000,Kartu
+2372,2026-11-29,11,Seturan,Latte,Kopi,1,24000,QRIS
+2373,2026-11-29,9,Seturan,Latte,Kopi,1,24000,QRIS
+2374,2026-11-29,7,Seturan,Croissant,Makanan,1,22000,Kartu
+2375,2026-11-29,9,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+2376,2026-11-29,9,Seturan,Matcha,Non-kopi,1,25000,Tunai
+2377,2026-11-29,19,Seturan,Latte,Kopi,1,24000,Tunai
+2378,2026-11-29,14,Seturan,Kopi Susu,Kopi,3,18000,QRIS
+2379,2026-11-29,18,Seturan,Americano,Kopi,2,15000,QRIS
+2380,2026-11-29,19,Seturan,Americano,Kopi,1,15000,Tunai
+2381,2026-11-29,19,Seturan,Latte,Kopi,3,24000,Tunai
+2382,2026-11-29,20,Seturan,Kopi Susu,Kopi,3,18000,Tunai
+2383,2026-11-29,20,Seturan,Americano,Kopi,1,15000,Kartu
+2384,2026-11-29,15,Kaliurang,Kopi Susu,Kopi,1,18000,Tunai
+2385,2026-11-29,8,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2386,2026-11-29,18,Kaliurang,Matcha,Non-kopi,1,25000,Tunai
+2387,2026-11-29,9,Kaliurang,Kopi Susu,Kopi,2,18000,QRIS
+2388,2026-11-29,15,Kaliurang,Kopi Susu,Kopi,1,18000,QRIS
+2389,2026-11-29,19,Kaliurang,Americano,Kopi,1,15000,QRIS
+2390,2026-11-30,17,UGM,Matcha,Non-kopi,3,25000,Tunai
+2391,2026-11-30,17,UGM,Latte,Kopi,2,24000,Tunai
+2392,2026-11-30,21,UGM,Kopi Susu,Kopi,2,18000,QRIS
+2393,2026-11-30,9,UGM,Roti Bakar,Makanan,1,16000,QRIS
+2394,2026-11-30,14,UGM,Kopi Susu,Kopi,1,18000,Kartu
+2395,2026-11-30,17,UGM,Matcha,Non-kopi,1,25000,QRIS
+2396,2026-11-30,18,UGM,Americano,Kopi,1,15000,QRIS
+2397,2026-11-30,21,UGM,Matcha,Non-kopi,2,25000,QRIS
+2398,2026-11-30,10,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+2399,2026-11-30,14,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+2400,2026-11-30,10,Seturan,Latte,Kopi,1,24000,QRIS
+2401,2026-11-30,12,Seturan,Matcha,Non-kopi,3,25000,QRIS
+2402,2026-11-30,7,Seturan,Americano,Kopi,2,15000,Tunai
+2403,2026-11-30,18,Seturan,Americano,Kopi,1,15000,Kartu
+2404,2026-11-30,7,Kaliurang,Croissant,Makanan,2,22000,Tunai

@@ -1,0 +1,254 @@
+# Menjalankan kode siswa, lalu membandingkan variabel `hasil` dengan kunci.
+import ast, base64, io, json, sys, traceback, warnings, zipfile
+import numpy as np, pandas as pd
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+warnings.filterwarnings("ignore")
+pd.set_option("display.width", 110, "display.max_columns", 20, "display.max_rows", 20)
+plt.rcParams.update({"figure.figsize": (7, 3.8), "axes.spines.top": False, "axes.spines.right": False,
+                     "axes.prop_cycle": plt.cycler(color=["#00875a", "#ff7a45", "#3b6fd4", "#b0408f"])})
+RUANG = {}  # ruang kerja ujian, isinya bertahan antar sel
+
+BANTU = {
+    "NameError": "Ada nama yang belum dibuat. Cek ejaan dan huruf besar-kecilnya.",
+    "KeyError": "Nama kolom itu tidak ada. Cek dengan `df.columns`, termasuk spasi dan huruf besar.",
+    "SyntaxError": "Python tidak bisa membaca baris ini. Cek kurung, tanda kutip, titik dua, atau `==`.",
+    "IndentationError": "Jarak awal barisnya tidak rapi. Samakan jumlah spasinya.",
+    "AttributeError": "Objek ini tidak punya perintah itu. Cek apakah kamu memegang DataFrame, Series, atau angka.",
+    "TypeError": "Jenis datanya tidak cocok. Cek `df.dtypes`, mungkin angkanya masih berupa teks.",
+    "ValueError": "Nilai atau ukurannya tidak sesuai. Untuk filter dua syarat, pakai `&` dan kurung di tiap syarat.",
+    "ModuleNotFoundError": "Pustaka itu tidak tersedia di halaman ini.",
+}
+
+def galat(e):
+    n = type(e).__name__
+    baris = None
+    if isinstance(e, SyntaxError):
+        baris = e.lineno
+    else:
+        for f in traceback.extract_tb(e.__traceback__):
+            if f.filename == "<kode>":
+                baris = f.lineno
+    return {"jenis": n, "pesan": str(e)[:400], "baris": baris, "bantu": BANTU.get(n, "")}
+
+def eksekusi(kode, ns):
+    """Seperti sel notebook: baris terakhir ditampilkan."""
+    t = ast.parse(kode, "<kode>")
+    akhir = None
+    if t.body and isinstance(t.body[-1], ast.Expr):
+        akhir = ast.Expression(t.body.pop().value)
+    exec(compile(t, "<kode>", "exec"), ns)
+    if akhir is not None:
+        v = eval(compile(akhir, "<kode>", "eval"), ns)
+        if v is not None and type(v).__module__.split(".")[0] != "matplotlib" and not (isinstance(v, (list, tuple, np.ndarray)) and len(v) and "matplotlib" in type(np.ravel(np.array(v, dtype=object))[0]).__module__):
+            print(v)
+
+def ruang_baru(siap=""):
+    ns = {"pd": pd, "np": np, "plt": plt, "__name__": "__main__"}
+    exec(siap, ns)
+    return ns
+
+def gambar():
+    out = []
+    for n in plt.get_fignums()[:4]:
+        b = io.BytesIO()
+        plt.figure(n).savefig(b, format="png", dpi=110, bbox_inches="tight", facecolor="white")
+        out.append(base64.b64encode(b.getvalue()).decode())
+    plt.close("all")
+    return out
+
+def angka(x):
+    return isinstance(x, (int, float, np.integer, np.floating, np.bool_)) and not isinstance(x, bool)
+
+def sama_nilai(a, b):
+    if a is None and b is None:
+        return True
+    try:
+        if pd.isna(a) and pd.isna(b):
+            return True
+    except (TypeError, ValueError):
+        pass
+    if isinstance(a, (bool, np.bool_)) or isinstance(b, (bool, np.bool_)):
+        return bool(a) == bool(b)
+    if angka(a) and angka(b):
+        return abs(float(a) - float(b)) <= max(1e-9, 1e-3 * abs(float(b)))
+    return str(a) == str(b)
+
+def bentuk(x):
+    if isinstance(x, pd.DataFrame):
+        return f"DataFrame {x.shape[0]} baris × {x.shape[1]} kolom"
+    if isinstance(x, pd.Series):
+        return f"Series berisi {len(x)} nilai"
+    if angka(x):
+        return "satu angka"
+    if isinstance(x, str):
+        return "teks"
+    return type(x).__name__
+
+def banding(a, b, urut=False):
+    """Kembalikan '' kalau sama, atau penjelasan bedanya."""
+    if isinstance(b, pd.DataFrame):
+        if not isinstance(a, pd.DataFrame):
+            return f"`hasil` seharusnya {bentuk(b)}, punyamu {bentuk(a)}."
+        if a.shape != b.shape:
+            return f"Ukurannya berbeda: punyamu {a.shape[0]} × {a.shape[1]}, seharusnya {b.shape[0]} × {b.shape[1]}."
+        if sorted(map(str, a.columns)) != sorted(map(str, b.columns)):
+            return "Kolomnya berbeda. Seharusnya: " + ", ".join(map(str, b.columns)) + "."
+        letak = {str(c): i for i, c in enumerate(a.columns)}
+        a = a.iloc[:, [letak[str(c)] for c in b.columns]]
+        a.columns = b.columns
+        if not urut and set(a.index) == set(b.index) and a.index.is_unique:
+            a = a.loc[b.index]
+        for i, k in enumerate(b.columns):
+            for x, y in zip(a.iloc[:, i].tolist(), b.iloc[:, i].tolist()):
+                if not sama_nilai(x, y):
+                    return f"Isi kolom `{k}` belum cocok" + (" (cek juga urutannya)." if urut else ".")
+        return ""
+    if isinstance(b, pd.Series):
+        if isinstance(a, pd.DataFrame) and a.shape[1] == 1:
+            a = a.iloc[:, 0]
+        if not isinstance(a, pd.Series):
+            return f"`hasil` seharusnya {bentuk(b)}, punyamu {bentuk(a)}."
+        if len(a) != len(b):
+            return f"Jumlah nilainya {len(a)}, seharusnya {len(b)}."
+        if set(map(str, a.index)) != set(map(str, b.index)):
+            return "Label indeksnya berbeda. Cek kolom yang dipakai untuk mengelompokkan atau menyaring."
+        if urut and list(map(str, a.index)) != list(map(str, b.index)):
+            return "Nilainya mungkin benar, tetapi urutannya belum sesuai permintaan."
+        if a.index.is_unique and not urut and set(a.index) == set(b.index):
+            a = a.loc[b.index]
+        for i, x, y in zip(b.index, a.tolist(), b.tolist()):
+            if not sama_nilai(x, y):
+                return f"Nilai untuk `{i}` belum cocok."
+        return ""
+    if isinstance(b, (list, tuple, set, np.ndarray, pd.Index)):
+        if not isinstance(a, (list, tuple, set, np.ndarray, pd.Index, pd.Series)):
+            return f"`hasil` seharusnya berupa daftar, punyamu {bentuk(a)}."
+        la, lb = list(a), list(b)
+        if not urut:
+            la, lb = sorted(la, key=str), sorted(lb, key=str)
+        if len(la) != len(lb):
+            return f"Jumlah isinya {len(la)}, seharusnya {len(lb)}."
+        return "" if all(sama_nilai(x, y) for x, y in zip(la, lb)) else "Isi daftarnya belum cocok."
+    if isinstance(a, (pd.Series, pd.DataFrame, np.ndarray)):
+        return f"`hasil` seharusnya {bentuk(b)}, punyamu {bentuk(a)}. Ambil satu nilainya."
+    if sama_nilai(a, b):
+        return ""
+    if angka(a) and angka(b):
+        if b and abs(a / b - 100) < .5 or b and abs(a / b - .01) < 1e-4:
+            return "Hampir: perhatikan apakah yang diminta persen atau proporsi."
+        return "Angkanya belum tepat. Baca lagi baris dan kolom mana yang ikut dihitung."
+    if bentuk(a) != bentuk(b):
+        return f"`hasil` seharusnya {bentuk(b)}, punyamu {'berisi beberapa nilai (tuple)' if isinstance(a, tuple) else bentuk(a)}."
+    return "Isinya belum tepat."
+
+def periksa(kode, siap="", sol="", cek="", urut=False):
+    plt.close("all")
+    out = {"teks": "", "gambar": [], "galat": None, "ok": None, "pesan": ""}
+    buf, lama = io.StringIO(), sys.stdout
+    sys.stdout = buf
+    ns = {}
+    try:
+        ns = ruang_baru(siap)
+        eksekusi(kode, ns)
+    except BaseException as e:
+        out["galat"] = galat(e)
+    finally:
+        sys.stdout = lama
+    out["teks"] = buf.getvalue()[-6000:]
+    if out["galat"] is None and (sol or cek):
+        try:
+            if cek:
+                exec(cek, {"ns": ns, "plt": plt, "np": np, "pd": pd, "hasil": ns.get("hasil"), "banding": banding})
+                out["ok"] = True
+            elif "hasil" not in ns:
+                out["ok"], out["pesan"] = False, "Simpan jawabanmu ke variabel bernama `hasil`."
+            else:
+                figs = plt.get_fignums()
+                k = ruang_baru(siap)
+                sys.stdout = io.StringIO()
+                try:
+                    exec(sol, k)
+                finally:
+                    sys.stdout = lama
+                for n in set(plt.get_fignums()) - set(figs):
+                    plt.close(n)
+                out["pesan"] = banding(ns["hasil"], k["hasil"], urut)
+                out["ok"] = out["pesan"] == ""
+        except AssertionError as e:
+            out["ok"], out["pesan"] = False, str(e)
+        except Exception as e:
+            out["ok"], out["pesan"] = False, "Jawabanmu belum bisa diperiksa: " + str(e)[:200]
+    out["gambar"] = gambar()
+    return json.dumps(out)
+
+def ruang_ujian(berkas, nama=""):
+    """Muat dataset ujian (.csv atau .zip dari Kaggle) ke df. Kembalikan ukuran dan nama kolomnya."""
+    if zipfile.is_zipfile(berkas):
+        with zipfile.ZipFile(berkas) as z:
+            csv = [i for i in z.infolist() if i.filename.lower().endswith(".csv")]
+            if not csv:
+                raise ValueError("Tidak ada file CSV di dalam zip itu")
+            pilih = next((i for i in csv if i.filename.split("/")[-1].lower() == nama.lower()), max(csv, key=lambda i: i.file_size))
+            isi = z.read(pilih)
+        berkas = "dari_zip.csv"
+        with open(berkas, "wb") as f:
+            f.write(isi)
+    RUANG.clear()
+    RUANG.update(ruang_baru())
+    df = None
+    for enc in ("utf-8", "cp1252"):
+        try:
+            df = pd.read_csv(berkas, encoding=enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    if df is None:
+        raise ValueError("File tidak bisa dibaca sebagai CSV")
+    RUANG["df"] = df
+    RUANG["_asli"] = df.copy()
+    return json.dumps({"baris": len(df), "kolom": list(map(str, df.columns))})
+
+def sel(kode):
+    out = {"teks": "", "gambar": [], "galat": None, "ok": None, "pesan": ""}
+    plt.close("all")
+    buf, lama = io.StringIO(), sys.stdout
+    sys.stdout = buf
+    try:
+        eksekusi(kode, RUANG)
+    except BaseException as e:
+        out["galat"] = galat(e)
+    finally:
+        sys.stdout = lama
+    out["teks"], out["gambar"] = buf.getvalue()[-6000:], gambar()
+    return json.dumps(out)
+
+def kunci_ujian(kode):
+    """Hitung kunci dari dataset asli yang diunggah. Kode ujian mengisi dict `kunci`."""
+    ns = ruang_baru()
+    ns["df"], ns["kunci"] = RUANG["_asli"].copy(), {}
+    exec(kode, ns)
+    f = lambda v: v.item() if hasattr(v, "item") else v
+    return json.dumps({k: f(v) for k, v in ns["kunci"].items()})
+
+def nilai_prediksi(berkas):
+    """Ujian 3: ROC AUC untuk baris id kelipatan 5."""
+    p = pd.read_csv(berkas)
+    p.columns = [str(c).strip().lower() for c in p.columns]
+    lain = [c for c in p.columns if c != "id"]
+    if "id" not in p or not lain:
+        return json.dumps({"salah": "File prediksi harus punya kolom `id` dan satu kolom peluang."})
+    kol = "exited" if "exited" in lain else lain[-1]
+    asli = RUANG["_asli"]
+    uji = asli.loc[asli["id"] % 5 == 0, ["id", "Exited"]]
+    g = uji.merge(p[["id", kol]].drop_duplicates("id"), on="id", how="left")
+    kosong = int(g[kol].isna().sum())
+    if kosong:
+        return json.dumps({"salah": f"Ada {kosong} pelanggan uji tanpa prediksi. File harus memuat semua {len(uji)} baris dengan id kelipatan 5."})
+    r = pd.to_numeric(g[kol], errors="coerce").rank()
+    if r.isna().any():
+        return json.dumps({"salah": "Kolom peluang harus berisi angka."})
+    n1 = int(g.Exited.sum()); n0 = len(g) - n1
+    auc = (r[g.Exited == 1].sum() - n1 * (n1 + 1) / 2) / (n1 * n0)
+    return json.dumps({"auc": float(auc), "n": len(g), "biner": int(g[kol].nunique()) <= 2})
