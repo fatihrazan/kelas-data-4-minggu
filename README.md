@@ -8,7 +8,8 @@ Kelas data science interaktif berbahasa Indonesia: 24 hari latihan Python dan 4 
 
 | File | Isi |
 | --- | --- |
-| `minggu1.js` sampai `minggu4.js` | Materi dan soal harian |
+| `materi.js`, `materi-hasil.js` | Materi pembuka tiap hari dan keluaran contohnya |
+| `minggu1.js` sampai `minggu4.js` | Soal harian |
 | `ujian.js` | Soal ujian. Kunci dihitung dari dataset yang diunggah peserta |
 | `sintaks.js` | Syntax untuk diulang setiap hari |
 | `runner.txt` | Kode Python pemeriksa jawaban |

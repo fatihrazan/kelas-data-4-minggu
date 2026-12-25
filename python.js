@@ -39,7 +39,7 @@ function intiPython(skrip, kabar) {
     }
     if (m.op === 'berkas') { py.FS.writeFile(m.nama, m.isi); return 'ok'; }
     if (m.op === 'panggil') {
-      const teks = m.arg.filter(a => typeof a === 'string').join('\n');
+      const teks = m.arg.filter(a => typeof a === 'string').join('\n').replace(/\\n/g, '\n');
       if (/\b(import|from)\s+(scipy|sklearn)/.test(teks) || /\bmethod\s*=\s*["'](spearman|kendall)|\.sem\(|kind\s*=\s*["'](kde|density)|\.kde\(/.test(teks)) await paket('scipy', 'pustaka statistik');
       if (/\b(import|from)\s+sklearn/.test(teks)) await paket('sklearn', 'pustaka machine learning');
       kabar('');

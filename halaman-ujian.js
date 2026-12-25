@@ -30,7 +30,8 @@ function halUjian(u) {
   const bukan = u.soal.filter(s => s.t !== 'prediksi');
   isi.innerHTML = `<section class="band hijau"><h1>Ujian ${u.n}: ${u.judul}</h1><p>${u.cerita}</p><p>${fTgl(tgl(u.hari))}. Waktu 2 jam, tanpa AI. Contekan dan dokumentasi resmi boleh dibuka.</p><div class="baris" style="margin-top:20px"><button class="utama" id="jam" style="margin:0"></button></div></section>
   <div class="band"><div class="tata"><div id="hasil"></div>
-  <section class="soal" style="border:0;padding:0"><h2>1. Muat dataset</h2><p>Unduh <a href="${u.url}">${u.ds} dari Kaggle</a>, lalu pilih file <code>${u.berkas}</code> atau .zip aslinya. Kunci jawaban dihitung dari file ini, dan filenya tidak dikirim ke mana pun.</p>
+  <section><h2>Materi yang diuji</h2><p style="margin:8px 0 12px">Ulangi dulu yang masih ragu sebelum menyalakan waktu.</p><div class="baris">${[6, 5, 4, 3, 2, 1].map(k => hari(u.hari - k)).filter(Boolean).map(h => `<a class="tombol" href="#hari-${h.n}">${h.n}. ${h.judul}</a>`).join('')}</div></section>
+  <section class="soal"><h2>1. Muat dataset</h2><p>Unduh <a href="${u.url}">${u.ds} dari Kaggle</a>, lalu pilih file <code>${u.berkas}</code> atau .zip aslinya. Kunci jawaban dihitung dari file ini, dan filenya tidak dikirim ke mana pun.</p>
   <div class="jatuh" id="jatuh"><label for="fds"><strong>Pilih atau jatuhkan file dataset</strong></label><input type="file" id="fds" accept=".csv,.zip"><div id="kds" class="keluar" style="width:100%"></div></div></section>
   <section class="soal"><h2>2. Kerjakan</h2><p>${md(u.aturan)}</p><p class="catatan">Kerjakan di Jupyter, Kaggle, atau di ruang kerja ini. Dataset tersedia sebagai <code>df</code>, dan variabelmu tetap ada antar jalan.</p>
   <div class="sel-kode tinggi" id="rk"></div><div class="baris"><button id="jrk">Jalankan</button></div><div class="keluar" id="krk"></div></section>

@@ -41,7 +41,7 @@ Nilai kosong sering **bermakna**. Tanggal tiba yang kosong biasanya berarti pesa
   contoh:R`print(pesanan.groupby("status")["tgl_tiba"].agg(["size", "count"]))
 print("size = semua baris, count = yang terisi")`,
   soal:[
-  {t:'pil',q:'Jalankan contoh. Kenapa `tgl_tiba` kosong?',o:['Data hilang secara acak','Semua yang kosong adalah pesanan batal','Kurir lupa mencatat','Format tanggalnya salah'],a:1,e:'Pesanan batal tidak pernah tiba. Jadi untuk analisis pengiriman, saring yang selesai saja, tidak perlu mengisi.'},
+  {t:'pil',q:'Jalankan kode di ruang coba. Kenapa `tgl_tiba` kosong?',o:['Data hilang secara acak','Semua yang kosong adalah pesanan batal','Kurir lupa mencatat','Format tanggalnya salah'],a:1,e:'Pesanan batal tidak pernah tiba. Jadi untuk analisis pengiriman, saring yang selesai saja, tidak perlu mengisi.'},
   {t:'kode',q:'Untuk pesanan **selesai**, hitung lama kirim dalam hari. Simpan **mediannya**.',s:'s = pesanan[pesanan["status"] == "selesai"].copy()\nhasil = ',sol:'s=pesanan[pesanan["status"]=="selesai"].copy()\nhasil=(s.tgl_tiba-s.tgl_pesan).dt.days.median()',h:'Selisih dua tanggal punya `.dt.days`.'},
   {t:'kode',q:'Pesanan **telat** kalau lama kirimnya melebihi `janji_hari`. Hitung **proporsi telat per wilayah** untuk pesanan selesai.',s:'s = pesanan[pesanan["status"] == "selesai"].copy()\n\nhasil = ',tinggi:1,sol:'s=pesanan[pesanan["status"]=="selesai"].copy()\ns["telat"]=(s.tgl_tiba-s.tgl_pesan).dt.days>s.janji_hari\nhasil=s.groupby("wilayah")["telat"].mean()',h:'Buat kolom benar/salah, lalu rata-ratakan per wilayah.'},
   {t:'kode',q:'Gambar **histogram** lama kirim pesanan selesai, dengan judul dan nama sumbu x.',s:'\nplt.show()',cek:R`ax = plt.gcf().axes

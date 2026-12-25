@@ -224,6 +224,21 @@ def sel(kode):
     out["teks"], out["gambar"] = buf.getvalue()[-6000:], gambar()
     return json.dumps(out)
 
+def materi(daftar, siap=""):
+    """Jalankan contoh materi. Contoh sebelumnya dijalankan diam-diam supaya variabelnya tersedia."""
+    global RUANG
+    lama, RUANG = RUANG, {}
+    try:
+        RUANG.update(ruang_baru(siap))
+        for i, kode in enumerate(json.loads(daftar)):
+            out = json.loads(sel(kode))
+            if out["galat"]:
+                out["galat"]["pesan"] = f"(contoh ke-{i + 1}) " + out["galat"]["pesan"]
+                break
+        return json.dumps(out)
+    finally:
+        RUANG = lama
+
 def kunci_ujian(kode):
     """Hitung kunci dari dataset asli yang diunggah. Kode ujian mengisi dict `kunci`."""
     ns = ruang_baru()

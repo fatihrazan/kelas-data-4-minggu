@@ -107,20 +107,28 @@ function daftarIngat(h) {
 }
 function halHari(h) {
   const id = 'hari-' + h.n, d = Simpan.ambil(id); d.a ??= {}; d.g ??= {};
+  const mt = MATERI[h.n] || [], hsl = MATERI_HASIL[h.n] || [];
   const ing = daftarIngat(h), idx = HARI.indexOf(h);
   const sblm = HARI[idx - 1], u = UJIAN.find(x => x.hari === h.n + 1), ssdh = HARI[idx + 1];
   isi.innerHTML = `<section class="band hijau"><h1>Hari ${h.n}: ${h.judul}</h1><p>${fTgl(tgl(h.n))}. Proyek: ${h.proyek}. <span id="maju"></span>${h.ringan ? ' Hari ini dibuat lebih ringan.' : ''}</p></section>
   <div class="band"><div class="tata">
-  <section class="ingat"><h2>${h.n === 1 ? 'Pemanasan' : 'Ingat syntax kemarin'}</h2><p class="catatan">Tulis dari ingatan, lalu tekan Enter. Tidak dinilai.</p>
+  <nav class="loncat" aria-label="Bagian hari ini"><a href="#hari-${h.n}" data-ke="materi">Materi</a><a href="#hari-${h.n}" data-ke="ingat">${h.n === 1 ? 'Pemanasan' : 'Ingat syntax'}</a><a href="#hari-${h.n}" data-ke="soal0">Soal</a></nav>
+  <section class="konsep" id="materi"><h2 style="margin-bottom:14px">Materi</h2>${para(h.konsep)}</section>
+  ${mt.map((m, i) => `<section class="materi"><h3>${i + 1}. ${esc(m.j)}</h3>${para(m.t)}<div class="sel-kode" id="mk${i}"></div><div class="keluar" id="mo${i}">${hsl[i].t ? `<pre tabindex="0">${esc(hsl[i].t)}</pre>` : ''}${hsl[i].g.map(g => `<img src="${g}" alt="Grafik hasil contoh: ${esc(m.j)}">`).join('')}</div><p class="baca"><strong>Cara membacanya.</strong> ${md(m.b)}</p><div class="baris"><button data-mj="${i}">Jalankan sendiri</button></div></section>`).join('')}
+  <section class="ingat pisah" id="ingat"><h2>${h.n === 1 ? 'Pemanasan' : 'Ingat syntax kemarin'}</h2><p class="catatan">Tulis dari ingatan, lalu tekan Enter. Tidak dinilai.</p>
   ${ing.map(([p], i) => `<label for="i${i}"><span>${md(p)}</span><input type="text" class="kode" id="i${i}" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(d.g['i' + i]?.v || '')}"><small id="ib${i}"></small></label>`).join('')}</section>
-  <section class="konsep"><h2 style="margin-bottom:14px">Konsep</h2>${para(h.konsep)}</section>
-  <section class="soal" style="border:0;padding:0"><h3>${h.mandiri ? 'Ruang coba' : 'Contoh yang bisa diubah'}</h3>${h.catat ? `<p class="catatan">${md(h.catat)}</p>` : `<p class="catatan">\`df\` sudah berisi <code>${h.data[0]}</code>.</p>`.replace(/`df`/, '<code>df</code>')}<div class="sel-kode" id="contoh"></div><div class="baris"><button id="jcontoh">Jalankan</button><span class="catatan">Ctrl + Enter juga bisa</span></div><div class="keluar" id="kcontoh"></div></section>
+  <section class="soal" style="border:0;padding:0"><h3>${h.mandiri ? 'Ruang coba' : 'Ruang coba sebelum soal'}</h3>${h.catat ? `<p class="catatan">${md(h.catat)}</p>` : `<p class="catatan">\`df\` sudah berisi <code>${h.data[0]}</code>.</p>`.replace(/`df`/, '<code>df</code>')}<div class="sel-kode" id="contoh"></div><div class="baris"><button id="jcontoh">Jalankan</button><span class="catatan">Ctrl + Enter juga bisa</span></div><div class="keluar" id="kcontoh"></div></section>
   ${h.soal.map((s, i) => `<section class="soal" id="soal${i}"><h3>Soal ${i + 1}<em id="st${i}"></em></h3><p>${md(s.q)}</p>${s.img ? `<img class="gambar" src="img/${s.img}" alt="${esc(s.alt)}">` : ''}<div class="badan" style="display:grid;gap:14px"></div></section>`).join('')}
   ${h.olist ? `<section class="kartu"><h3>Untuk proyekmu</h3><p style="margin-top:8px">${md(h.olist)} <a href="${OLIST}">Buka dataset Olist di Kaggle</a></p></section>` : ''}
   <div class="kaki">${sblm ? `<a class="tombol" href="#hari-${sblm.n}">Hari ${sblm.n}</a>` : '<a class="tombol" href="#peta">Peta</a>'}<button class="polos" id="ulang">Ulangi hari ini</button>${u ? `<a class="tombol utama" href="#ujian-${u.n}">Ujian ${u.n}</a>` : ssdh ? `<a class="tombol utama" href="#hari-${ssdh.n}">Hari ${ssdh.n}</a>` : ''}</div>
   </div></div>`;
   const catat = () => { Simpan.catat(id); maju(); };
   const maju = () => { const k = beres(h, d); $('#maju').textContent = k === h.soal.length ? 'Semua soal selesai.' : `${k} dari ${h.soal.length} soal selesai.`; h.soal.forEach((s, i) => { const a = d.a['s' + i]; $('#st' + i).textContent = a?.selesai ? (a.ok === false ? 'Selesai, belum tepat' : a.ok ? 'Benar' : 'Selesai') : ''; }); };
+  // materi
+  d.m ??= {};
+  const em = mt.map((m, i) => editor($('#mk' + i), d.m[i] ?? m.k, v => { d.m[i] = v; Simpan.catat(id); }, () => $(`[data-mj="${i}"]`).click()));
+  $$('[data-mj]').forEach(b => b.onclick = () => { const i = +b.dataset.mj, o = $('#mo' + i); denganTombol(b, 'Menjalankan…', async () => { await Py.data(h.data); tampil(o, await Py.panggil('materi', JSON.stringify(em.slice(0, i + 1).map(e => e.get())), h.siap)); }, o); });
+  $$('[data-ke]').forEach(a => a.onclick = e => { e.preventDefault(); $('#' + a.dataset.ke).scrollIntoView(); });
   // ingat
   $$('[data-i]').forEach(el => {
     const i = el.dataset.i, [p, a] = ing[i], kabar = $('#ib' + i);
@@ -213,7 +221,7 @@ function rute() {
   else if (j === 'ujian' && UJIAN[n - 1]) halUjian(UJIAN[n - 1]);
   else if (location.hash === '#contekan') contekan();
   else peta();
-  $$('nav a').forEach(a => { const k = a.hash === (location.hash || '#peta'); a.classList.toggle('kini', k); k ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
+  $$('header nav a').forEach(a => { const k = a.hash === (location.hash || '#peta'); a.classList.toggle('kini', k); k ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   scrollTo(0, 0);
 }
 addEventListener('hashchange', rute);

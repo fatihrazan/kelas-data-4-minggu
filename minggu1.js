@@ -14,7 +14,7 @@ Lalu periksa ukurannya (\`shape\`), tipe kolomnya (\`info\`), dan ringkasan angk
 df.info()
 df.describe()`,
   soal:[
-  {t:'pil',q:'Jalankan contoh di atas, lalu lihat `df.head()`. Satu baris mewakili apa?',o:['Satu pelanggan','Satu transaksi satu jenis produk','Satu hari penjualan','Satu cabang'],a:1,e:'Tiap baris punya `id`, produk, dan jumlahnya sendiri. Jadi menghitung baris berarti menghitung transaksi, bukan pelanggan atau gelas.'},
+  {t:'pil',q:'Lihat keluaran `df.head()` di materi 1. Satu baris mewakili apa?',o:['Satu pelanggan','Satu transaksi satu jenis produk','Satu hari penjualan','Satu cabang'],a:1,e:'Tiap baris punya `id`, produk, dan jumlahnya sendiri. Jadi menghitung baris berarti menghitung transaksi, bukan pelanggan atau gelas.'},
   {t:'kode',q:'Simpan **jumlah baris** `df` ke variabel `hasil`.',s:'hasil = ',sol:'hasil = df.shape[0]',h:'`df.shape` berisi dua angka: baris dan kolom. Ambil yang pertama.'},
   {t:'kode',q:'Berapa kali tiap metode pembayaran dipakai? Hitung isi kolom `bayar`.',s:'hasil = df["bayar"]',sol:'hasil = df["bayar"].value_counts()',h:'Ada satu perintah pada kolom yang menghitung kemunculan tiap nilai.'},
   {t:'pil',q:'Menurut `df.info()`, kolom mana yang seharusnya angka tetapi terbaca sebagai teks?',o:['jumlah','jam','harga','id'],a:2,e:'`harga` bertipe object karena sebagian isinya ditulis seperti `Rp18.000`. Kita bersihkan di hari 3.'},
