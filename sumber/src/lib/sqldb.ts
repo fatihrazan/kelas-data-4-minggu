@@ -1,14 +1,13 @@
 'use client';
 import { aset } from './dasar'; import type { Tabel } from './periksa';
-// DuckDB-Wasm dari jsDelivr, versi dikunci sama dengan paket npm.
+// DuckDB-Wasm dari folder sql/ di akar repo. Versinya harus sama dengan paket npm.
 let janji: Promise<any> | null = null, kabar: (t: string) => void = () => {}; export const saatKabarSQL = (f: (t: string) => void) => { kabar = f; };
 export const TOKO = ['pelanggan', 'produk', 'pesanan', 'item', 'ulasan'];
 const ada = new Set<string>(); let db: any, D: any;
 async function buka() {
-  kabar('Menyiapkan database. Unduhan pertama sekitar 7 sampai 36 MB.');
-  D = await import('@duckdb/duckdb-wasm'); const b = await D.selectBundle(D.getJsDelivrBundles());
-  const u = URL.createObjectURL(new Blob([`importScripts("${b.mainWorker}");`], { type: 'text/javascript' }));
-  db = new D.AsyncDuckDB(new D.VoidLogger(), new Worker(u)); await db.instantiate(b.mainModule, b.pthreadWorker); URL.revokeObjectURL(u);
+  kabar('Menyiapkan database. Unduhan pertama bisa sampai 36 MB.');
+  D = await import('@duckdb/duckdb-wasm');
+  db = new D.AsyncDuckDB(new D.VoidLogger(), new Worker(aset('sql/duckdb-browser-eh.worker.js'))); await db.instantiate(location.origin + aset('sql/duckdb-eh.wasm'), null);
   await db.open({ query: { castBigIntToDouble: true, castDecimalToDouble: true } });
   const c = await db.connect(); kabar(''); return c;
 }
