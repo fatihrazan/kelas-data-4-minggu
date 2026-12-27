@@ -1,23 +1,41 @@
-# Kelas data 4 minggu
+# Kepulauan Data
 
-Kelas data science interaktif berbahasa Indonesia: 24 hari latihan Python dan 4 ujian dengan dataset Kaggle. Kode dijalankan dan diperiksa langsung di browser, tanpa server.
+Belajar analisis data lewat tujuh proyek bisnis selama 16 minggu: Excel, SQL, Python, web scraping, statistik, Tableau, Power BI, dan storytelling. Kode, kueri, dan rumus dijalankan dan diperiksa langsung di browser.
 
 **Buka:** https://fatihrazan.github.io/kelas-data-4-minggu/
+Versi pertama (4 minggu): https://fatihrazan.github.io/kelas-data-4-minggu/lama/
 
-## Isi
+## Susunan repo
 
-| File | Isi |
+| Folder | Isi |
 | --- | --- |
-| `materi.js`, `materi-hasil.js` | Materi pembuka tiap hari dan keluaran contohnya |
-| `minggu1.js` sampai `minggu4.js` | Soal harian |
-| `ujian.js` | Soal ujian. Kunci dihitung dari dataset yang diunggah peserta |
-| `sintaks.js` | Syntax untuk diulang setiap hari |
-| `runner.txt` | Kode Python pemeriksa jawaban |
-| `data/` | Dataset latihan buatan |
-| `py/` | Pyodide 0.28.3, pandas, matplotlib, scipy, dan scikit-learn |
+| `sumber/` | Kode Next.js dan isi pelajaran. Ubah di sini |
+| `sumber/isi/` | Materi dan soal: `p1.mjs` sampai `p7.mjs`, `studio.mjs`, `ujian.mjs`, `proyek.mjs` |
+| `py/` | Python untuk browser (Pyodide 0.28.3, pandas, matplotlib, scipy, scikit-learn, Beautiful Soup) |
+| `konfigurasi.json` | Alamat Supabase untuk sinkronisasi. Hanya Project URL dan publishable key |
+| `lama/` | Versi 4 minggu |
+| lainnya di akar | Hasil bangunan. Jangan diubah langsung, karena akan tertimpa |
 
-Progres disimpan di browser masing-masing. Dataset ujian tidak dikirim ke mana pun.
+## Mengubah isi
 
-Untuk mencoba di komputer sendiri: `python3 -m http.server`, lalu buka http://localhost:8000.
+```sh
+cd sumber
+npm install
+npm run dev     # http://localhost:3000/kelas-data-4-minggu/ (Python butuh folder py/, lihat catatan)
+npm run uji     # uji mesin rumus, pivot, dan pemeriksa jawaban
+npm run rakit   # bangun situs dan salin ke akar repo
+```
 
-Isi folder `py/` adalah proyek open source dengan lisensinya masing-masing (Pyodide: MPL-2.0, yang lain umumnya BSD).
+Commit dan push setelah `npm run rakit`. GitHub Pages memperbarui situsnya sendiri.
+
+Catatan: saat `npm run dev`, salin atau tautkan `../py` ke `public/py`. Hapus lagi sebelum `npm run rakit`.
+
+## Sinkronisasi
+
+Petunjuk dan skrip SQL ada di halaman Akun. **Jangan pernah menaruh secret key atau kata sandi database di repo ini.**
+
+## Teknologi
+
+Next.js (ekspor statis), TypeScript, Tailwind CSS, Radix UI, CodeMirror, DuckDB-Wasm, Pyodide, Supabase.
+
+Data latihan adalah data buatan. Dataset ujian diunduh sendiri dari Kaggle dan tidak dikirim ke mana pun. Isi `py/` adalah proyek open source dengan lisensinya masing-masing.

@@ -1,0 +1,41 @@
+id,tanggal,jam,cabang,produk,kategori,jumlah,harga,bayar
+1744,2026-11-02,8,UGM,Roti Bakar,Makanan,1,16000,Tunai
+1745,2026-11-02,10,UGM,Matcha,Non-kopi,1,25000,QRIS
+1746,2026-11-02,9,UGM,Croissant,Makanan,1,22000,Tunai
+1747,2026-11-02,20,UGM,Kopi Susu,Kopi,4,18000,QRIS
+1748,2026-11-02,16,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1749,2026-11-02,16,UGM,Americano,Kopi,2,15000,Kartu
+1750,2026-11-02,9,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1751,2026-11-02,14,UGM,Matcha,Non-kopi,3,25000,Kartu
+1752,2026-11-02,18,UGM,Americano,Kopi,3,15000,Tunai
+1753,2026-11-02,7,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1754,2026-11-02,9,Seturan,Latte,Kopi,2,24000,QRIS
+1755,2026-11-02,19,Seturan,Matcha,Non-kopi,1,25000,QRIS
+1756,2026-11-02,9,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1757,2026-11-02,13,Seturan,Kopi Susu,Kopi,2,18000,QRIS
+1758,2026-11-02,8,Seturan,Americano,Kopi,1,15000,QRIS
+1759,2026-11-02,9,Seturan,Kopi Susu,Kopi,1,18000,Tunai
+1760,2026-11-02,13,Seturan,Latte,Kopi,1,24000,QRIS
+1761,2026-11-02,18,Kaliurang,Croissant,Makanan,1,22000,QRIS
+1762,2026-11-02,16,Kaliurang,Croissant,Makanan,1,22000,Tunai
+1763,2026-11-02,17,Kaliurang,Americano,Kopi,1,15000,Tunai
+1764,2026-11-02,9,Kaliurang,Americano,Kopi,4,15000,QRIS
+1765,2026-11-02,8,Kaliurang,Latte,Kopi,1,24000,Tunai
+1766,2026-11-03,10,UGM,Croissant,Makanan,1,22000,QRIS
+1767,2026-11-03,9,UGM,Latte,Kopi,2,24000,QRIS
+1768,2026-11-03,14,UGM,Matcha,Non-kopi,2,25000,QRIS
+1769,2026-11-03,7,UGM,Croissant,Makanan,1,22000,QRIS
+1770,2026-11-03,14,UGM,Kopi Susu,Kopi,2,18000,QRIS
+1771,2026-11-03,17,UGM,Matcha,Non-kopi,1,25000,QRIS
+1772,2026-11-03,11,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1773,2026-11-03,17,UGM,Kopi Susu,Kopi,1,18000,QRIS
+1774,2026-11-03,18,UGM,Latte,Kopi,1,24000,QRIS
+1775,2026-11-03,8,Seturan,Croissant,Makanan,1,22000,QRIS
+1776,2026-11-03,7,Seturan,Croissant,Makanan,1,22000,Tunai
+1777,2026-11-03,7,Seturan,Croissant,Makanan,1,22000,QRIS
+1778,2026-11-03,11,Seturan,Americano,Kopi,1,15000,QRIS
+1779,2026-11-03,10,Seturan,Croissant,Makanan,1,22000,Tunai
+1780,2026-11-03,21,Seturan,Kopi Susu,Kopi,2,18000,Tunai
+1781,2026-11-03,8,Seturan,Kopi Susu,Kopi,1,18000,QRIS
+1782,2026-11-03,17,Seturan,Matcha,Non-kopi,3,25000,QRIS
+1783,2026-11-03,11,Seturan,Americano,Kopi,1,15000,Tunai

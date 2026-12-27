@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /akun
+Disallow: /keranjang
+Crawl-delay: 5

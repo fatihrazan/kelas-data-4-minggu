@@ -1,0 +1,30 @@
+{
+ "halaman": 1,
+ "total": 3,
+ "data": [
+  {
+   "id": 1,
+   "kota": "Yogyakarta",
+   "ongkir": {
+    "reguler": 12000,
+    "kilat": 22000
+   }
+  },
+  {
+   "id": 2,
+   "kota": "Bandung",
+   "ongkir": {
+    "reguler": 18000,
+    "kilat": 34000
+   }
+  },
+  {
+   "id": 3,
+   "kota": "Surabaya",
+   "ongkir": {
+    "reguler": 17000,
+    "kilat": 31000
+   }
+  }
+ ]
+}

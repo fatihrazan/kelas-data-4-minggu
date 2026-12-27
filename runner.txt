@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 warnings.filterwarnings("ignore")
 pd.set_option("display.width", 110, "display.max_columns", 20, "display.max_rows", 20)
 plt.rcParams.update({"figure.figsize": (7, 3.8), "axes.spines.top": False, "axes.spines.right": False,
-                     "axes.prop_cycle": plt.cycler(color=["#00875a", "#ff7a45", "#3b6fd4", "#b0408f"])})
+                     "axes.prop_cycle": plt.cycler(color=["#4b4fd6", "#f0597f", "#e0982e", "#2a9d8f"])})
 RUANG = {}  # ruang kerja ujian, isinya bertahan antar sel
 
 BANTU = {
@@ -183,32 +183,29 @@ def periksa(kode, siap="", sol="", cek="", urut=False):
     out["gambar"] = gambar()
     return json.dumps(out)
 
-def ruang_ujian(berkas, nama=""):
-    """Muat dataset ujian (.csv atau .zip dari Kaggle) ke df. Kembalikan ukuran dan nama kolomnya."""
-    if zipfile.is_zipfile(berkas):
-        with zipfile.ZipFile(berkas) as z:
-            csv = [i for i in z.infolist() if i.filename.lower().endswith(".csv")]
-            if not csv:
-                raise ValueError("Tidak ada file CSV di dalam zip itu")
-            pilih = next((i for i in csv if i.filename.split("/")[-1].lower() == nama.lower()), max(csv, key=lambda i: i.file_size))
-            isi = z.read(pilih)
-        berkas = "dari_zip.csv"
-        with open(berkas, "wb") as f:
-            f.write(isi)
-    RUANG.clear()
-    RUANG.update(ruang_baru())
-    df = None
+def baca_csv(nama):
     for enc in ("utf-8", "cp1252"):
         try:
-            df = pd.read_csv(berkas, encoding=enc)
-            break
+            return pd.read_csv(nama, encoding=enc, low_memory=False)
         except UnicodeDecodeError:
             continue
-    if df is None:
-        raise ValueError("File tidak bisa dibaca sebagai CSV")
-    RUANG["df"] = df
-    RUANG["_asli"] = df.copy()
-    return json.dumps({"baris": len(df), "kolom": list(map(str, df.columns))})
+    raise ValueError("File tidak bisa dibaca sebagai CSV")
+
+def ruang_ujian(daftar):
+    """Muat tabel ujian. daftar = [[nama tabel, file]]. Satu tabel juga tersedia sebagai df."""
+    daftar = json.loads(daftar)
+    RUANG.clear()
+    RUANG.update(ruang_baru())
+    RUANG["_asli"], out = {}, []
+    for nama, f in daftar:
+        t = baca_csv(f)
+        RUANG[nama] = t
+        RUANG["_asli"][nama] = t.copy()
+        if len(daftar) == 1:
+            RUANG["df"] = t
+            RUANG["_asli"]["df"] = RUANG["_asli"][nama]
+        out.append({"nama": nama, "baris": len(t), "kolom": list(map(str, t.columns))})
+    return json.dumps(out)
 
 def sel(kode):
     out = {"teks": "", "gambar": [], "galat": None, "ok": None, "pesan": ""}
@@ -240,30 +237,10 @@ def materi(daftar, siap=""):
         RUANG = lama
 
 def kunci_ujian(kode):
-    """Hitung kunci dari dataset asli yang diunggah. Kode ujian mengisi dict `kunci`."""
+    """Hitung kunci dari dataset asli yang dimuat. Kode ujian mengisi dict `kunci`."""
     ns = ruang_baru()
-    ns["df"], ns["kunci"] = RUANG["_asli"].copy(), {}
+    ns.update({k: v.copy() for k, v in RUANG["_asli"].items()})
+    ns["kunci"] = {}
     exec(kode, ns)
     f = lambda v: v.item() if hasattr(v, "item") else v
     return json.dumps({k: f(v) for k, v in ns["kunci"].items()})
-
-def nilai_prediksi(berkas):
-    """Ujian 3: ROC AUC untuk baris id kelipatan 5."""
-    p = pd.read_csv(berkas)
-    p.columns = [str(c).strip().lower() for c in p.columns]
-    lain = [c for c in p.columns if c != "id"]
-    if "id" not in p or not lain:
-        return json.dumps({"salah": "File prediksi harus punya kolom `id` dan satu kolom peluang."})
-    kol = "exited" if "exited" in lain else lain[-1]
-    asli = RUANG["_asli"]
-    uji = asli.loc[asli["id"] % 5 == 0, ["id", "Exited"]]
-    g = uji.merge(p[["id", kol]].drop_duplicates("id"), on="id", how="left")
-    kosong = int(g[kol].isna().sum())
-    if kosong:
-        return json.dumps({"salah": f"Ada {kosong} pelanggan uji tanpa prediksi. File harus memuat semua {len(uji)} baris dengan id kelipatan 5."})
-    r = pd.to_numeric(g[kol], errors="coerce").rank()
-    if r.isna().any():
-        return json.dumps({"salah": "Kolom peluang harus berisi angka."})
-    n1 = int(g.Exited.sum()); n0 = len(g) - n1
-    auc = (r[g.Exited == 1].sum() - n1 * (n1 + 1) / 2) / (n1 * n0)
-    return json.dumps({"auc": float(auc), "n": len(g), "biner": int(g[kol].nunique()) <= 2})

@@ -1,0 +1,2001 @@
+id_pelanggan,lama_bulan,paket,biaya_bulanan,keluhan,login_30hari,metode_bayar,total_belanja,alasan_berhenti,berhenti
+1,33,Pro,149000,0,9,Manual,3446000,Jarang dipakai,1
+2,24,Basic,49000,3,0,Otomatis,710000,Harga,1
+3,15,Basic,49000,0,13,Manual,646000,Pindah layanan,1
+4,8,Basic,49000,1,17,Otomatis,541000,,0
+5,38,Basic,49000,0,12,Otomatis,1318000,,0
+6,27,Basic,49000,1,9,Manual,997000,Pindah layanan,1
+7,13,Pro,149000,1,12,Manual,1404000,,0
+8,5,Plus,89000,1,15,Otomatis,540000,,0
+9,19,Plus,89000,2,12,Otomatis,1178000,,0
+10,10,Basic,49000,1,7,Manual,311000,Harga,1
+11,48,Basic,49000,1,16,Manual,1668000,,0
+12,17,Plus,89000,1,8,Otomatis,1182000,,0
+13,27,Basic,49000,0,16,Manual,1212000,,0
+14,18,Basic,49000,0,4,Otomatis,744000,,0
+15,8,Plus,89000,1,7,Manual,585000,,0
+16,20,Basic,49000,0,12,Otomatis,835000,,0
+17,19,Plus,89000,2,0,Manual,1345000,,0
+18,6,Pro,149000,0,4,Manual,674000,Jarang dipakai,1
+19,33,Plus,89000,1,17,Manual,2044000,,0
+20,44,Pro,149000,1,4,Manual,4333000,,0
+21,34,Basic,49000,2,5,Otomatis,1201000,Pindah layanan,1
+22,25,Basic,49000,0,12,Manual,856000,,0
+23,48,Plus,89000,1,8,Otomatis,2793000,,0
+24,36,Plus,89000,1,13,Otomatis,2145000,,0
+25,6,Plus,89000,0,6,Otomatis,744000,,0
+26,31,Basic,49000,1,12,Manual,1172000,,0
+27,19,Plus,89000,2,11,Otomatis,1320000,,0
+28,23,Basic,49000,1,9,Otomatis,771000,Harga,1
+29,12,Basic,49000,0,5,Otomatis,638000,,0
+30,6,Pro,149000,0,13,Otomatis,1026000,,0
+31,42,Pro,149000,1,12,Otomatis,3855000,,0
+32,25,Pro,149000,2,18,Manual,2615000,,0
+33,30,Plus,89000,2,2,Otomatis,1949000,,0
+34,46,Basic,49000,1,14,Otomatis,1677000,,0
+35,43,Basic,49000,2,7,Otomatis,1286000,,0
+36,37,Plus,89000,0,18,Manual,2047000,,0
+37,34,Basic,49000,0,7,Manual,1100000,,0
+38,32,Basic,49000,1,8,Manual,1121000,Harga,1
+39,48,Basic,49000,1,4,Otomatis,1329000,,0
+40,27,Plus,89000,2,4,Manual,1553000,Harga,1
+41,24,Pro,149000,0,18,Otomatis,2569000,,0
+42,28,Pro,149000,1,12,Otomatis,2892000,,0
+43,19,Pro,149000,1,3,Manual,1905000,,0
+44,13,Pro,149000,2,11,Otomatis,1568000,,0
+45,36,Basic,49000,1,6,Manual,1425000,Harga,1
+46,25,Basic,49000,0,7,Otomatis,739000,Harga,1
+47,44,Basic,49000,0,12,Manual,1406000,,0
+48,36,Basic,49000,4,8,Otomatis,934000,,0
+49,13,Basic,49000,1,5,Otomatis,479000,,0
+50,15,Plus,89000,0,8,Otomatis,1122000,,0
+51,6,Basic,49000,3,1,Manual,287000,Harga,1
+52,24,Plus,89000,0,11,Manual,1288000,Harga,1
+53,36,Pro,149000,1,11,Manual,3696000,,0
+54,3,Plus,89000,2,9,Manual,415000,,0
+55,27,Plus,89000,1,8,Otomatis,1728000,,0
+56,39,Plus,89000,0,11,Otomatis,2343000,,0
+57,30,Basic,49000,1,11,Manual,945000,,0
+58,16,Plus,89000,0,15,Otomatis,1209000,Pindah layanan,1
+59,47,Basic,49000,1,7,Otomatis,1617000,,0
+60,48,Basic,49000,2,4,Manual,1463000,,0
+61,40,Plus,89000,1,20,Otomatis,2426000,,0
+62,24,Basic,49000,0,12,Manual,927000,,0
+63,12,Plus,89000,0,13,Manual,803000,,0
+64,15,Plus,89000,1,4,Otomatis,1049000,,0
+65,21,Basic,49000,0,16,Manual,839000,,0
+66,27,Basic,49000,1,8,Otomatis,874000,Harga,1
+67,26,Plus,89000,2,1,Otomatis,1426000,Pindah layanan,1
+68,44,Plus,89000,0,9,Manual,2766000,,0
+69,34,Basic,49000,0,12,Manual,995000,,0
+70,8,Plus,89000,2,6,Otomatis,641000,Pindah layanan,1
+71,34,Plus,89000,0,12,Otomatis,2168000,Harga,1
+72,43,Basic,49000,0,16,Otomatis,1630000,,0
+73,2,Pro,149000,1,7,Otomatis,664000,Jarang dipakai,1
+74,4,Pro,149000,0,7,Otomatis,539000,Harga,1
+75,46,Basic,49000,0,13,Otomatis,1709000,,0
+76,43,Pro,149000,1,10,Otomatis,4275000,,0
+77,34,Pro,149000,3,6,Manual,3197000,,0
+78,25,Basic,49000,1,5,Otomatis,801000,Harga,1
+79,23,Plus,89000,1,12,Otomatis,1376000,,0
+80,26,Plus,89000,0,7,Otomatis,1646000,,0
+81,4,Basic,49000,1,9,Otomatis,239000,Jarang dipakai,1
+82,7,Pro,149000,1,8,Otomatis,803000,Harga,1
+83,36,Plus,89000,0,17,Otomatis,2422000,,0
+84,38,Basic,49000,0,10,Manual,1309000,,0
+85,4,Basic,49000,0,9,Otomatis,373000,,0
+86,33,Basic,49000,0,11,Manual,805000,,0
+87,28,Plus,89000,0,8,Otomatis,1784000,,0
+88,39,Basic,49000,3,10,Otomatis,1521000,Pindah layanan,1
+89,33,Basic,49000,1,15,Manual,1144000,,0
+90,29,Plus,89000,1,10,Manual,1790000,Pindah layanan,1
+91,18,Basic,49000,1,13,Manual,402000,,0
+92,36,Basic,49000,2,14,Otomatis,1331000,,0
+93,26,Basic,49000,0,17,Manual,1326000,,0
+94,13,Basic,49000,0,9,Otomatis,750000,,0
+95,1,Plus,89000,0,20,Manual,150000,,0
+96,45,Plus,89000,1,6,Manual,2731000,,0
+97,35,Plus,89000,1,13,Otomatis,2075000,,0
+98,3,Plus,89000,1,5,Manual,607000,,0
+99,1,Basic,49000,0,12,Manual,380000,Pindah layanan,1
+100,41,Basic,49000,2,12,Manual,1382000,,0
+101,43,Basic,49000,1,3,Manual,1297000,,0
+102,15,Basic,49000,2,8,Manual,454000,,0
+103,1,Pro,149000,1,7,Manual,544000,,0
+104,1,Plus,89000,0,6,Otomatis,270000,Harga,1
+105,41,Basic,49000,1,6,Manual,1092000,,0
+106,20,Plus,89000,3,6,Otomatis,1249000,,0
+107,40,Plus,89000,0,15,Otomatis,2207000,,0
+108,46,Basic,49000,0,12,Manual,1469000,,0
+109,18,Plus,89000,3,9,Manual,1501000,Pindah layanan,1
+110,26,Plus,89000,2,8,Manual,1647000,Harga,1
+111,43,Basic,49000,0,18,Otomatis,1666000,,0
+112,42,Basic,49000,2,5,Manual,1554000,,0
+113,3,Plus,89000,2,11,Manual,258000,Harga,1
+114,9,Plus,89000,3,3,Manual,944000,Jarang dipakai,1
+115,23,Plus,89000,1,10,Otomatis,1444000,,0
+116,10,Basic,49000,2,5,Otomatis,344000,,0
+117,24,Plus,89000,0,7,Otomatis,1656000,,0
+118,6,Basic,49000,0,14,Manual,402000,,0
+119,47,Plus,89000,2,4,Manual,2832000,,0
+120,45,Plus,89000,4,11,Otomatis,2619000,,0
+121,34,Plus,89000,5,5,Otomatis,2186000,,0
+122,2,Basic,49000,0,6,Otomatis,111000,Pindah layanan,1
+123,29,Basic,49000,0,11,Manual,1032000,,0
+124,39,Plus,89000,2,10,Manual,2239000,,0
+125,1,Basic,49000,2,13,Otomatis,301000,Harga,1
+126,37,Basic,49000,0,6,Manual,1261000,,0
+127,9,Basic,49000,2,6,Otomatis,517000,,0
+128,39,Basic,49000,1,13,Otomatis,1348000,,0
+129,17,Basic,49000,0,13,Manual,769000,,0
+130,24,Basic,49000,5,0,Otomatis,804000,Jarang dipakai,1
+131,27,Plus,89000,2,3,Otomatis,1809000,Jarang dipakai,1
+132,35,Basic,49000,2,13,Otomatis,1298000,,0
+133,9,Basic,49000,4,5,Otomatis,537000,Pindah layanan,1
+134,22,Basic,49000,0,10,Otomatis,1048000,,0
+135,24,Basic,49000,0,9,Otomatis,1014000,Jarang dipakai,1
+136,35,Basic,49000,0,12,Otomatis,1301000,,0
+137,35,Basic,49000,0,0,Otomatis,989000,,0
+138,38,Plus,89000,1,9,Otomatis,2443000,,0
+139,13,Plus,89000,0,4,Otomatis,836000,,0
+140,33,Basic,49000,1,6,Otomatis,1030000,Jarang dipakai,1
+141,24,Basic,49000,2,7,Otomatis,835000,Jarang dipakai,1
+142,22,Basic,49000,1,9,Otomatis,700000,,0
+143,29,Basic,49000,1,6,Manual,1108000,,0
+144,17,Plus,89000,2,7,Manual,1132000,,0
+145,18,Basic,49000,1,5,Otomatis,721000,,0
+146,17,Plus,89000,0,14,Otomatis,1053000,,0
+147,7,Basic,49000,0,13,Otomatis,394000,,0
+148,11,Pro,149000,0,13,Otomatis,1107000,,0
+149,13,Plus,89000,1,5,Otomatis,874000,,0
+150,29,Basic,49000,0,18,Otomatis,1013000,,0
+151,46,Basic,49000,0,14,Otomatis,1385000,,0
+152,14,Pro,149000,4,1,Manual,1573000,Harga,1
+153,40,Plus,89000,0,12,Manual,2302000,,0
+154,11,Basic,49000,0,13,Otomatis,514000,,0
+155,18,Basic,49000,2,4,Manual,574000,,0
+156,45,Basic,49000,2,11,Otomatis,1459000,,0
+157,3,Plus,89000,2,7,Otomatis,147000,Pindah layanan,1
+158,7,Plus,89000,0,6,Otomatis,717000,,0
+159,21,Plus,89000,3,6,Otomatis,1403000,,0
+160,24,Basic,49000,1,13,Manual,965000,,0
+161,2,Plus,89000,0,4,Otomatis,355000,Jarang dipakai,1
+162,9,Plus,89000,2,0,Manual,835000,Harga,1
+163,30,Pro,149000,1,17,Otomatis,3096000,,0
+164,25,Basic,49000,0,3,Otomatis,1037000,Harga,1
+165,42,Pro,149000,1,3,Manual,4030000,,0
+166,14,Basic,49000,4,3,Otomatis,293000,,0
+167,32,Basic,49000,2,12,Otomatis,1087000,Jarang dipakai,1
+168,45,Basic,49000,2,11,Otomatis,1514000,,0
+169,34,Basic,49000,1,16,Otomatis,1159000,,0
+170,25,Plus,89000,1,8,Otomatis,1543000,Harga,1
+171,41,Basic,49000,0,20,Otomatis,1159000,,0
+172,9,Basic,49000,1,4,Otomatis,499000,Jarang dipakai,1
+173,44,Plus,89000,1,8,Manual,2551000,,0
+174,48,Basic,49000,4,7,Otomatis,1684000,,0
+175,2,Pro,149000,2,13,Manual,419000,Jarang dipakai,1
+176,39,Basic,49000,0,9,Otomatis,1378000,,0
+177,19,Pro,149000,3,5,Otomatis,2105000,Pindah layanan,1
+178,40,Basic,49000,0,17,Manual,1533000,,0
+179,43,Pro,149000,1,6,Manual,4112000,,0
+180,34,Basic,49000,2,11,Otomatis,1269000,,0
+181,48,Plus,89000,2,2,Manual,2705000,Jarang dipakai,1
+182,28,Basic,49000,3,0,Otomatis,729000,,0
+183,10,Basic,49000,3,1,Otomatis,570000,Pindah layanan,1
+184,21,Basic,49000,2,8,Otomatis,747000,,0
+185,32,Basic,49000,0,14,Manual,1261000,,0
+186,46,Basic,49000,0,9,Manual,1608000,,0
+187,47,Basic,49000,0,15,Otomatis,1544000,,0
+188,18,Basic,49000,1,8,Otomatis,775000,,0
+189,44,Basic,49000,1,10,Manual,1267000,,0
+190,36,Plus,89000,3,12,Manual,2044000,,0
+191,6,Plus,89000,3,4,Otomatis,338000,,0
+192,36,Plus,89000,2,4,Otomatis,1872000,,0
+193,9,Pro,149000,0,11,Otomatis,1206000,,0
+194,6,Basic,49000,2,14,Manual,494000,,0
+195,6,Basic,49000,2,4,Otomatis,472000,Pindah layanan,1
+196,21,Basic,49000,1,11,Manual,843000,,0
+197,10,Basic,49000,0,10,Manual,465000,,0
+198,14,Plus,89000,2,9,Otomatis,978000,,0
+199,9,Plus,89000,3,0,Manual,633000,Harga,1
+200,35,Pro,149000,0,17,Otomatis,3391000,,0
+201,2,Basic,49000,2,5,Otomatis,73000,,0
+202,37,Pro,149000,3,1,Otomatis,3421000,,0
+203,40,Basic,49000,1,12,Otomatis,1310000,,0
+204,7,Pro,149000,1,5,Manual,963000,,0
+205,26,Plus,89000,1,13,Manual,1623000,,0
+206,34,Plus,89000,1,12,Manual,1938000,,0
+207,36,Plus,89000,1,10,Otomatis,2051000,,0
+208,41,Pro,149000,1,11,Manual,4213000,,0
+209,33,Pro,149000,1,15,Otomatis,3304000,,0
+210,46,Basic,49000,2,4,Otomatis,1378000,,0
+211,39,Basic,49000,0,10,Otomatis,1057000,,0
+212,44,Pro,149000,3,0,Otomatis,4493000,,0
+213,1,Basic,49000,0,17,Otomatis,162000,,0
+214,35,Pro,149000,0,9,Otomatis,3291000,,0
+215,22,Basic,49000,2,10,Manual,540000,Harga,1
+216,45,Basic,49000,1,6,Otomatis,1598000,,0
+217,14,Pro,149000,0,9,Otomatis,1611000,,0
+218,6,Pro,149000,2,3,Otomatis,782000,Jarang dipakai,1
+219,46,Plus,89000,2,6,Manual,2620000,,0
+220,6,Pro,149000,1,6,Manual,801000,,0
+221,29,Pro,149000,0,2,Manual,2845000,,0
+222,20,Pro,149000,1,8,Manual,2159000,,0
+223,37,Basic,49000,1,0,Manual,1211000,Jarang dipakai,1
+224,7,Plus,89000,1,18,Otomatis,769000,,0
+225,5,Plus,89000,0,5,Manual,621000,Harga,1
+226,30,Basic,49000,0,5,Manual,1099000,,0
+227,14,Basic,49000,0,17,Manual,549000,,0
+228,22,Basic,49000,0,12,Otomatis,797000,,0
+229,1,Basic,49000,0,13,Manual,116000,Harga,1
+230,5,Pro,149000,1,6,Otomatis,519000,,0
+231,18,Plus,89000,1,12,Manual,950000,,0
+232,23,Pro,149000,0,6,Otomatis,2221000,,0
+233,17,Plus,89000,0,16,Otomatis,1295000,,0
+234,45,Plus,89000,2,9,Otomatis,2501000,,0
+235,19,Plus,89000,1,22,Manual,1223000,,0
+236,27,Pro,149000,3,2,Manual,2623000,Pindah layanan,1
+237,19,Basic,49000,1,14,Manual,607000,,0
+238,31,Pro,149000,1,9,Otomatis,3096000,,0
+239,34,Basic,49000,2,10,Otomatis,1296000,,0
+240,15,Plus,89000,1,11,Otomatis,881000,,0
+241,8,Plus,89000,1,5,Manual,674000,Jarang dipakai,1
+242,22,Pro,149000,1,17,Otomatis,2321000,,0
+243,27,Basic,49000,1,6,Manual,1021000,,0
+244,34,Pro,149000,4,0,Otomatis,3295000,Jarang dipakai,1
+245,3,Pro,149000,1,8,Otomatis,664000,,0
+246,8,Basic,49000,0,11,Manual,381000,,0
+247,39,Basic,49000,2,0,Otomatis,1394000,Pindah layanan,1
+248,5,Basic,49000,2,10,Manual,84000,Pindah layanan,1
+249,30,Plus,89000,0,17,Manual,1821000,,0
+250,17,Basic,49000,1,18,Otomatis,396000,,0
+251,29,Basic,49000,0,6,Otomatis,1077000,,0
+252,2,Basic,49000,0,12,Otomatis,455000,,0
+253,1,Plus,89000,2,0,Otomatis,326000,Jarang dipakai,1
+254,16,Pro,149000,3,0,Manual,1767000,Pindah layanan,1
+255,40,Pro,149000,2,9,Manual,3927000,,0
+256,1,Plus,89000,0,6,Otomatis,276000,,0
+257,44,Plus,89000,2,1,Otomatis,2441000,,0
+258,43,Basic,49000,1,9,Otomatis,1376000,,0
+259,6,Plus,89000,1,6,Otomatis,597000,Jarang dipakai,1
+260,6,Plus,89000,0,14,Manual,664000,,0
+261,25,Basic,49000,1,11,Manual,885000,,0
+262,35,Basic,49000,2,9,Otomatis,882000,,0
+263,33,Plus,89000,2,6,Otomatis,1954000,,0
+264,26,Plus,89000,1,10,Otomatis,1815000,Pindah layanan,1
+265,41,Pro,149000,0,14,Otomatis,4172000,,0
+266,3,Basic,49000,3,4,Otomatis,73000,,0
+267,31,Pro,149000,1,8,Otomatis,2941000,,0
+268,37,Pro,149000,0,14,Otomatis,3608000,,0
+269,48,Basic,49000,0,14,Otomatis,1496000,Pindah layanan,1
+270,39,Basic,49000,0,12,Otomatis,1281000,,0
+271,43,Pro,149000,0,14,Manual,4192000,,0
+272,22,Basic,49000,0,21,Otomatis,625000,,0
+273,33,Pro,149000,1,13,Manual,3379000,,0
+274,47,Plus,89000,0,14,Otomatis,2607000,,0
+275,48,Basic,49000,0,14,Manual,1559000,,0
+276,35,Plus,89000,1,8,Manual,2095000,,0
+277,16,Pro,149000,2,6,Otomatis,1735000,Jarang dipakai,1
+278,12,Plus,89000,1,7,Otomatis,817000,Jarang dipakai,1
+279,8,Pro,149000,0,9,Otomatis,1089000,,0
+280,43,Basic,49000,1,5,Manual,1438000,,0
+281,2,Basic,49000,1,4,Manual,203000,Jarang dipakai,1
+282,44,Basic,49000,0,20,Otomatis,1620000,,0
+283,44,Plus,89000,1,11,Otomatis,2535000,,0
+284,18,Plus,89000,0,4,Otomatis,1191000,,0
+285,42,Basic,49000,0,15,Manual,1459000,,0
+286,16,Basic,49000,0,15,Otomatis,721000,,0
+287,16,Basic,49000,1,4,Manual,772000,Pindah layanan,1
+288,36,Basic,49000,0,15,Manual,1277000,,0
+289,6,Plus,89000,2,4,Manual,579000,Harga,1
+290,10,Basic,49000,1,14,Otomatis,436000,,0
+291,5,Plus,89000,1,7,Otomatis,279000,Jarang dipakai,1
+292,35,Basic,49000,0,12,Otomatis,1181000,,0
+293,38,Basic,49000,1,10,Manual,1132000,Jarang dipakai,1
+294,5,Basic,49000,0,18,Otomatis,259000,,0
+295,40,Pro,149000,3,6,Manual,3947000,Jarang dipakai,1
+296,3,Plus,89000,1,7,Manual,722000,,0
+297,3,Plus,89000,2,7,Otomatis,354000,,0
+298,34,Basic,49000,2,15,Manual,1000000,Pindah layanan,1
+299,5,Plus,89000,2,7,Otomatis,357000,Harga,1
+300,16,Basic,49000,2,9,Otomatis,666000,,0
+301,8,Basic,49000,1,7,Otomatis,282000,,0
+302,42,Plus,89000,1,7,Manual,2501000,Jarang dipakai,1
+303,31,Basic,49000,2,6,Otomatis,908000,,0
+304,10,Basic,49000,0,17,Manual,369000,,0
+305,38,Basic,49000,2,4,Otomatis,1131000,,0
+306,34,Basic,49000,1,8,Manual,1122000,,0
+307,21,Plus,89000,0,14,Otomatis,1462000,Pindah layanan,1
+308,48,Basic,49000,3,11,Otomatis,1506000,,0
+309,5,Plus,89000,2,2,Manual,361000,Jarang dipakai,1
+310,25,Plus,89000,0,7,Manual,1629000,,0
+311,32,Plus,89000,3,6,Manual,1670000,,0
+312,32,Basic,49000,3,7,Manual,1117000,Pindah layanan,1
+313,22,Basic,49000,2,5,Manual,857000,Pindah layanan,1
+314,40,Plus,89000,0,20,Otomatis,2435000,,0
+315,44,Plus,89000,1,17,Otomatis,2596000,,0
+316,46,Plus,89000,1,11,Otomatis,2725000,,0
+317,17,Pro,149000,0,11,Otomatis,1829000,,0
+318,43,Basic,49000,1,3,Otomatis,1349000,,0
+319,43,Pro,149000,0,19,Manual,4204000,,0
+320,21,Basic,49000,1,9,Otomatis,897000,,0
+321,30,Plus,89000,5,0,Otomatis,1784000,Pindah layanan,1
+322,3,Plus,89000,0,11,Otomatis,368000,Pindah layanan,1
+323,41,Pro,149000,1,9,Manual,4079000,Pindah layanan,1
+324,13,Plus,89000,1,16,Otomatis,842000,,0
+325,25,Plus,89000,1,2,Manual,1476000,Jarang dipakai,1
+326,25,Basic,49000,0,16,Otomatis,658000,,0
+327,29,Basic,49000,2,12,Otomatis,1215000,,0
+328,19,Basic,49000,1,23,Otomatis,821000,,0
+329,44,Plus,89000,2,8,Otomatis,2527000,,0
+330,47,Plus,89000,2,6,Otomatis,2966000,,0
+331,37,Basic,49000,2,4,Manual,1490000,,0
+332,20,Plus,89000,3,1,Manual,1326000,Pindah layanan,1
+333,45,Basic,49000,1,9,Otomatis,1603000,,0
+334,4,Plus,89000,1,11,Otomatis,714000,,0
+335,8,Basic,49000,1,9,Otomatis,360000,,0
+336,32,Plus,89000,1,10,Otomatis,1969000,,0
+337,35,Basic,49000,0,12,Otomatis,1321000,,0
+338,14,Pro,149000,2,16,Otomatis,1780000,,0
+339,9,Plus,89000,0,5,Otomatis,376000,,0
+340,47,Plus,89000,1,15,Manual,2911000,,0
+341,17,Basic,49000,0,15,Manual,615000,,0
+342,32,Plus,89000,1,9,Otomatis,1812000,,0
+343,2,Pro,149000,0,18,Otomatis,445000,Harga,1
+344,5,Pro,149000,3,7,Manual,748000,,0
+345,15,Basic,49000,1,13,Manual,500000,,0
+346,17,Basic,49000,0,14,Otomatis,700000,,0
+347,45,Basic,49000,3,9,Manual,1511000,,0
+348,41,Plus,89000,0,4,Manual,2428000,,0
+349,5,Basic,49000,1,11,Otomatis,186000,,0
+350,2,Basic,49000,0,18,Otomatis,370000,,0
+351,21,Basic,49000,0,5,Otomatis,670000,,0
+352,5,Plus,89000,0,18,Otomatis,667000,,0
+353,42,Pro,149000,3,0,Otomatis,3942000,,0
+354,16,Basic,49000,0,13,Otomatis,580000,,0
+355,31,Basic,49000,2,11,Otomatis,1102000,,0
+356,4,Basic,49000,2,8,Otomatis,467000,Pindah layanan,1
+357,26,Basic,49000,1,7,Manual,842000,,0
+358,10,Plus,89000,3,9,Otomatis,907000,Harga,1
+359,1,Basic,49000,1,10,Otomatis,209000,,0
+360,19,Plus,89000,0,28,Otomatis,1303000,,0
+361,27,Plus,89000,1,12,Otomatis,1749000,,0
+362,46,Pro,149000,1,12,Manual,4547000,,0
+363,19,Basic,49000,1,8,Manual,856000,Pindah layanan,1
+364,10,Plus,89000,4,2,Manual,463000,Pindah layanan,1
+365,48,Plus,89000,0,8,Manual,3108000,,0
+366,7,Pro,149000,1,6,Otomatis,1068000,,0
+367,37,Basic,49000,2,3,Otomatis,1294000,Pindah layanan,1
+368,37,Basic,49000,1,9,Manual,1341000,,0
+369,9,Plus,89000,1,3,Manual,506000,,0
+370,7,Plus,89000,0,5,Otomatis,709000,,0
+371,4,Pro,149000,3,7,Otomatis,676000,,0
+372,35,Basic,49000,2,7,Manual,1183000,,0
+373,46,Plus,89000,1,10,Manual,2739000,,0
+374,41,Plus,89000,2,9,Manual,2349000,,0
+375,5,Basic,49000,1,14,Otomatis,352000,Pindah layanan,1
+376,35,Pro,149000,1,8,Otomatis,3450000,,0
+377,5,Plus,89000,2,5,Manual,548000,Jarang dipakai,1
+378,34,Basic,49000,0,11,Otomatis,1269000,,0
+379,10,Pro,149000,0,6,Otomatis,1202000,,0
+380,30,Plus,89000,4,2,Manual,1759000,Pindah layanan,1
+381,46,Plus,89000,4,5,Otomatis,2685000,Harga,1
+382,20,Plus,89000,0,13,Otomatis,1357000,,0
+383,46,Pro,149000,3,1,Otomatis,4230000,Pindah layanan,1
+384,20,Basic,49000,1,5,Otomatis,596000,,0
+385,25,Basic,49000,1,10,Manual,1173000,,0
+386,14,Plus,89000,1,10,Otomatis,919000,,0
+387,47,Basic,49000,3,0,Otomatis,1543000,,0
+388,34,Basic,49000,1,12,Otomatis,1317000,,0
+389,29,Basic,49000,3,12,Otomatis,1172000,Pindah layanan,1
+390,48,Plus,89000,1,11,Manual,2771000,Jarang dipakai,1
+391,30,Pro,149000,1,14,Otomatis,2987000,Jarang dipakai,1
+392,24,Basic,49000,1,17,Manual,1163000,,0
+393,33,Basic,49000,1,12,Manual,1165000,,0
+394,47,Basic,49000,2,13,Otomatis,1607000,,0
+395,35,Plus,89000,0,9,Manual,2032000,Harga,1
+396,39,Plus,89000,0,12,Manual,2360000,,0
+397,11,Basic,49000,1,12,Otomatis,393000,,0
+398,14,Pro,149000,0,13,Otomatis,1729000,,0
+399,5,Basic,49000,1,2,Manual,116000,,0
+400,5,Pro,149000,3,3,Otomatis,762000,Jarang dipakai,1
+401,18,Plus,89000,0,12,Manual,1329000,,0
+402,39,Pro,149000,3,6,Otomatis,3938000,,0
+403,47,Basic,49000,1,16,Otomatis,1381000,,0
+404,11,Plus,89000,2,1,Otomatis,865000,,0
+405,29,Plus,89000,2,4,Otomatis,1984000,,0
+406,16,Plus,89000,1,13,Otomatis,1074000,,0
+407,35,Basic,49000,0,5,Otomatis,1142000,,0
+408,13,Plus,89000,1,13,Otomatis,1230000,,0
+409,37,Basic,49000,1,18,Otomatis,1315000,,0
+410,42,Basic,49000,0,5,Otomatis,1124000,,0
+411,23,Plus,89000,2,3,Manual,1504000,,0
+412,37,Basic,49000,3,4,Otomatis,1552000,,0
+413,29,Basic,49000,2,7,Otomatis,1255000,Jarang dipakai,1
+414,36,Basic,49000,2,12,Otomatis,1093000,,0
+415,5,Basic,49000,3,3,Otomatis,255000,Jarang dipakai,1
+416,28,Plus,89000,0,7,Otomatis,1672000,Jarang dipakai,1
+417,43,Plus,89000,2,11,Otomatis,2595000,,0
+418,33,Basic,49000,0,16,Otomatis,1089000,,0
+419,40,Basic,49000,1,14,Otomatis,1307000,,0
+420,47,Basic,49000,2,4,Manual,1463000,Harga,1
+421,28,Basic,49000,3,2,Otomatis,864000,,0
+422,29,Basic,49000,1,15,Manual,1080000,,0
+423,30,Pro,149000,1,9,Manual,2924000,,0
+424,20,Basic,49000,0,13,Otomatis,759000,,0
+425,43,Pro,149000,2,12,Otomatis,4138000,,0
+426,8,Basic,49000,0,10,Manual,440000,Pindah layanan,1
+427,36,Plus,89000,3,0,Otomatis,2346000,Pindah layanan,1
+428,47,Pro,149000,1,12,Manual,4460000,,0
+429,38,Pro,149000,1,7,Otomatis,3650000,,0
+430,30,Basic,49000,0,12,Manual,1137000,,0
+431,28,Basic,49000,2,15,Manual,951000,,0
+432,22,Basic,49000,2,11,Manual,406000,Harga,1
+433,43,Basic,49000,0,9,Otomatis,1404000,Jarang dipakai,1
+434,11,Plus,89000,0,13,Manual,692000,Pindah layanan,1
+435,18,Plus,89000,0,11,Otomatis,1256000,,0
+436,36,Basic,49000,2,10,Otomatis,1202000,,0
+437,26,Pro,149000,4,8,Otomatis,2574000,,0
+438,28,Basic,49000,1,13,Manual,732000,,0
+439,32,Plus,89000,3,10,Manual,2027000,,0
+440,3,Plus,89000,1,13,Manual,521000,,0
+441,3,Basic,49000,2,18,Manual,271000,,0
+442,37,Basic,49000,0,17,Otomatis,1294000,,0
+443,6,Plus,89000,0,8,Otomatis,560000,,0
+444,39,Plus,89000,1,9,Manual,2414000,,0
+445,40,Pro,149000,0,13,Manual,4029000,,0
+446,18,Basic,49000,4,0,Manual,680000,Jarang dipakai,1
+447,20,Plus,89000,2,12,Manual,1349000,Harga,1
+448,40,Basic,49000,0,17,Otomatis,1371000,,0
+449,22,Basic,49000,0,13,Otomatis,765000,,0
+450,48,Basic,49000,0,11,Otomatis,1702000,,0
+451,20,Plus,89000,2,16,Otomatis,1388000,,0
+452,32,Plus,89000,2,5,Manual,2103000,,0
+453,23,Basic,49000,0,13,Otomatis,847000,,0
+454,12,Plus,89000,1,11,Manual,843000,Harga,1
+455,20,Pro,149000,1,7,Otomatis,2196000,,0
+456,11,Pro,149000,3,4,Manual,1256000,Harga,1
+457,8,Plus,89000,3,9,Manual,516000,,0
+458,18,Basic,49000,2,4,Otomatis,695000,,0
+459,46,Pro,149000,0,10,Otomatis,4295000,,0
+460,40,Basic,49000,3,2,Manual,1135000,Pindah layanan,1
+461,5,Pro,149000,0,3,Manual,752000,Jarang dipakai,1
+462,11,Basic,49000,0,18,Otomatis,327000,,0
+463,42,Basic,49000,1,14,Otomatis,1335000,,0
+464,13,Plus,89000,1,8,Otomatis,973000,,0
+465,13,Basic,49000,2,2,Otomatis,328000,Pindah layanan,1
+466,43,Basic,49000,1,15,Otomatis,1394000,,0
+467,38,Plus,89000,1,13,Manual,2206000,,0
+468,8,Pro,149000,2,10,Otomatis,974000,,0
+469,24,Pro,149000,1,19,Manual,2523000,,0
+470,1,Pro,149000,2,2,Manual,283000,Jarang dipakai,1
+471,40,Basic,49000,2,11,Manual,1280000,,0
+472,46,Basic,49000,1,2,Otomatis,1407000,,0
+473,44,Plus,89000,1,13,Manual,2444000,Jarang dipakai,1
+474,11,Pro,149000,1,5,Manual,1088000,,0
+475,22,Pro,149000,0,15,Manual,2441000,,0
+476,39,Pro,149000,1,13,Otomatis,4110000,,0
+477,28,Plus,89000,0,7,Otomatis,1547000,,0
+478,15,Plus,89000,1,10,Manual,867000,Harga,1
+479,4,Basic,49000,1,10,Otomatis,376000,,0
+480,32,Basic,49000,2,10,Manual,1062000,,0
+481,36,Plus,89000,0,15,Otomatis,2270000,,0
+482,44,Plus,89000,0,19,Manual,2587000,,0
+483,36,Pro,149000,2,10,Otomatis,3659000,,0
+484,37,Pro,149000,2,11,Otomatis,3769000,,0
+485,30,Plus,89000,2,12,Otomatis,2050000,,0
+486,39,Pro,149000,0,13,Manual,3769000,Harga,1
+487,3,Pro,149000,0,22,Manual,593000,,0
+488,35,Plus,89000,0,9,Otomatis,2230000,,0
+489,35,Basic,49000,0,18,Manual,1262000,,0
+490,16,Basic,49000,0,15,Otomatis,566000,,0
+491,27,Plus,89000,2,6,Otomatis,1543000,,0
+492,34,Basic,49000,1,13,Otomatis,1257000,Jarang dipakai,1
+493,42,Basic,49000,2,8,Otomatis,1540000,,0
+494,38,Basic,49000,3,4,Manual,1236000,,0
+495,7,Basic,49000,0,17,Otomatis,538000,,0
+496,17,Pro,149000,1,5,Otomatis,1696000,,0
+497,30,Pro,149000,0,13,Otomatis,3166000,,0
+498,18,Plus,89000,0,9,Manual,1165000,,0
+499,19,Plus,89000,2,5,Otomatis,1380000,,0
+500,40,Basic,49000,2,3,Manual,1174000,,0
+501,41,Basic,49000,1,15,Otomatis,1282000,,0
+502,13,Basic,49000,2,10,Otomatis,605000,,0
+503,20,Pro,149000,2,6,Otomatis,2278000,,0
+504,42,Plus,89000,1,13,Otomatis,2401000,,0
+505,22,Plus,89000,0,13,Otomatis,1486000,,0
+506,6,Plus,89000,1,13,Otomatis,740000,,0
+507,6,Basic,49000,2,13,Manual,511000,Pindah layanan,1
+508,17,Basic,49000,0,17,Otomatis,813000,Harga,1
+509,44,Basic,49000,0,10,Manual,1384000,,0
+510,5,Basic,49000,2,8,Otomatis,234000,Pindah layanan,1
+511,4,Plus,89000,2,9,Manual,503000,Harga,1
+512,5,Pro,149000,1,11,Manual,803000,Pindah layanan,1
+513,14,Plus,89000,1,10,Manual,1039000,,0
+514,28,Plus,89000,2,14,Manual,1777000,,0
+515,4,Plus,89000,0,10,Manual,500000,,0
+516,33,Plus,89000,2,7,Otomatis,2053000,,0
+517,26,Basic,49000,1,5,Manual,742000,,0
+518,17,Plus,89000,0,21,Manual,1237000,,0
+519,45,Basic,49000,1,12,Otomatis,1425000,,0
+520,11,Pro,149000,2,3,Otomatis,1187000,Pindah layanan,1
+521,11,Basic,49000,2,7,Otomatis,515000,,0
+522,41,Plus,89000,2,6,Otomatis,2524000,Jarang dipakai,1
+523,14,Pro,149000,1,9,Otomatis,1655000,,0
+524,44,Plus,89000,2,7,Otomatis,2551000,,0
+525,43,Basic,49000,2,9,Manual,1324000,,0
+526,12,Plus,89000,4,5,Manual,620000,Harga,1
+527,38,Plus,89000,1,14,Manual,2192000,,0
+528,40,Pro,149000,3,5,Manual,3898000,,0
+529,15,Plus,89000,2,9,Otomatis,964000,,0
+530,48,Plus,89000,0,11,Otomatis,2913000,,0
+531,44,Basic,49000,0,9,Otomatis,1501000,,0
+532,17,Basic,49000,2,8,Manual,606000,,0
+533,11,Basic,49000,0,17,Manual,469000,,0
+534,17,Basic,49000,0,9,Otomatis,817000,,0
+535,45,Pro,149000,1,10,Manual,4214000,,0
+536,13,Plus,89000,2,8,Manual,1033000,Pindah layanan,1
+537,3,Basic,49000,5,0,Otomatis,20000,Jarang dipakai,1
+538,8,Basic,49000,1,12,Otomatis,584000,,0
+539,12,Basic,49000,0,18,Otomatis,626000,,0
+540,16,Basic,49000,0,9,Otomatis,807000,,0
+541,38,Basic,49000,0,19,Manual,1336000,,0
+542,34,Pro,149000,0,12,Otomatis,3416000,,0
+543,40,Plus,89000,2,4,Otomatis,2467000,Harga,1
+544,48,Pro,149000,0,20,Manual,4861000,,0
+545,36,Basic,49000,1,1,Manual,1124000,,0
+546,32,Basic,49000,0,12,Manual,1204000,,0
+547,47,Plus,89000,0,21,Otomatis,2680000,,0
+548,41,Basic,49000,1,5,Otomatis,1319000,,0
+549,30,Basic,49000,0,7,Manual,899000,,0
+550,5,Basic,49000,1,6,Otomatis,234000,,0
+551,15,Basic,49000,1,7,Otomatis,690000,,0
+552,40,Plus,89000,1,11,Otomatis,2280000,,0
+553,21,Plus,89000,0,18,Otomatis,1622000,,0
+554,30,Basic,49000,1,18,Otomatis,876000,,0
+555,3,Basic,49000,1,6,Manual,415000,Pindah layanan,1
+556,24,Basic,49000,0,16,Otomatis,1094000,,0
+557,5,Basic,49000,4,4,Otomatis,214000,,0
+558,43,Basic,49000,1,15,Manual,1497000,,0
+559,42,Plus,89000,1,17,Otomatis,2590000,,0
+560,47,Plus,89000,0,13,Otomatis,2904000,,0
+561,17,Plus,89000,2,6,Otomatis,1068000,Pindah layanan,1
+562,4,Basic,49000,0,12,Otomatis,354000,,0
+563,3,Pro,149000,1,11,Otomatis,679000,,0
+564,45,Plus,89000,3,0,Otomatis,2492000,,0
+565,44,Pro,149000,1,11,Manual,4215000,,0
+566,27,Basic,49000,0,10,Otomatis,973000,,0
+567,6,Plus,89000,0,11,Otomatis,462000,Pindah layanan,1
+568,4,Basic,49000,1,6,Otomatis,272000,Jarang dipakai,1
+569,30,Plus,89000,1,5,Manual,1876000,Jarang dipakai,1
+570,41,Plus,89000,2,7,Otomatis,2540000,,0
+571,21,Basic,49000,0,17,Otomatis,939000,Jarang dipakai,1
+572,31,Basic,49000,0,15,Manual,1196000,,0
+573,13,Plus,89000,0,14,Otomatis,1297000,,0
+574,43,Plus,89000,0,9,Manual,2644000,,0
+575,8,Pro,149000,0,11,Otomatis,1126000,,0
+576,32,Plus,89000,0,12,Manual,2060000,,0
+577,28,Basic,49000,0,1,Otomatis,927000,Harga,1
+578,30,Plus,89000,0,24,Otomatis,2003000,,0
+579,26,Plus,89000,0,7,Otomatis,1786000,,0
+580,30,Plus,89000,1,19,Otomatis,1951000,,0
+581,22,Basic,49000,0,16,Otomatis,1017000,,0
+582,36,Pro,149000,0,14,Manual,3167000,,0
+583,47,Basic,49000,0,15,Manual,1660000,,0
+584,5,Basic,49000,1,15,Otomatis,315000,,0
+585,46,Basic,49000,0,9,Otomatis,1578000,,0
+586,30,Basic,49000,1,10,Otomatis,1224000,,0
+587,32,Plus,89000,0,16,Otomatis,1954000,,0
+588,12,Basic,49000,3,5,Otomatis,639000,,0
+589,10,Plus,89000,2,10,Manual,760000,,0
+590,29,Plus,89000,3,5,Otomatis,1734000,,0
+591,3,Basic,49000,1,9,Manual,34000,Harga,1
+592,44,Basic,49000,0,9,Otomatis,1342000,,0
+593,11,Plus,89000,2,9,Otomatis,965000,Jarang dipakai,1
+594,26,Basic,49000,3,6,Otomatis,1157000,Jarang dipakai,1
+595,13,Pro,149000,1,10,Otomatis,1532000,,0
+596,7,Basic,49000,2,20,Manual,474000,Pindah layanan,1
+597,34,Plus,89000,1,6,Manual,2167000,Jarang dipakai,1
+598,26,Basic,49000,1,14,Otomatis,1108000,,0
+599,42,Basic,49000,1,15,Manual,1383000,,0
+600,28,Plus,89000,0,11,Manual,1793000,,0
+601,47,Pro,149000,2,12,Otomatis,4750000,,0
+602,11,Basic,49000,1,4,Manual,269000,,0
+603,18,Basic,49000,2,11,Manual,660000,Harga,1
+604,4,Basic,49000,3,6,Manual,138000,Jarang dipakai,1
+605,4,Pro,149000,3,0,Otomatis,588000,,0
+606,9,Plus,89000,1,3,Otomatis,692000,Jarang dipakai,1
+607,21,Basic,49000,0,12,Manual,838000,,0
+608,24,Basic,49000,0,8,Otomatis,862000,,0
+609,44,Pro,149000,2,8,Otomatis,4187000,,0
+610,34,Plus,89000,1,13,Otomatis,2285000,,0
+611,31,Basic,49000,3,6,Otomatis,985000,Jarang dipakai,1
+612,17,Basic,49000,2,6,Otomatis,520000,Jarang dipakai,1
+613,41,Pro,149000,2,2,Otomatis,3729000,,0
+614,7,Basic,49000,0,12,Manual,400000,,0
+615,29,Pro,149000,0,14,Otomatis,2987000,,0
+616,31,Plus,89000,0,5,Manual,1657000,,0
+617,11,Plus,89000,1,13,Otomatis,777000,,0
+618,14,Basic,49000,2,3,Otomatis,715000,Harga,1
+619,36,Basic,49000,2,10,Otomatis,1456000,,0
+620,12,Basic,49000,3,1,Otomatis,584000,,0
+621,43,Basic,49000,1,10,Manual,1458000,,0
+622,1,Plus,89000,0,15,Otomatis,288000,,0
+623,37,Plus,89000,1,6,Manual,2250000,,0
+624,27,Basic,49000,3,9,Otomatis,832000,,0
+625,10,Basic,49000,2,6,Manual,469000,Jarang dipakai,1
+626,7,Basic,49000,1,10,Manual,442000,Pindah layanan,1
+627,1,Pro,149000,2,6,Otomatis,449000,Pindah layanan,1
+628,29,Pro,149000,1,5,Otomatis,2993000,Pindah layanan,1
+629,9,Basic,49000,1,3,Manual,497000,,0
+630,2,Pro,149000,0,14,Manual,602000,Pindah layanan,1
+631,11,Basic,49000,1,12,Otomatis,575000,,0
+632,18,Plus,89000,1,13,Manual,1317000,,0
+633,3,Plus,89000,2,4,Otomatis,139000,Jarang dipakai,1
+634,26,Basic,49000,2,12,Otomatis,1226000,,0
+635,30,Basic,49000,1,3,Otomatis,1151000,,0
+636,18,Basic,49000,0,5,Manual,625000,,0
+637,13,Basic,49000,2,6,Manual,281000,Harga,1
+638,28,Basic,49000,0,9,Manual,860000,Pindah layanan,1
+639,6,Plus,89000,0,10,Otomatis,668000,,0
+640,20,Plus,89000,0,8,Manual,1272000,Harga,1
+641,18,Plus,89000,0,7,Otomatis,1251000,Harga,1
+642,18,Pro,149000,0,11,Manual,2099000,,0
+643,25,Basic,49000,1,7,Manual,449000,,0
+644,28,Basic,49000,0,8,Otomatis,778000,Pindah layanan,1
+645,28,Basic,49000,0,11,Otomatis,1084000,,0
+646,41,Basic,49000,0,11,Otomatis,1274000,,0
+647,44,Pro,149000,4,3,Manual,4337000,,0
+648,26,Basic,49000,1,9,Manual,893000,,0
+649,19,Basic,49000,1,7,Otomatis,664000,,0
+650,12,Basic,49000,1,7,Otomatis,461000,Pindah layanan,1
+651,27,Plus,89000,3,0,Manual,1628000,Pindah layanan,1
+652,25,Basic,49000,1,6,Manual,911000,Harga,1
+653,7,Basic,49000,3,10,Otomatis,309000,,0
+654,36,Pro,149000,5,0,Manual,3412000,Jarang dipakai,1
+655,9,Pro,149000,0,15,Manual,1081000,,0
+656,29,Basic,49000,0,6,Otomatis,1079000,,0
+657,13,Basic,49000,0,10,Otomatis,525000,,0
+658,27,Basic,49000,2,4,Manual,911000,,0
+659,26,Plus,89000,3,1,Otomatis,1564000,Harga,1
+660,39,Basic,49000,1,9,Manual,1230000,,0
+661,41,Pro,149000,0,7,Otomatis,4369000,,0
+662,32,Plus,89000,0,7,Otomatis,1968000,Jarang dipakai,1
+663,12,Basic,49000,2,11,Manual,485000,,0
+664,37,Basic,49000,2,9,Otomatis,1422000,,0
+665,37,Plus,89000,3,8,Otomatis,2323000,,0
+666,10,Basic,49000,2,4,Otomatis,739000,,0
+667,17,Basic,49000,2,1,Manual,496000,Jarang dipakai,1
+668,14,Basic,49000,1,5,Otomatis,551000,,0
+669,18,Basic,49000,4,0,Manual,526000,Harga,1
+670,22,Plus,89000,0,5,Otomatis,1199000,,0
+671,1,Plus,89000,1,9,Manual,383000,Harga,1
+672,1,Plus,89000,0,4,Manual,422000,Pindah layanan,1
+673,33,Basic,49000,0,14,Manual,965000,,0
+674,30,Plus,89000,1,9,Otomatis,1850000,,0
+675,17,Basic,49000,0,17,Otomatis,564000,,0
+676,48,Basic,49000,2,7,Manual,1701000,,0
+677,42,Basic,49000,0,11,Otomatis,1463000,Pindah layanan,1
+678,41,Plus,89000,2,9,Otomatis,2430000,,0
+679,33,Basic,49000,1,10,Manual,1118000,Pindah layanan,1
+680,21,Basic,49000,1,16,Otomatis,816000,,0
+681,32,Basic,49000,1,3,Otomatis,1034000,,0
+682,19,Basic,49000,1,11,Manual,847000,,0
+683,44,Basic,49000,3,6,Manual,1454000,,0
+684,24,Pro,149000,1,20,Otomatis,2768000,,0
+685,10,Basic,49000,1,22,Manual,512000,,0
+686,41,Basic,49000,0,14,Otomatis,1264000,,0
+687,33,Basic,49000,0,16,Manual,1098000,,0
+688,22,Plus,89000,1,6,Manual,1309000,Jarang dipakai,1
+689,34,Plus,89000,1,8,Otomatis,1940000,Pindah layanan,1
+690,18,Basic,49000,1,3,Otomatis,812000,,0
+691,13,Basic,49000,1,8,Otomatis,571000,,0
+692,24,Basic,49000,2,11,Otomatis,723000,,0
+693,28,Basic,49000,2,5,Otomatis,820000,,0
+694,7,Basic,49000,0,13,Otomatis,431000,,0
+695,1,Plus,89000,2,18,Otomatis,344000,,0
+696,26,Basic,49000,4,1,Manual,896000,,0
+697,26,Basic,49000,0,12,Otomatis,918000,,0
+698,20,Pro,149000,2,7,Otomatis,2179000,,0
+699,1,Basic,49000,0,16,Manual,152000,,0
+700,5,Pro,149000,3,6,Otomatis,927000,Jarang dipakai,1
+701,16,Basic,49000,1,17,Otomatis,682000,,0
+702,16,Pro,149000,2,6,Manual,1816000,Pindah layanan,1
+703,8,Plus,89000,0,13,Manual,697000,Harga,1
+704,34,Plus,89000,1,5,Otomatis,2004000,,0
+705,28,Basic,49000,1,8,Manual,796000,,0
+706,20,Pro,149000,0,11,Otomatis,2121000,,0
+707,16,Plus,89000,2,8,Otomatis,1189000,Jarang dipakai,1
+708,19,Plus,89000,2,11,Manual,1470000,,0
+709,8,Pro,149000,0,12,Otomatis,1253000,,0
+710,35,Plus,89000,1,4,Otomatis,2060000,,0
+711,2,Basic,49000,0,13,Otomatis,56000,Harga,1
+712,2,Basic,49000,0,8,Otomatis,340000,,0
+713,46,Basic,49000,1,14,Manual,1499000,,0
+714,32,Basic,49000,2,1,Otomatis,989000,,0
+715,33,Basic,49000,0,11,Manual,1257000,,0
+716,13,Plus,89000,2,13,Manual,856000,Harga,1
+717,16,Plus,89000,1,14,Manual,1140000,,0
+718,35,Plus,89000,1,10,Manual,1905000,,0
+719,25,Plus,89000,0,11,Manual,1451000,,0
+720,13,Basic,49000,2,17,Otomatis,795000,,0
+721,32,Basic,49000,0,15,Manual,1245000,,0
+722,1,Basic,49000,0,5,Manual,184000,Harga,1
+723,38,Plus,89000,1,20,Otomatis,2350000,,0
+724,41,Plus,89000,1,7,Manual,2335000,,0
+725,47,Plus,89000,3,7,Otomatis,2808000,,0
+726,11,Basic,49000,0,5,Manual,598000,,0
+727,9,Plus,89000,0,26,Otomatis,867000,,0
+728,41,Pro,149000,2,16,Otomatis,4049000,,0
+729,16,Basic,49000,0,6,Otomatis,644000,,0
+730,18,Basic,49000,0,5,Otomatis,765000,,0
+731,24,Basic,49000,2,6,Otomatis,903000,Jarang dipakai,1
+732,29,Plus,89000,2,6,Manual,2032000,Jarang dipakai,1
+733,19,Pro,149000,1,6,Otomatis,2168000,,0
+734,32,Plus,89000,0,5,Otomatis,1991000,,0
+735,23,Pro,149000,1,0,Otomatis,2346000,,0
+736,43,Pro,149000,3,5,Otomatis,4098000,,0
+737,20,Plus,89000,1,2,Otomatis,1301000,,0
+738,38,Basic,49000,0,13,Manual,1325000,,0
+739,27,Pro,149000,2,12,Manual,2794000,Harga,1
+740,15,Basic,49000,0,12,Otomatis,644000,,0
+741,24,Basic,49000,2,5,Manual,627000,Pindah layanan,1
+742,5,Basic,49000,3,3,Otomatis,367000,Pindah layanan,1
+743,28,Basic,49000,0,14,Otomatis,1123000,,0
+744,14,Pro,149000,1,16,Manual,1612000,,0
+745,33,Pro,149000,1,15,Manual,3155000,,0
+746,8,Basic,49000,1,13,Otomatis,391000,,0
+747,17,Basic,49000,0,15,Manual,830000,,0
+748,8,Plus,89000,1,0,Otomatis,388000,,0
+749,21,Basic,49000,1,11,Otomatis,868000,,0
+750,35,Basic,49000,2,2,Otomatis,1048000,,0
+751,14,Basic,49000,0,8,Otomatis,569000,,0
+752,25,Pro,149000,2,8,Manual,2691000,,0
+753,10,Basic,49000,3,10,Otomatis,298000,,0
+754,34,Basic,49000,0,14,Otomatis,1226000,,0
+755,38,Basic,49000,0,6,Otomatis,1192000,,0
+756,46,Pro,149000,0,13,Manual,4497000,,0
+757,42,Basic,49000,0,5,Otomatis,1546000,,0
+758,21,Basic,49000,2,5,Otomatis,576000,,0
+759,33,Plus,89000,2,5,Otomatis,1887000,,0
+760,8,Basic,49000,1,0,Otomatis,523000,,0
+761,17,Basic,49000,2,10,Otomatis,520000,,0
+762,1,Basic,49000,0,15,Otomatis,126000,,0
+763,31,Plus,89000,1,19,Manual,1937000,Jarang dipakai,1
+764,12,Plus,89000,2,11,Otomatis,985000,Pindah layanan,1
+765,19,Plus,89000,1,5,Otomatis,1361000,,0
+766,21,Basic,49000,0,5,Otomatis,692000,Jarang dipakai,1
+767,15,Pro,149000,1,11,Otomatis,1655000,,0
+768,46,Basic,49000,0,8,Manual,1624000,,0
+769,35,Plus,89000,1,6,Otomatis,1893000,,0
+770,38,Pro,149000,2,5,Otomatis,3425000,,0
+771,3,Basic,49000,1,12,Manual,168000,Pindah layanan,1
+772,26,Basic,49000,0,8,Otomatis,946000,,0
+773,17,Basic,49000,3,10,Manual,723000,Jarang dipakai,1
+774,5,Basic,49000,1,9,Manual,404000,Pindah layanan,1
+775,12,Plus,89000,1,14,Manual,691000,,0
+776,24,Basic,49000,0,14,Manual,897000,,0
+777,20,Plus,89000,0,9,Manual,1298000,,0
+778,24,Basic,49000,3,12,Manual,881000,Harga,1
+779,25,Basic,49000,2,14,Manual,937000,Pindah layanan,1
+780,14,Pro,149000,0,16,Manual,1745000,,0
+781,21,Basic,49000,0,5,Manual,678000,,0
+782,47,Pro,149000,3,8,Otomatis,4396000,,0
+783,25,Basic,49000,1,6,Manual,803000,Jarang dipakai,1
+784,30,Plus,89000,0,2,Manual,1896000,,0
+785,48,Plus,89000,0,9,Manual,2780000,,0
+786,13,Basic,49000,1,9,Otomatis,682000,Harga,1
+787,42,Plus,89000,2,7,Manual,2383000,,0
+788,2,Basic,49000,0,10,Otomatis,32000,,0
+789,12,Basic,49000,1,8,Otomatis,272000,,0
+790,18,Plus,89000,1,9,Otomatis,1454000,,0
+791,11,Pro,149000,1,6,Otomatis,1164000,Pindah layanan,1
+792,40,Plus,89000,1,9,Otomatis,2309000,,0
+793,40,Plus,89000,1,14,Manual,2646000,,0
+794,17,Pro,149000,2,8,Manual,1990000,,0
+795,2,Basic,49000,1,15,Otomatis,233000,,0
+796,32,Pro,149000,2,7,Manual,3412000,,0
+797,13,Plus,89000,3,4,Otomatis,598000,,0
+798,4,Plus,89000,3,5,Manual,424000,Harga,1
+799,20,Plus,89000,2,8,Otomatis,1422000,Harga,1
+800,10,Plus,89000,0,8,Otomatis,940000,,0
+801,6,Basic,49000,0,17,Otomatis,484000,,0
+802,39,Basic,49000,2,5,Otomatis,999000,,0
+803,23,Plus,89000,4,0,Otomatis,1350000,,0
+804,29,Basic,49000,0,18,Manual,1057000,,0
+805,10,Basic,49000,5,0,Otomatis,470000,Pindah layanan,1
+806,23,Plus,89000,1,15,Otomatis,1284000,,0
+807,15,Plus,89000,1,14,Manual,1228000,Harga,1
+808,18,Basic,49000,1,11,Otomatis,803000,,0
+809,8,Basic,49000,4,4,Manual,370000,Harga,1
+810,40,Basic,49000,1,9,Otomatis,1360000,,0
+811,35,Basic,49000,0,8,Otomatis,1209000,,0
+812,19,Plus,89000,2,13,Otomatis,1330000,,0
+813,5,Pro,149000,4,15,Otomatis,959000,,0
+814,39,Basic,49000,1,11,Otomatis,1206000,,0
+815,14,Basic,49000,0,11,Otomatis,482000,,0
+816,37,Basic,49000,0,12,Otomatis,1125000,,0
+817,20,Basic,49000,4,13,Manual,640000,,0
+818,44,Pro,149000,0,14,Otomatis,4229000,,0
+819,12,Basic,49000,2,3,Manual,395000,,0
+820,10,Basic,49000,1,14,Otomatis,457000,,0
+821,23,Pro,149000,1,7,Manual,2507000,,0
+822,4,Basic,49000,0,9,Otomatis,509000,,0
+823,45,Basic,49000,3,6,Otomatis,1461000,,0
+824,29,Plus,89000,1,20,Otomatis,1895000,,0
+825,32,Plus,89000,1,13,Manual,1845000,,0
+826,12,Pro,149000,1,15,Manual,1500000,,0
+827,41,Basic,49000,0,13,Otomatis,1205000,,0
+828,29,Pro,149000,1,7,Manual,2901000,,0
+829,43,Basic,49000,1,6,Otomatis,1450000,,0
+830,4,Basic,49000,0,5,Otomatis,159000,Harga,1
+831,37,Basic,49000,0,17,Otomatis,1259000,,0
+832,31,Basic,49000,1,8,Manual,917000,Jarang dipakai,1
+833,26,Basic,49000,0,6,Otomatis,943000,,0
+834,37,Basic,49000,0,9,Manual,1457000,,0
+835,3,Plus,89000,3,0,Manual,557000,,0
+836,25,Basic,49000,0,17,Otomatis,1167000,,0
+837,26,Basic,49000,1,15,Manual,958000,,0
+838,48,Basic,49000,1,7,Otomatis,1531000,,0
+839,36,Pro,149000,1,7,Otomatis,3425000,Pindah layanan,1
+840,1,Plus,89000,2,4,Otomatis,276000,,0
+841,8,Basic,49000,0,14,Otomatis,455000,,0
+842,46,Basic,49000,0,13,Otomatis,1822000,,0
+843,37,Basic,49000,2,9,Manual,1378000,,0
+844,19,Basic,49000,1,17,Otomatis,624000,,0
+845,36,Basic,49000,1,6,Otomatis,1197000,,0
+846,24,Plus,89000,3,12,Manual,1488000,,0
+847,43,Plus,89000,3,4,Otomatis,2532000,,0
+848,3,Basic,49000,0,15,Otomatis,448000,,0
+849,7,Basic,49000,0,5,Manual,394000,,0
+850,25,Pro,149000,1,14,Otomatis,2657000,,0
+851,4,Basic,49000,5,6,Otomatis,79000,Harga,1
+852,28,Basic,49000,1,13,Otomatis,756000,Harga,1
+853,45,Basic,49000,0,13,Otomatis,1576000,,0
+854,10,Plus,89000,1,9,Manual,852000,,0
+855,18,Pro,149000,0,12,Otomatis,1887000,,0
+856,3,Plus,89000,1,8,Otomatis,381000,Pindah layanan,1
+857,13,Plus,89000,0,5,Manual,961000,,0
+858,20,Basic,49000,1,14,Manual,734000,Pindah layanan,1
+859,47,Plus,89000,1,20,Manual,2698000,,0
+860,6,Pro,149000,2,11,Manual,954000,Jarang dipakai,1
+861,30,Basic,49000,0,10,Manual,1158000,,0
+862,18,Basic,49000,2,6,Manual,499000,Pindah layanan,1
+863,3,Basic,49000,2,11,Manual,293000,Harga,1
+864,33,Basic,49000,1,10,Otomatis,1420000,Harga,1
+865,11,Basic,49000,0,9,Otomatis,442000,,0
+866,14,Pro,149000,1,17,Otomatis,1716000,,0
+867,41,Plus,89000,1,5,Otomatis,2396000,,0
+868,46,Plus,89000,0,7,Manual,2776000,,0
+869,1,Plus,89000,0,13,Manual,386000,,0
+870,24,Basic,49000,0,17,Otomatis,921000,,0
+871,42,Pro,149000,2,11,Otomatis,3989000,,0
+872,44,Basic,49000,2,5,Otomatis,1369000,Jarang dipakai,1
+873,21,Basic,49000,1,16,Otomatis,804000,Harga,1
+874,29,Basic,49000,0,12,Manual,1070000,,0
+875,26,Plus,89000,2,10,Manual,1747000,Pindah layanan,1
+876,40,Basic,49000,0,16,Manual,1301000,,0
+877,12,Pro,149000,2,11,Otomatis,1584000,,0
+878,8,Plus,89000,2,4,Otomatis,444000,,0
+879,9,Plus,89000,1,14,Otomatis,803000,,0
+880,21,Basic,49000,0,10,Otomatis,691000,,0
+881,8,Plus,89000,3,5,Otomatis,747000,Jarang dipakai,1
+882,15,Plus,89000,0,15,Otomatis,1193000,,0
+883,29,Plus,89000,2,14,Otomatis,1966000,,0
+884,26,Plus,89000,0,14,Otomatis,1486000,,0
+885,46,Basic,49000,1,9,Otomatis,1532000,,0
+886,28,Plus,89000,2,5,Manual,1448000,,0
+887,47,Basic,49000,0,11,Manual,1595000,,0
+888,13,Basic,49000,1,6,Manual,483000,,0
+889,26,Plus,89000,0,15,Otomatis,1627000,,0
+890,13,Plus,89000,1,3,Otomatis,926000,,0
+891,38,Plus,89000,2,11,Manual,2210000,,0
+892,33,Pro,149000,1,7,Otomatis,3640000,,0
+893,36,Basic,49000,1,11,Manual,1063000,,0
+894,13,Basic,49000,4,5,Otomatis,425000,Pindah layanan,1
+895,12,Plus,89000,2,8,Manual,817000,Harga,1
+896,15,Basic,49000,3,11,Otomatis,490000,,0
+897,39,Plus,89000,3,2,Manual,2092000,Jarang dipakai,1
+898,34,Plus,89000,0,8,Manual,2021000,,0
+899,36,Basic,49000,0,14,Manual,1245000,,0
+900,41,Plus,89000,0,5,Manual,2373000,,0
+901,41,Basic,49000,0,6,Otomatis,1443000,,0
+902,46,Basic,49000,2,12,Manual,1432000,,0
+903,48,Basic,49000,0,15,Otomatis,1633000,,0
+904,48,Basic,49000,2,12,Otomatis,1646000,,0
+905,9,Pro,149000,0,11,Manual,1239000,Jarang dipakai,1
+906,20,Pro,149000,2,22,Otomatis,2171000,Pindah layanan,1
+907,6,Basic,49000,2,5,Otomatis,312000,Jarang dipakai,1
+908,10,Basic,49000,0,14,Otomatis,226000,,0
+909,37,Basic,49000,1,8,Otomatis,1083000,,0
+910,38,Basic,49000,2,1,Otomatis,1312000,,0
+911,6,Plus,89000,0,7,Otomatis,444000,Jarang dipakai,1
+912,4,Basic,49000,1,11,Otomatis,260000,,0
+913,25,Plus,89000,0,18,Otomatis,1541000,,0
+914,34,Basic,49000,1,9,Manual,1098000,Pindah layanan,1
+915,24,Plus,89000,4,2,Manual,1405000,Jarang dipakai,1
+916,6,Plus,89000,1,6,Manual,480000,,0
+917,42,Plus,89000,0,12,Otomatis,2521000,,0
+918,6,Plus,89000,0,12,Otomatis,628000,,0
+919,3,Basic,49000,1,13,Otomatis,241000,,0
+920,4,Plus,89000,0,18,Manual,551000,,0
+921,26,Plus,89000,1,10,Manual,1516000,,0
+922,32,Basic,49000,2,4,Otomatis,958000,,0
+923,28,Basic,49000,0,14,Otomatis,846000,,0
+924,40,Basic,49000,1,19,Otomatis,1461000,Jarang dipakai,1
+925,11,Pro,149000,0,15,Manual,1302000,,0
+926,46,Basic,49000,0,15,Otomatis,1429000,,0
+927,23,Plus,89000,3,1,Manual,1316000,,0
+928,30,Basic,49000,0,9,Manual,1068000,,0
+929,46,Plus,89000,0,10,Otomatis,2679000,,0
+930,43,Basic,49000,3,11,Otomatis,1558000,,0
+931,41,Pro,149000,2,9,Otomatis,3899000,,0
+932,26,Plus,89000,1,14,Manual,1725000,Jarang dipakai,1
+933,4,Plus,89000,0,9,Otomatis,360000,Pindah layanan,1
+934,13,Plus,89000,2,15,Otomatis,936000,Harga,1
+935,5,Basic,49000,0,8,Otomatis,431000,,0
+936,21,Plus,89000,0,9,Otomatis,1429000,,0
+937,3,Pro,149000,3,3,Otomatis,564000,,0
+938,33,Basic,49000,2,0,Manual,1175000,,0
+939,7,Plus,89000,1,18,Otomatis,565000,,0
+940,33,Pro,149000,1,4,Manual,3260000,,0
+941,15,Plus,89000,1,6,Manual,896000,,0
+942,36,Pro,149000,0,8,Manual,3449000,,0
+943,15,Basic,49000,1,9,Manual,662000,Jarang dipakai,1
+944,43,Basic,49000,1,9,Otomatis,1460000,,0
+945,24,Pro,149000,1,6,Otomatis,2547000,,0
+946,3,Basic,49000,2,0,Manual,137000,Harga,1
+947,14,Pro,149000,2,4,Otomatis,1825000,,0
+948,28,Plus,89000,1,9,Otomatis,1595000,,0
+949,35,Basic,49000,1,14,Otomatis,1325000,,0
+950,41,Basic,49000,1,13,Manual,1391000,,0
+951,10,Plus,89000,3,3,Otomatis,688000,Pindah layanan,1
+952,20,Plus,89000,1,7,Otomatis,1144000,Harga,1
+953,5,Basic,49000,3,7,Otomatis,141000,,0
+954,8,Pro,149000,1,10,Manual,1253000,,0
+955,12,Plus,89000,2,9,Manual,769000,,0
+956,3,Pro,149000,1,12,Manual,562000,,0
+957,30,Plus,89000,1,11,Otomatis,1955000,,0
+958,15,Pro,149000,0,16,Manual,1681000,,0
+959,24,Basic,49000,0,13,Otomatis,807000,,0
+960,33,Basic,49000,1,8,Otomatis,1085000,,0
+961,8,Basic,49000,1,19,Manual,270000,,0
+962,8,Plus,89000,1,12,Manual,606000,Harga,1
+963,13,Pro,149000,2,15,Otomatis,1465000,,0
+964,48,Basic,49000,3,3,Otomatis,1231000,,0
+965,10,Plus,89000,0,19,Manual,849000,,0
+966,46,Pro,149000,0,10,Otomatis,4621000,,0
+967,16,Pro,149000,1,12,Manual,1760000,,0
+968,23,Plus,89000,0,14,Otomatis,1390000,,0
+969,13,Basic,49000,0,8,Otomatis,628000,,0
+970,24,Basic,49000,1,16,Manual,786000,,0
+971,3,Plus,89000,1,8,Otomatis,190000,,0
+972,22,Basic,49000,5,0,Otomatis,882000,Jarang dipakai,1
+973,26,Basic,49000,0,7,Otomatis,799000,,0
+974,26,Plus,89000,1,11,Otomatis,1305000,Pindah layanan,1
+975,12,Plus,89000,1,17,Manual,706000,,0
+976,47,Plus,89000,1,10,Otomatis,2680000,,0
+977,2,Plus,89000,0,9,Otomatis,430000,,0
+978,20,Basic,49000,0,6,Manual,637000,,0
+979,46,Pro,149000,0,12,Otomatis,4497000,,0
+980,29,Basic,49000,0,6,Otomatis,1046000,,0
+981,17,Basic,49000,0,19,Manual,782000,,0
+982,19,Plus,89000,0,25,Otomatis,1306000,,0
+983,18,Basic,49000,0,15,Manual,878000,,0
+984,8,Basic,49000,1,14,Otomatis,442000,,0
+985,40,Basic,49000,0,10,Manual,1459000,,0
+986,22,Basic,49000,1,10,Manual,752000,,0
+987,28,Plus,89000,3,5,Otomatis,1552000,Harga,1
+988,34,Basic,49000,4,1,Manual,1216000,Jarang dipakai,1
+989,40,Basic,49000,1,5,Manual,1467000,Jarang dipakai,1
+990,34,Basic,49000,1,10,Otomatis,1215000,,0
+991,38,Basic,49000,0,14,Otomatis,1398000,,0
+992,19,Plus,89000,4,8,Otomatis,1240000,Harga,1
+993,30,Pro,149000,1,5,Otomatis,2973000,,0
+994,19,Pro,149000,3,4,Manual,1966000,,0
+995,31,Basic,49000,3,5,Manual,1053000,,0
+996,24,Basic,49000,0,19,Otomatis,987000,,0
+997,8,Plus,89000,2,8,Otomatis,761000,,0
+998,33,Plus,89000,1,14,Otomatis,1918000,,0
+999,15,Basic,49000,0,8,Otomatis,603000,Harga,1
+1000,19,Plus,89000,0,4,Otomatis,1158000,,0
+1001,24,Basic,49000,0,8,Manual,931000,Pindah layanan,1
+1002,38,Basic,49000,2,2,Otomatis,1137000,,0
+1003,43,Plus,89000,2,9,Manual,2492000,Jarang dipakai,1
+1004,12,Basic,49000,0,12,Manual,775000,Pindah layanan,1
+1005,36,Basic,49000,2,14,Otomatis,1366000,,0
+1006,17,Basic,49000,1,10,Otomatis,684000,,0
+1007,3,Basic,49000,1,13,Manual,280000,Harga,1
+1008,1,Pro,149000,0,8,Otomatis,472000,Harga,1
+1009,22,Basic,49000,2,14,Manual,803000,,0
+1010,46,Plus,89000,1,6,Manual,2615000,,0
+1011,15,Basic,49000,0,13,Manual,831000,,0
+1012,27,Basic,49000,1,7,Manual,856000,,0
+1013,23,Basic,49000,2,3,Manual,653000,Pindah layanan,1
+1014,44,Basic,49000,0,15,Otomatis,1377000,,0
+1015,24,Basic,49000,2,8,Otomatis,945000,Harga,1
+1016,41,Basic,49000,0,9,Manual,1614000,,0
+1017,48,Pro,149000,0,18,Manual,4425000,,0
+1018,45,Plus,89000,1,6,Otomatis,2509000,,0
+1019,19,Basic,49000,3,5,Otomatis,789000,Jarang dipakai,1
+1020,30,Plus,89000,0,13,Otomatis,1836000,,0
+1021,44,Basic,49000,1,14,Manual,1457000,,0
+1022,40,Pro,149000,1,13,Manual,3837000,,0
+1023,29,Plus,89000,1,7,Otomatis,1693000,,0
+1024,38,Basic,49000,0,10,Manual,1259000,,0
+1025,10,Basic,49000,1,9,Otomatis,420000,,0
+1026,14,Pro,149000,1,10,Otomatis,1567000,Jarang dipakai,1
+1027,1,Plus,89000,1,11,Otomatis,311000,,0
+1028,33,Basic,49000,2,6,Otomatis,1068000,,0
+1029,3,Plus,89000,0,10,Otomatis,415000,,0
+1030,4,Basic,49000,0,6,Otomatis,462000,,0
+1031,29,Basic,49000,0,15,Manual,898000,,0
+1032,32,Plus,89000,1,9,Otomatis,1937000,,0
+1033,45,Basic,49000,2,5,Otomatis,1370000,,0
+1034,35,Basic,49000,1,12,Manual,1095000,,0
+1035,25,Basic,49000,0,11,Otomatis,1059000,,0
+1036,11,Pro,149000,1,11,Manual,1392000,,0
+1037,10,Basic,49000,0,13,Manual,299000,,0
+1038,25,Basic,49000,1,13,Manual,867000,,0
+1039,36,Basic,49000,0,8,Manual,1175000,,0
+1040,32,Plus,89000,0,9,Otomatis,2152000,,0
+1041,33,Plus,89000,0,13,Otomatis,1927000,,0
+1042,29,Plus,89000,3,0,Otomatis,1835000,Jarang dipakai,1
+1043,29,Basic,49000,1,3,Otomatis,1042000,Pindah layanan,1
+1044,9,Pro,149000,0,14,Otomatis,1148000,,0
+1045,3,Basic,49000,4,0,Manual,148000,Harga,1
+1046,11,Pro,149000,3,9,Manual,1473000,,0
+1047,16,Basic,49000,0,19,Otomatis,696000,,0
+1048,33,Plus,89000,1,15,Otomatis,2087000,,0
+1049,2,Basic,49000,0,22,Otomatis,259000,,0
+1050,10,Plus,89000,1,10,Otomatis,699000,,0
+1051,37,Pro,149000,1,6,Manual,3638000,,0
+1052,33,Plus,89000,2,6,Manual,2074000,,0
+1053,20,Basic,49000,1,4,Otomatis,872000,,0
+1054,13,Pro,149000,0,9,Otomatis,1508000,Jarang dipakai,1
+1055,4,Basic,49000,0,21,Manual,466000,,0
+1056,5,Basic,49000,1,10,Manual,465000,,0
+1057,25,Plus,89000,1,6,Otomatis,1583000,,0
+1058,16,Pro,149000,2,9,Manual,1859000,Jarang dipakai,1
+1059,8,Pro,149000,1,13,Otomatis,1043000,,0
+1060,46,Plus,89000,0,7,Manual,2839000,,0
+1061,3,Basic,49000,0,9,Manual,328000,Jarang dipakai,1
+1062,39,Basic,49000,2,19,Otomatis,1272000,,0
+1063,25,Basic,49000,2,12,Manual,835000,Pindah layanan,1
+1064,35,Basic,49000,1,8,Manual,1152000,Jarang dipakai,1
+1065,7,Basic,49000,2,8,Otomatis,307000,Pindah layanan,1
+1066,35,Plus,89000,1,19,Otomatis,2110000,,0
+1067,5,Basic,49000,1,17,Otomatis,251000,Jarang dipakai,1
+1068,43,Basic,49000,1,9,Otomatis,1400000,,0
+1069,47,Basic,49000,2,9,Otomatis,1648000,Harga,1
+1070,4,Plus,89000,1,6,Manual,377000,,0
+1071,1,Basic,49000,2,9,Otomatis,312000,Jarang dipakai,1
+1072,47,Plus,89000,1,10,Otomatis,2765000,,0
+1073,44,Basic,49000,1,5,Manual,1406000,,0
+1074,40,Pro,149000,1,5,Otomatis,3776000,,0
+1075,1,Basic,49000,1,16,Otomatis,261000,,0
+1076,8,Basic,49000,2,11,Manual,273000,,0
+1077,35,Plus,89000,2,7,Manual,2229000,,0
+1078,1,Plus,89000,0,11,Manual,379000,,0
+1079,2,Basic,49000,1,8,Manual,76000,Harga,1
+1080,29,Basic,49000,2,3,Manual,854000,,0
+1081,38,Basic,49000,1,7,Otomatis,1152000,,0
+1082,20,Pro,149000,2,6,Otomatis,2203000,,0
+1083,12,Plus,89000,2,11,Otomatis,1101000,,0
+1084,30,Basic,49000,0,14,Otomatis,1097000,,0
+1085,24,Basic,49000,1,8,Otomatis,790000,,0
+1086,23,Basic,49000,0,9,Otomatis,699000,,0
+1087,46,Plus,89000,1,16,Otomatis,2634000,,0
+1088,8,Plus,89000,2,5,Otomatis,448000,Harga,1
+1089,45,Plus,89000,1,7,Otomatis,2595000,,0
+1090,9,Plus,89000,3,8,Manual,586000,Jarang dipakai,1
+1091,9,Plus,89000,0,11,Otomatis,968000,,0
+1092,18,Pro,149000,0,7,Otomatis,1770000,Harga,1
+1093,38,Plus,89000,1,6,Manual,2332000,,0
+1094,31,Basic,49000,0,11,Otomatis,1015000,,0
+1095,39,Basic,49000,0,14,Otomatis,1402000,,0
+1096,4,Basic,49000,0,14,Otomatis,176000,,0
+1097,11,Basic,49000,0,13,Otomatis,620000,,0
+1098,18,Plus,89000,0,7,Manual,1256000,,0
+1099,26,Plus,89000,3,6,Manual,1796000,,0
+1100,43,Basic,49000,0,13,Manual,1213000,,0
+1101,11,Pro,149000,1,11,Manual,1467000,,0
+1102,2,Plus,89000,4,9,Otomatis,419000,Jarang dipakai,1
+1103,34,Plus,89000,1,14,Manual,1971000,,0
+1104,21,Plus,89000,0,8,Otomatis,1387000,,0
+1105,46,Plus,89000,2,7,Manual,2799000,Harga,1
+1106,22,Basic,49000,0,15,Otomatis,866000,,0
+1107,14,Pro,149000,1,13,Manual,1802000,Pindah layanan,1
+1108,23,Basic,49000,0,13,Otomatis,854000,,0
+1109,45,Plus,89000,0,8,Manual,2610000,,0
+1110,17,Basic,49000,0,19,Manual,542000,,0
+1111,29,Plus,89000,3,3,Manual,1333000,,0
+1112,24,Basic,49000,0,8,Otomatis,1067000,,0
+1113,7,Basic,49000,1,7,Otomatis,301000,Harga,1
+1114,27,Basic,49000,0,11,Manual,1161000,,0
+1115,17,Plus,89000,0,17,Otomatis,1211000,,0
+1116,36,Plus,89000,1,6,Manual,2073000,,0
+1117,20,Plus,89000,1,10,Manual,1123000,Harga,1
+1118,45,Basic,49000,3,4,Manual,1274000,,0
+1119,6,Basic,49000,1,4,Otomatis,456000,Harga,1
+1120,28,Pro,149000,2,10,Manual,2905000,Pindah layanan,1
+1121,40,Plus,89000,2,12,Manual,2290000,,0
+1122,29,Basic,49000,0,14,Otomatis,993000,,0
+1123,24,Basic,49000,0,15,Otomatis,851000,,0
+1124,39,Basic,49000,2,7,Manual,1191000,,0
+1125,44,Plus,89000,1,14,Manual,2770000,,0
+1126,38,Plus,89000,0,17,Manual,2251000,,0
+1127,37,Basic,49000,2,4,Otomatis,1253000,,0
+1128,34,Pro,149000,1,12,Manual,3353000,,0
+1129,36,Basic,49000,1,14,Manual,1347000,Harga,1
+1130,44,Basic,49000,3,3,Manual,1418000,,0
+1131,28,Plus,89000,0,16,Manual,1642000,,0
+1132,20,Basic,49000,1,10,Otomatis,800000,,0
+1133,6,Basic,49000,0,14,Otomatis,448000,,0
+1134,38,Plus,89000,0,17,Manual,2086000,,0
+1135,13,Basic,49000,2,10,Otomatis,400000,,0
+1136,44,Plus,89000,0,14,Otomatis,2588000,Pindah layanan,1
+1137,16,Pro,149000,0,10,Otomatis,1909000,,0
+1138,35,Basic,49000,1,16,Manual,1302000,,0
+1139,3,Basic,49000,1,12,Otomatis,266000,,0
+1140,23,Basic,49000,3,3,Manual,884000,Pindah layanan,1
+1141,8,Basic,49000,3,9,Otomatis,528000,,0
+1142,1,Plus,89000,0,13,Manual,178000,,0
+1143,34,Basic,49000,2,5,Manual,1180000,,0
+1144,3,Pro,149000,1,13,Manual,605000,,0
+1145,3,Basic,49000,1,12,Manual,235000,,0
+1146,46,Plus,89000,1,17,Otomatis,2795000,,0
+1147,20,Plus,89000,0,9,Otomatis,1272000,,0
+1148,42,Pro,149000,1,13,Otomatis,4270000,,0
+1149,3,Basic,49000,1,13,Otomatis,292000,Jarang dipakai,1
+1150,20,Pro,149000,0,24,Otomatis,2334000,,0
+1151,2,Pro,149000,2,3,Manual,554000,Pindah layanan,1
+1152,4,Basic,49000,1,7,Otomatis,331000,,0
+1153,15,Plus,89000,0,16,Otomatis,1098000,,0
+1154,46,Plus,89000,0,15,Otomatis,2842000,,0
+1155,19,Plus,89000,0,15,Otomatis,1269000,,0
+1156,5,Plus,89000,0,17,Otomatis,499000,,0
+1157,39,Plus,89000,2,10,Manual,2176000,,0
+1158,47,Basic,49000,0,6,Manual,1431000,,0
+1159,45,Plus,89000,0,13,Manual,2916000,,0
+1160,44,Plus,89000,0,7,Manual,2594000,,0
+1161,17,Basic,49000,0,17,Manual,733000,,0
+1162,37,Basic,49000,0,11,Otomatis,1283000,,0
+1163,48,Basic,49000,1,14,Otomatis,1648000,,0
+1164,10,Pro,149000,0,15,Otomatis,1455000,,0
+1165,29,Plus,89000,0,16,Manual,2118000,,0
+1166,43,Plus,89000,2,6,Otomatis,2613000,,0
+1167,39,Basic,49000,0,12,Otomatis,1389000,,0
+1168,29,Basic,49000,1,10,Otomatis,939000,,0
+1169,33,Pro,149000,2,7,Otomatis,3272000,,0
+1170,43,Basic,49000,1,6,Otomatis,1574000,,0
+1171,9,Plus,89000,0,16,Manual,735000,Pindah layanan,1
+1172,6,Basic,49000,3,0,Manual,184000,Pindah layanan,1
+1173,36,Pro,149000,1,13,Otomatis,3523000,,0
+1174,38,Plus,89000,1,11,Otomatis,2311000,,0
+1175,12,Pro,149000,0,4,Otomatis,1236000,,0
+1176,48,Basic,49000,3,14,Manual,1573000,,0
+1177,35,Basic,49000,0,18,Manual,1147000,,0
+1178,48,Pro,149000,1,7,Otomatis,4781000,,0
+1179,45,Basic,49000,2,8,Otomatis,1450000,Jarang dipakai,1
+1180,14,Pro,149000,2,6,Manual,1580000,Jarang dipakai,1
+1181,31,Basic,49000,1,10,Manual,1049000,,0
+1182,14,Pro,149000,0,6,Otomatis,1579000,,0
+1183,42,Basic,49000,3,5,Otomatis,1448000,,0
+1184,42,Pro,149000,2,7,Manual,4143000,Jarang dipakai,1
+1185,28,Basic,49000,1,11,Otomatis,1118000,,0
+1186,21,Basic,49000,1,10,Otomatis,844000,,0
+1187,42,Pro,149000,1,15,Manual,4234000,,0
+1188,23,Basic,49000,0,11,Manual,987000,Harga,1
+1189,6,Pro,149000,1,19,Manual,822000,,0
+1190,26,Basic,49000,0,11,Manual,842000,,0
+1191,36,Basic,49000,4,1,Manual,1212000,Harga,1
+1192,20,Plus,89000,1,7,Manual,1309000,,0
+1193,33,Plus,89000,0,9,Otomatis,1961000,,0
+1194,47,Basic,49000,2,5,Otomatis,1323000,,0
+1195,13,Pro,149000,1,14,Manual,1523000,,0
+1196,20,Pro,149000,3,4,Manual,2124000,,0
+1197,48,Plus,89000,0,6,Manual,2546000,,0
+1198,48,Plus,89000,1,7,Otomatis,2720000,,0
+1199,7,Basic,49000,0,14,Otomatis,699000,,0
+1200,6,Pro,149000,1,15,Otomatis,991000,,0
+1201,6,Plus,89000,0,15,Otomatis,612000,,0
+1202,1,Basic,49000,0,18,Otomatis,346000,,0
+1203,10,Basic,49000,0,5,Otomatis,298000,,0
+1204,24,Plus,89000,3,8,Manual,1483000,Pindah layanan,1
+1205,26,Plus,89000,0,15,Manual,1531000,,0
+1206,6,Basic,49000,2,4,Otomatis,189000,,0
+1207,32,Plus,89000,2,4,Otomatis,1828000,,0
+1208,33,Basic,49000,0,16,Manual,1240000,,0
+1209,10,Pro,149000,2,16,Otomatis,1190000,,0
+1210,33,Plus,89000,2,5,Otomatis,2159000,,0
+1211,33,Plus,89000,1,7,Otomatis,2020000,,0
+1212,28,Plus,89000,4,8,Otomatis,1771000,,0
+1213,22,Basic,49000,0,4,Otomatis,714000,,0
+1214,47,Basic,49000,2,10,Otomatis,1279000,,0
+1215,23,Basic,49000,1,11,Otomatis,861000,,0
+1216,25,Plus,89000,2,2,Otomatis,1693000,Pindah layanan,1
+1217,32,Plus,89000,0,14,Otomatis,1948000,,0
+1218,26,Basic,49000,0,16,Otomatis,920000,,0
+1219,11,Pro,149000,2,14,Manual,1498000,,0
+1220,11,Plus,89000,0,0,Manual,705000,,0
+1221,15,Basic,49000,2,7,Otomatis,338000,,0
+1222,6,Basic,49000,0,12,Otomatis,553000,,0
+1223,24,Plus,89000,1,9,Manual,1608000,Jarang dipakai,1
+1224,41,Plus,89000,2,4,Manual,2266000,,0
+1225,7,Basic,49000,0,13,Otomatis,301000,,0
+1226,43,Basic,49000,0,15,Otomatis,1516000,,0
+1227,16,Basic,49000,0,15,Otomatis,572000,,0
+1228,31,Pro,149000,2,7,Otomatis,3127000,Jarang dipakai,1
+1229,40,Basic,49000,1,13,Otomatis,1669000,,0
+1230,16,Basic,49000,1,12,Otomatis,743000,,0
+1231,27,Pro,149000,1,14,Manual,2933000,,0
+1232,27,Plus,89000,3,7,Manual,1604000,Harga,1
+1233,47,Pro,149000,0,7,Manual,4403000,,0
+1234,21,Basic,49000,2,11,Manual,694000,,0
+1235,18,Basic,49000,1,10,Manual,671000,,0
+1236,13,Pro,149000,0,15,Otomatis,1440000,,0
+1237,6,Plus,89000,2,4,Otomatis,632000,Pindah layanan,1
+1238,4,Plus,89000,0,8,Manual,460000,Pindah layanan,1
+1239,19,Basic,49000,3,0,Otomatis,548000,Harga,1
+1240,31,Pro,149000,2,8,Manual,3070000,,0
+1241,18,Basic,49000,0,15,Otomatis,830000,,0
+1242,9,Basic,49000,0,15,Otomatis,438000,,0
+1243,3,Basic,49000,4,1,Manual,277000,,0
+1244,3,Basic,49000,0,14,Otomatis,307000,Pindah layanan,1
+1245,18,Plus,89000,2,7,Otomatis,974000,,0
+1246,12,Pro,149000,1,7,Otomatis,1596000,,0
+1247,39,Pro,149000,1,5,Manual,3770000,,0
+1248,3,Basic,49000,0,2,Otomatis,269000,,0
+1249,22,Plus,89000,0,17,Manual,1227000,,0
+1250,17,Basic,49000,0,10,Manual,608000,Harga,1
+1251,24,Pro,149000,2,17,Manual,2653000,Pindah layanan,1
+1252,25,Plus,89000,1,14,Otomatis,1727000,,0
+1253,23,Pro,149000,1,18,Otomatis,2393000,,0
+1254,8,Basic,49000,1,13,Manual,519000,,0
+1255,28,Pro,149000,2,9,Otomatis,2799000,,0
+1256,5,Plus,89000,2,13,Otomatis,619000,Pindah layanan,1
+1257,7,Plus,89000,1,13,Manual,769000,Harga,1
+1258,47,Basic,49000,2,7,Otomatis,1580000,Harga,1
+1259,34,Basic,49000,3,0,Manual,1204000,,0
+1260,29,Basic,49000,1,3,Manual,1112000,Pindah layanan,1
+1261,43,Basic,49000,2,13,Manual,1289000,Pindah layanan,1
+1262,5,Plus,89000,2,8,Otomatis,651000,,0
+1263,1,Basic,49000,1,6,Otomatis,245000,Harga,1
+1264,25,Pro,149000,1,13,Otomatis,2776000,,0
+1265,27,Basic,49000,1,10,Otomatis,1116000,,0
+1266,32,Basic,49000,0,11,Otomatis,1068000,,0
+1267,17,Plus,89000,2,15,Otomatis,1026000,,0
+1268,3,Basic,49000,2,2,Manual,235000,Pindah layanan,1
+1269,27,Basic,49000,1,10,Otomatis,1099000,,0
+1270,25,Basic,49000,0,19,Manual,952000,Pindah layanan,1
+1271,29,Pro,149000,2,9,Otomatis,2810000,Pindah layanan,1
+1272,31,Pro,149000,0,14,Otomatis,3194000,,0
+1273,11,Pro,149000,2,12,Otomatis,1510000,,0
+1274,41,Basic,49000,0,11,Otomatis,1360000,,0
+1275,35,Plus,89000,3,1,Manual,2146000,,0
+1276,46,Basic,49000,0,13,Manual,1546000,,0
+1277,16,Plus,89000,2,9,Otomatis,887000,Jarang dipakai,1
+1278,26,Basic,49000,1,21,Manual,789000,,0
+1279,38,Basic,49000,2,6,Manual,1067000,Pindah layanan,1
+1280,21,Basic,49000,0,13,Otomatis,815000,,0
+1281,37,Plus,89000,1,13,Otomatis,2206000,,0
+1282,3,Pro,149000,1,15,Otomatis,591000,Jarang dipakai,1
+1283,21,Basic,49000,1,7,Manual,809000,,0
+1284,46,Plus,89000,4,8,Otomatis,2773000,Jarang dipakai,1
+1285,31,Plus,89000,0,12,Otomatis,1869000,,0
+1286,40,Plus,89000,3,4,Otomatis,2512000,,0
+1287,42,Plus,89000,0,14,Otomatis,2657000,,0
+1288,39,Basic,49000,0,11,Otomatis,1320000,,0
+1289,43,Basic,49000,1,10,Manual,1317000,,0
+1290,33,Plus,89000,4,7,Manual,2119000,Pindah layanan,1
+1291,10,Plus,89000,0,12,Manual,664000,,0
+1292,20,Basic,49000,0,14,Otomatis,734000,,0
+1293,11,Pro,149000,3,0,Manual,1326000,Pindah layanan,1
+1294,23,Plus,89000,2,4,Otomatis,1574000,,0
+1295,13,Basic,49000,1,7,Manual,542000,,0
+1296,34,Pro,149000,1,15,Otomatis,3437000,,0
+1297,42,Pro,149000,1,7,Otomatis,4230000,,0
+1298,8,Basic,49000,0,9,Otomatis,517000,,0
+1299,27,Basic,49000,1,10,Otomatis,879000,,0
+1300,11,Basic,49000,1,14,Otomatis,493000,,0
+1301,20,Basic,49000,1,9,Otomatis,774000,,0
+1302,6,Plus,89000,1,14,Manual,523000,,0
+1303,23,Plus,89000,0,11,Manual,1536000,,0
+1304,12,Basic,49000,2,0,Otomatis,441000,,0
+1305,32,Pro,149000,0,12,Manual,3173000,,0
+1306,7,Pro,149000,1,6,Otomatis,1027000,,0
+1307,46,Basic,49000,3,0,Manual,1391000,,0
+1308,44,Basic,49000,1,3,Otomatis,1419000,,0
+1309,3,Basic,49000,0,3,Manual,139000,Harga,1
+1310,34,Basic,49000,1,8,Otomatis,1225000,,0
+1311,44,Pro,149000,0,15,Manual,4296000,,0
+1312,37,Pro,149000,0,3,Otomatis,3680000,,0
+1313,21,Basic,49000,3,1,Otomatis,843000,,0
+1314,34,Pro,149000,0,14,Manual,3391000,,0
+1315,18,Basic,49000,2,3,Manual,610000,,0
+1316,4,Pro,149000,6,0,Otomatis,541000,Jarang dipakai,1
+1317,19,Plus,89000,0,16,Manual,1151000,,0
+1318,15,Pro,149000,0,4,Otomatis,1962000,,0
+1319,44,Basic,49000,0,10,Manual,1393000,,0
+1320,24,Plus,89000,1,1,Otomatis,1524000,,0
+1321,21,Basic,49000,1,17,Manual,801000,,0
+1322,13,Plus,89000,3,5,Otomatis,815000,Pindah layanan,1
+1323,6,Basic,49000,1,5,Manual,146000,Pindah layanan,1
+1324,30,Basic,49000,0,14,Otomatis,1111000,,0
+1325,48,Basic,49000,0,12,Otomatis,1686000,,0
+1326,24,Basic,49000,1,13,Otomatis,859000,,0
+1327,34,Basic,49000,3,4,Otomatis,856000,Pindah layanan,1
+1328,44,Basic,49000,1,9,Otomatis,1404000,,0
+1329,3,Basic,49000,1,10,Otomatis,244000,Harga,1
+1330,30,Plus,89000,3,6,Otomatis,1678000,Harga,1
+1331,44,Plus,89000,1,5,Manual,2730000,,0
+1332,47,Plus,89000,0,13,Manual,2906000,,0
+1333,18,Basic,49000,2,1,Manual,572000,Jarang dipakai,1
+1334,11,Basic,49000,1,7,Otomatis,677000,,0
+1335,39,Pro,149000,1,7,Manual,3878000,,0
+1336,14,Basic,49000,2,10,Otomatis,650000,Harga,1
+1337,22,Basic,49000,0,11,Manual,679000,,0
+1338,33,Plus,89000,1,17,Otomatis,2008000,,0
+1339,37,Basic,49000,3,7,Otomatis,1050000,,0
+1340,45,Plus,89000,1,5,Otomatis,2505000,,0
+1341,5,Basic,49000,4,1,Otomatis,551000,Pindah layanan,1
+1342,34,Pro,149000,0,14,Manual,3428000,,0
+1343,31,Basic,49000,0,11,Otomatis,1037000,Pindah layanan,1
+1344,30,Basic,49000,2,13,Manual,1162000,,0
+1345,22,Basic,49000,3,3,Otomatis,636000,Pindah layanan,1
+1346,5,Pro,149000,0,14,Otomatis,803000,,0
+1347,30,Plus,89000,0,18,Otomatis,2039000,,0
+1348,15,Plus,89000,0,9,Otomatis,1154000,,0
+1349,40,Pro,149000,4,0,Manual,3858000,,0
+1350,13,Plus,89000,0,17,Otomatis,1029000,,0
+1351,15,Basic,49000,0,16,Manual,674000,,0
+1352,35,Plus,89000,2,6,Otomatis,2043000,,0
+1353,45,Plus,89000,0,6,Manual,2369000,,0
+1354,28,Basic,49000,1,5,Manual,903000,Pindah layanan,1
+1355,14,Plus,89000,0,14,Otomatis,890000,,0
+1356,24,Basic,49000,1,21,Otomatis,753000,,0
+1357,6,Plus,89000,0,14,Manual,363000,,0
+1358,38,Pro,149000,1,11,Otomatis,3829000,,0
+1359,33,Basic,49000,5,0,Otomatis,1128000,Pindah layanan,1
+1360,5,Plus,89000,1,13,Manual,484000,,0
+1361,12,Basic,49000,2,8,Otomatis,452000,,0
+1362,9,Basic,49000,1,13,Otomatis,441000,Harga,1
+1363,38,Plus,89000,0,22,Manual,2260000,,0
+1364,23,Pro,149000,1,8,Otomatis,2323000,,0
+1365,42,Basic,49000,0,13,Otomatis,1399000,,0
+1366,27,Basic,49000,1,9,Otomatis,828000,,0
+1367,21,Plus,89000,1,12,Otomatis,1294000,,0
+1368,5,Plus,89000,2,12,Otomatis,682000,Jarang dipakai,1
+1369,4,Basic,49000,2,8,Manual,198000,Jarang dipakai,1
+1370,14,Basic,49000,2,12,Otomatis,453000,,0
+1371,9,Pro,149000,1,8,Manual,1047000,,0
+1372,4,Basic,49000,1,12,Otomatis,395000,,0
+1373,37,Basic,49000,1,12,Otomatis,1123000,,0
+1374,23,Basic,49000,1,12,Otomatis,800000,,0
+1375,46,Plus,89000,1,7,Manual,2903000,,0
+1376,14,Basic,49000,1,22,Otomatis,673000,,0
+1377,23,Plus,89000,2,6,Otomatis,1255000,,0
+1378,9,Plus,89000,0,14,Manual,787000,Harga,1
+1379,20,Basic,49000,1,7,Manual,810000,Harga,1
+1380,44,Pro,149000,2,12,Otomatis,4248000,,0
+1381,34,Basic,49000,0,20,Otomatis,1395000,,0
+1382,4,Basic,49000,1,11,Otomatis,492000,Harga,1
+1383,18,Basic,49000,0,14,Otomatis,754000,,0
+1384,13,Basic,49000,0,8,Otomatis,454000,,0
+1385,11,Basic,49000,2,7,Otomatis,473000,,0
+1386,8,Basic,49000,1,8,Otomatis,265000,,0
+1387,6,Basic,49000,0,8,Otomatis,275000,,0
+1388,25,Pro,149000,3,11,Manual,2680000,Harga,1
+1389,28,Basic,49000,1,5,Otomatis,911000,,0
+1390,46,Basic,49000,0,18,Manual,1451000,,0
+1391,38,Basic,49000,2,17,Manual,1288000,,0
+1392,15,Basic,49000,1,14,Otomatis,626000,Jarang dipakai,1
+1393,11,Plus,89000,0,4,Otomatis,655000,,0
+1394,21,Plus,89000,1,9,Manual,1350000,Pindah layanan,1
+1395,22,Plus,89000,0,9,Otomatis,1321000,,0
+1396,26,Plus,89000,2,15,Otomatis,1623000,,0
+1397,32,Pro,149000,2,1,Otomatis,3098000,,0
+1398,16,Plus,89000,1,12,Manual,1253000,Jarang dipakai,1
+1399,28,Pro,149000,1,13,Otomatis,2725000,,0
+1400,28,Basic,49000,0,4,Otomatis,978000,Jarang dipakai,1
+1401,21,Pro,149000,0,14,Otomatis,2302000,,0
+1402,19,Basic,49000,2,10,Otomatis,993000,Jarang dipakai,1
+1403,1,Pro,149000,3,0,Manual,548000,,0
+1404,32,Basic,49000,2,0,Manual,1105000,Jarang dipakai,1
+1405,22,Plus,89000,2,6,Manual,1476000,,0
+1406,43,Pro,149000,1,10,Otomatis,4188000,,0
+1407,11,Plus,89000,1,5,Otomatis,701000,Harga,1
+1408,13,Pro,149000,2,8,Otomatis,1300000,Pindah layanan,1
+1409,43,Plus,89000,1,9,Otomatis,2696000,,0
+1410,15,Basic,49000,1,10,Manual,520000,,0
+1411,36,Plus,89000,2,13,Otomatis,2399000,,0
+1412,24,Basic,49000,2,4,Otomatis,919000,,0
+1413,30,Plus,89000,1,9,Otomatis,1792000,,0
+1414,26,Plus,89000,3,7,Manual,1630000,,0
+1415,30,Basic,49000,2,12,Otomatis,1088000,,0
+1416,39,Pro,149000,3,0,Manual,3647000,,0
+1417,15,Pro,149000,3,0,Manual,1601000,Harga,1
+1418,23,Basic,49000,0,11,Otomatis,839000,,0
+1419,28,Pro,149000,2,2,Manual,2802000,,0
+1420,35,Plus,89000,0,8,Otomatis,2093000,,0
+1421,21,Basic,49000,2,3,Otomatis,710000,Harga,1
+1422,16,Basic,49000,1,9,Otomatis,583000,,0
+1423,40,Pro,149000,1,0,Otomatis,3889000,,0
+1424,4,Basic,49000,0,6,Otomatis,126000,Harga,1
+1425,40,Plus,89000,0,14,Otomatis,2515000,,0
+1426,41,Basic,49000,1,10,Manual,1480000,Pindah layanan,1
+1427,40,Plus,89000,0,15,Manual,2504000,,0
+1428,37,Plus,89000,0,15,Manual,2034000,,0
+1429,40,Pro,149000,0,15,Manual,3831000,,0
+1430,24,Plus,89000,0,13,Otomatis,1552000,,0
+1431,20,Basic,49000,2,1,Otomatis,515000,Pindah layanan,1
+1432,11,Basic,49000,0,16,Otomatis,447000,,0
+1433,17,Plus,89000,0,8,Otomatis,1160000,,0
+1434,38,Pro,149000,2,3,Otomatis,3285000,,0
+1435,15,Basic,49000,2,7,Otomatis,736000,Pindah layanan,1
+1436,3,Pro,149000,2,2,Manual,753000,Harga,1
+1437,22,Plus,89000,1,4,Manual,1207000,,0
+1438,23,Pro,149000,2,3,Otomatis,2287000,,0
+1439,7,Basic,49000,1,10,Otomatis,293000,,0
+1440,28,Pro,149000,1,7,Otomatis,2829000,,0
+1441,44,Basic,49000,1,11,Otomatis,1442000,,0
+1442,32,Pro,149000,1,3,Otomatis,3090000,,0
+1443,13,Basic,49000,1,16,Manual,558000,Pindah layanan,1
+1444,34,Plus,89000,1,9,Otomatis,2043000,,0
+1445,23,Basic,49000,2,11,Otomatis,778000,,0
+1446,9,Basic,49000,0,20,Manual,529000,,0
+1447,11,Plus,89000,2,13,Manual,633000,,0
+1448,44,Basic,49000,1,21,Manual,1763000,,0
+1449,3,Basic,49000,3,8,Otomatis,309000,Harga,1
+1450,34,Basic,49000,3,0,Manual,1190000,,0
+1451,8,Basic,49000,3,7,Otomatis,262000,Pindah layanan,1
+1452,7,Plus,89000,1,11,Manual,493000,Harga,1
+1453,21,Plus,89000,0,10,Otomatis,1365000,,0
+1454,8,Basic,49000,1,9,Manual,466000,,0
+1455,31,Pro,149000,2,8,Manual,3311000,,0
+1456,18,Plus,89000,0,18,Manual,1276000,,0
+1457,33,Pro,149000,3,0,Manual,3307000,,0
+1458,11,Plus,89000,1,3,Otomatis,847000,,0
+1459,13,Basic,49000,0,6,Otomatis,423000,,0
+1460,13,Basic,49000,1,11,Otomatis,272000,,0
+1461,4,Plus,89000,1,10,Otomatis,590000,Jarang dipakai,1
+1462,8,Plus,89000,0,12,Manual,778000,,0
+1463,32,Basic,49000,2,6,Otomatis,993000,,0
+1464,45,Plus,89000,1,9,Otomatis,2545000,,0
+1465,43,Plus,89000,2,8,Otomatis,2538000,,0
+1466,32,Basic,49000,0,11,Manual,944000,,0
+1467,31,Plus,89000,1,12,Otomatis,1948000,,0
+1468,24,Basic,49000,1,9,Otomatis,907000,Pindah layanan,1
+1469,25,Pro,149000,0,25,Otomatis,2738000,,0
+1470,13,Basic,49000,1,21,Otomatis,477000,Harga,1
+1471,36,Plus,89000,0,14,Manual,2238000,,0
+1472,38,Basic,49000,4,1,Otomatis,1080000,Jarang dipakai,1
+1473,39,Plus,89000,0,9,Otomatis,2180000,,0
+1474,42,Plus,89000,1,15,Otomatis,2509000,,0
+1475,8,Basic,49000,1,10,Manual,170000,Jarang dipakai,1
+1476,45,Plus,89000,1,14,Otomatis,2530000,,0
+1477,6,Basic,49000,0,19,Otomatis,247000,,0
+1478,47,Basic,49000,2,9,Manual,1582000,,0
+1479,48,Pro,149000,1,4,Otomatis,4568000,Pindah layanan,1
+1480,7,Pro,149000,3,10,Otomatis,846000,,0
+1481,21,Basic,49000,2,3,Manual,857000,,0
+1482,39,Plus,89000,3,10,Otomatis,2219000,,0
+1483,5,Basic,49000,0,11,Manual,271000,,0
+1484,11,Pro,149000,0,12,Otomatis,1237000,,0
+1485,22,Basic,49000,2,9,Manual,775000,Jarang dipakai,1
+1486,1,Basic,49000,2,10,Otomatis,303000,,0
+1487,22,Plus,89000,1,11,Otomatis,1512000,,0
+1488,19,Pro,149000,0,8,Otomatis,2155000,,0
+1489,16,Pro,149000,2,13,Otomatis,1835000,,0
+1490,40,Basic,49000,1,4,Manual,1350000,,0
+1491,22,Pro,149000,2,10,Otomatis,2247000,,0
+1492,33,Basic,49000,0,3,Otomatis,1089000,,0
+1493,21,Plus,89000,0,12,Manual,1363000,,0
+1494,23,Pro,149000,0,8,Otomatis,2311000,,0
+1495,15,Basic,49000,1,16,Manual,597000,,0
+1496,37,Basic,49000,1,21,Manual,1282000,,0
+1497,47,Basic,49000,0,14,Manual,1646000,,0
+1498,16,Basic,49000,0,9,Otomatis,734000,Harga,1
+1499,47,Basic,49000,1,10,Otomatis,1475000,,0
+1500,25,Basic,49000,4,4,Otomatis,817000,Pindah layanan,1
+1501,3,Basic,49000,0,9,Manual,416000,,0
+1502,17,Basic,49000,2,14,Manual,838000,Jarang dipakai,1
+1503,21,Pro,149000,0,11,Manual,2285000,Pindah layanan,1
+1504,45,Basic,49000,0,16,Manual,1593000,,0
+1505,14,Plus,89000,0,15,Otomatis,954000,,0
+1506,41,Plus,89000,4,2,Otomatis,2504000,,0
+1507,1,Basic,49000,1,6,Manual,163000,Jarang dipakai,1
+1508,33,Plus,89000,2,4,Manual,1795000,,0
+1509,24,Plus,89000,0,14,Otomatis,1511000,,0
+1510,14,Basic,49000,0,16,Otomatis,844000,,0
+1511,18,Plus,89000,1,10,Manual,1215000,,0
+1512,40,Basic,49000,0,19,Otomatis,1191000,,0
+1513,8,Pro,149000,2,16,Otomatis,1208000,,0
+1514,16,Basic,49000,2,4,Otomatis,517000,,0
+1515,44,Basic,49000,2,9,Otomatis,1677000,Harga,1
+1516,7,Plus,89000,1,11,Manual,785000,Harga,1
+1517,23,Plus,89000,1,2,Otomatis,1210000,,0
+1518,12,Basic,49000,1,4,Otomatis,396000,Harga,1
+1519,17,Plus,89000,2,9,Manual,1191000,Jarang dipakai,1
+1520,45,Plus,89000,0,11,Otomatis,2677000,,0
+1521,12,Plus,89000,0,13,Manual,946000,Jarang dipakai,1
+1522,4,Plus,89000,1,12,Manual,423000,,0
+1523,24,Basic,49000,1,10,Manual,836000,,0
+1524,8,Basic,49000,5,0,Manual,454000,Jarang dipakai,1
+1525,44,Basic,49000,3,5,Otomatis,1341000,,0
+1526,30,Basic,49000,1,18,Otomatis,1098000,,0
+1527,19,Plus,89000,0,15,Otomatis,1535000,,0
+1528,36,Basic,49000,2,7,Otomatis,1264000,,0
+1529,18,Basic,49000,1,11,Otomatis,749000,,0
+1530,28,Plus,89000,0,5,Otomatis,1664000,,0
+1531,8,Plus,89000,3,3,Otomatis,824000,Jarang dipakai,1
+1532,39,Basic,49000,0,14,Otomatis,1299000,,0
+1533,37,Pro,149000,1,6,Manual,3576000,,0
+1534,26,Plus,89000,1,15,Otomatis,1740000,,0
+1535,8,Plus,89000,1,2,Otomatis,620000,,0
+1536,13,Basic,49000,1,7,Manual,700000,Jarang dipakai,1
+1537,19,Basic,49000,1,21,Otomatis,963000,,0
+1538,9,Pro,149000,0,5,Otomatis,1016000,,0
+1539,23,Basic,49000,2,16,Manual,716000,Harga,1
+1540,29,Basic,49000,0,11,Otomatis,919000,,0
+1541,16,Plus,89000,0,13,Otomatis,1021000,,0
+1542,40,Basic,49000,1,13,Manual,1453000,,0
+1543,23,Pro,149000,1,11,Manual,2375000,,0
+1544,17,Basic,49000,0,4,Otomatis,502000,,0
+1545,34,Basic,49000,1,1,Otomatis,1373000,,0
+1546,15,Plus,89000,2,8,Manual,826000,Jarang dipakai,1
+1547,38,Basic,49000,2,8,Otomatis,1115000,,0
+1548,35,Plus,89000,1,9,Manual,2086000,,0
+1549,12,Plus,89000,2,9,Otomatis,617000,,0
+1550,42,Plus,89000,1,8,Otomatis,2288000,,0
+1551,4,Basic,49000,0,7,Manual,199000,Harga,1
+1552,46,Basic,49000,1,12,Otomatis,1684000,Pindah layanan,1
+1553,19,Plus,89000,2,11,Otomatis,1252000,Jarang dipakai,1
+1554,6,Basic,49000,0,14,Manual,189000,,0
+1555,10,Basic,49000,3,0,Manual,361000,Jarang dipakai,1
+1556,13,Plus,89000,1,15,Manual,1192000,,0
+1557,17,Basic,49000,2,5,Manual,701000,,0
+1558,41,Basic,49000,1,13,Otomatis,1389000,,0
+1559,17,Pro,149000,2,8,Otomatis,2031000,Harga,1
+1560,12,Plus,89000,1,7,Otomatis,798000,,0
+1561,5,Plus,89000,1,11,Otomatis,494000,Pindah layanan,1
+1562,22,Basic,49000,1,4,Manual,489000,,0
+1563,37,Plus,89000,1,13,Otomatis,2374000,,0
+1564,19,Basic,49000,1,22,Manual,872000,,0
+1565,15,Basic,49000,1,15,Manual,561000,,0
+1566,40,Pro,149000,2,12,Manual,3944000,,0
+1567,3,Basic,49000,3,7,Otomatis,238000,,0
+1568,3,Plus,89000,1,6,Otomatis,453000,,0
+1569,12,Basic,49000,2,13,Otomatis,472000,,0
+1570,4,Basic,49000,4,0,Otomatis,146000,,0
+1571,44,Pro,149000,1,10,Manual,4430000,,0
+1572,16,Basic,49000,0,6,Otomatis,443000,Jarang dipakai,1
+1573,38,Basic,49000,1,10,Otomatis,1256000,,0
+1574,4,Basic,49000,1,19,Otomatis,212000,,0
+1575,25,Pro,149000,1,11,Manual,2640000,,0
+1576,28,Basic,49000,0,9,Manual,1177000,,0
+1577,38,Pro,149000,2,12,Otomatis,3861000,Jarang dipakai,1
+1578,15,Pro,149000,1,12,Otomatis,1831000,Harga,1
+1579,48,Basic,49000,1,12,Otomatis,1464000,,0
+1580,19,Basic,49000,1,9,Otomatis,479000,,0
+1581,25,Basic,49000,1,10,Otomatis,834000,,0
+1582,43,Basic,49000,1,13,Otomatis,1544000,,0
+1583,4,Basic,49000,1,4,Otomatis,160000,,0
+1584,44,Basic,49000,0,4,Manual,1249000,,0
+1585,4,Pro,149000,0,11,Otomatis,747000,,0
+1586,43,Plus,89000,1,16,Manual,2526000,,0
+1587,43,Plus,89000,1,3,Otomatis,2228000,,0
+1588,41,Plus,89000,1,11,Otomatis,2486000,,0
+1589,35,Basic,49000,0,2,Otomatis,1048000,,0
+1590,32,Basic,49000,0,11,Otomatis,945000,,0
+1591,39,Basic,49000,1,9,Otomatis,1376000,,0
+1592,44,Plus,89000,0,14,Otomatis,2687000,,0
+1593,46,Basic,49000,2,16,Otomatis,1583000,,0
+1594,36,Basic,49000,3,7,Manual,1248000,Harga,1
+1595,1,Plus,89000,1,11,Manual,136000,,0
+1596,15,Basic,49000,2,16,Otomatis,572000,,0
+1597,37,Pro,149000,1,3,Otomatis,3677000,,0
+1598,33,Plus,89000,3,10,Manual,1681000,,0
+1599,44,Basic,49000,1,8,Otomatis,1190000,Jarang dipakai,1
+1600,36,Basic,49000,1,11,Otomatis,1320000,,0
+1601,23,Basic,49000,0,12,Otomatis,983000,,0
+1602,42,Pro,149000,1,11,Manual,4266000,,0
+1603,9,Basic,49000,1,5,Manual,276000,Harga,1
+1604,2,Basic,49000,1,13,Otomatis,442000,,0
+1605,24,Basic,49000,3,15,Manual,784000,Pindah layanan,1
+1606,40,Basic,49000,0,20,Otomatis,1349000,,0
+1607,22,Plus,89000,1,15,Otomatis,1389000,,0
+1608,43,Plus,89000,0,9,Otomatis,2503000,,0
+1609,20,Plus,89000,1,9,Otomatis,1421000,,0
+1610,5,Plus,89000,0,12,Manual,806000,,0
+1611,41,Basic,49000,0,12,Otomatis,1314000,,0
+1612,7,Basic,49000,1,24,Otomatis,475000,,0
+1613,14,Basic,49000,2,9,Manual,372000,Jarang dipakai,1
+1614,23,Pro,149000,0,17,Otomatis,2494000,,0
+1615,45,Plus,89000,1,12,Otomatis,2524000,,0
+1616,44,Plus,89000,0,16,Manual,2713000,,0
+1617,13,Basic,49000,1,9,Otomatis,471000,Pindah layanan,1
+1618,33,Basic,49000,1,12,Otomatis,1078000,,0
+1619,26,Pro,149000,0,10,Manual,2842000,,0
+1620,13,Basic,49000,1,12,Otomatis,478000,Harga,1
+1621,39,Plus,89000,2,10,Manual,2105000,,0
+1622,46,Plus,89000,0,15,Manual,2752000,,0
+1623,9,Pro,149000,1,14,Manual,1111000,Pindah layanan,1
+1624,40,Plus,89000,1,7,Otomatis,2316000,,0
+1625,25,Plus,89000,2,9,Otomatis,1615000,,0
+1626,14,Basic,49000,2,18,Otomatis,799000,Jarang dipakai,1
+1627,24,Basic,49000,2,14,Manual,1097000,,0
+1628,34,Pro,149000,1,11,Manual,3274000,,0
+1629,21,Plus,89000,0,13,Manual,1382000,,0
+1630,17,Pro,149000,5,5,Otomatis,2108000,Harga,1
+1631,6,Basic,49000,1,14,Otomatis,226000,Harga,1
+1632,28,Basic,49000,1,9,Otomatis,877000,Pindah layanan,1
+1633,20,Plus,89000,0,4,Manual,1104000,,0
+1634,25,Basic,49000,0,13,Otomatis,882000,,0
+1635,17,Basic,49000,0,17,Manual,565000,Jarang dipakai,1
+1636,10,Plus,89000,1,9,Otomatis,673000,Pindah layanan,1
+1637,25,Plus,89000,1,11,Otomatis,1398000,,0
+1638,19,Basic,49000,1,12,Manual,849000,,0
+1639,42,Pro,149000,2,9,Otomatis,4089000,Jarang dipakai,1
+1640,26,Basic,49000,1,7,Manual,1021000,Jarang dipakai,1
+1641,18,Basic,49000,0,12,Manual,809000,Harga,1
+1642,8,Plus,89000,1,8,Otomatis,606000,Jarang dipakai,1
+1643,31,Plus,89000,1,12,Manual,2065000,Jarang dipakai,1
+1644,46,Basic,49000,0,9,Otomatis,1565000,,0
+1645,23,Basic,49000,0,12,Otomatis,773000,,0
+1646,11,Pro,149000,2,11,Manual,1329000,,0
+1647,9,Basic,49000,1,9,Otomatis,530000,Harga,1
+1648,19,Plus,89000,1,3,Otomatis,1028000,Jarang dipakai,1
+1649,29,Pro,149000,2,9,Otomatis,2917000,,0
+1650,31,Plus,89000,2,0,Manual,1905000,,0
+1651,15,Basic,49000,0,14,Otomatis,581000,,0
+1652,10,Plus,89000,1,11,Otomatis,683000,Harga,1
+1653,3,Basic,49000,0,15,Otomatis,547000,,0
+1654,17,Pro,149000,2,11,Otomatis,1623000,,0
+1655,19,Plus,89000,2,2,Otomatis,1278000,Jarang dipakai,1
+1656,35,Basic,49000,1,7,Manual,1256000,,0
+1657,3,Pro,149000,2,12,Manual,739000,Harga,1
+1658,46,Plus,89000,1,5,Otomatis,2625000,,0
+1659,36,Plus,89000,1,6,Otomatis,2312000,,0
+1660,19,Basic,49000,0,15,Otomatis,699000,,0
+1661,15,Plus,89000,0,11,Manual,911000,Pindah layanan,1
+1662,44,Pro,149000,1,9,Otomatis,4206000,,0
+1663,1,Plus,89000,1,14,Manual,297000,Jarang dipakai,1
+1664,14,Plus,89000,1,8,Otomatis,966000,,0
+1665,40,Basic,49000,2,5,Manual,1510000,Harga,1
+1666,30,Basic,49000,2,2,Otomatis,748000,Pindah layanan,1
+1667,32,Basic,49000,2,6,Otomatis,1137000,,0
+1668,43,Basic,49000,0,4,Otomatis,1504000,Jarang dipakai,1
+1669,1,Basic,49000,1,21,Otomatis,108000,,0
+1670,45,Pro,149000,0,15,Manual,4402000,,0
+1671,7,Basic,49000,1,18,Otomatis,337000,,0
+1672,8,Pro,149000,2,4,Otomatis,906000,Harga,1
+1673,16,Pro,149000,0,15,Manual,2110000,,0
+1674,34,Plus,89000,1,10,Manual,1802000,,0
+1675,36,Basic,49000,2,5,Manual,1261000,,0
+1676,47,Basic,49000,0,7,Otomatis,1511000,,0
+1677,32,Plus,89000,3,7,Otomatis,1853000,,0
+1678,19,Basic,49000,1,10,Manual,836000,Pindah layanan,1
+1679,38,Plus,89000,0,8,Otomatis,2256000,,0
+1680,15,Basic,49000,1,21,Manual,880000,,0
+1681,25,Plus,89000,1,8,Otomatis,1693000,,0
+1682,4,Basic,49000,3,9,Otomatis,258000,Harga,1
+1683,12,Basic,49000,2,0,Otomatis,458000,,0
+1684,36,Basic,49000,3,11,Otomatis,1255000,Pindah layanan,1
+1685,24,Pro,149000,1,1,Otomatis,2193000,,0
+1686,42,Plus,89000,1,11,Otomatis,2570000,,0
+1687,12,Plus,89000,1,6,Manual,848000,Harga,1
+1688,46,Plus,89000,0,11,Otomatis,2644000,,0
+1689,7,Basic,49000,1,5,Otomatis,487000,Jarang dipakai,1
+1690,8,Basic,49000,3,4,Otomatis,476000,,0
+1691,15,Basic,49000,1,9,Manual,651000,,0
+1692,1,Basic,49000,1,12,Manual,295000,,0
+1693,48,Plus,89000,0,12,Manual,2813000,,0
+1694,42,Basic,49000,1,3,Otomatis,1389000,,0
+1695,8,Plus,89000,3,11,Manual,868000,,0
+1696,44,Basic,49000,1,9,Otomatis,1540000,,0
+1697,7,Basic,49000,0,11,Otomatis,361000,,0
+1698,27,Pro,149000,3,10,Otomatis,2883000,,0
+1699,41,Basic,49000,0,11,Otomatis,1396000,,0
+1700,28,Plus,89000,2,11,Manual,1724000,Jarang dipakai,1
+1701,43,Plus,89000,2,0,Otomatis,2456000,,0
+1702,34,Basic,49000,1,7,Manual,1247000,,0
+1703,48,Plus,89000,0,17,Manual,2925000,,0
+1704,12,Basic,49000,1,3,Otomatis,512000,,0
+1705,2,Plus,89000,0,17,Otomatis,469000,,0
+1706,3,Plus,89000,1,7,Manual,356000,,0
+1707,14,Basic,49000,1,14,Otomatis,582000,,0
+1708,24,Pro,149000,1,11,Otomatis,2377000,,0
+1709,28,Pro,149000,0,14,Otomatis,3242000,,0
+1710,32,Basic,49000,4,6,Otomatis,1066000,,0
+1711,20,Plus,89000,2,8,Manual,1367000,Pindah layanan,1
+1712,42,Plus,89000,0,17,Manual,2495000,,0
+1713,12,Pro,149000,0,14,Otomatis,1451000,,0
+1714,17,Plus,89000,1,9,Manual,910000,,0
+1715,32,Basic,49000,1,6,Manual,1132000,,0
+1716,37,Basic,49000,1,15,Manual,1403000,,0
+1717,28,Plus,89000,2,8,Otomatis,1830000,,0
+1718,34,Pro,149000,1,6,Otomatis,3537000,,0
+1719,4,Pro,149000,0,20,Manual,896000,,0
+1720,40,Basic,49000,0,12,Otomatis,1370000,Pindah layanan,1
+1721,47,Plus,89000,1,10,Manual,2678000,,0
+1722,34,Plus,89000,1,12,Manual,2111000,,0
+1723,18,Basic,49000,2,15,Otomatis,853000,,0
+1724,39,Basic,49000,0,8,Otomatis,1602000,Harga,1
+1725,46,Pro,149000,2,1,Otomatis,4331000,Harga,1
+1726,6,Basic,49000,2,8,Otomatis,363000,Harga,1
+1727,43,Plus,89000,4,6,Manual,2616000,Pindah layanan,1
+1728,4,Plus,89000,3,5,Otomatis,274000,,0
+1729,7,Plus,89000,3,7,Otomatis,562000,,0
+1730,3,Basic,49000,0,15,Otomatis,416000,,0
+1731,19,Basic,49000,1,10,Manual,784000,,0
+1732,28,Basic,49000,0,17,Manual,1087000,,0
+1733,22,Basic,49000,1,8,Manual,891000,,0
+1734,11,Pro,149000,0,14,Manual,1358000,,0
+1735,42,Basic,49000,0,9,Otomatis,1375000,,0
+1736,25,Plus,89000,0,12,Otomatis,1572000,,0
+1737,38,Plus,89000,1,6,Manual,2209000,,0
+1738,7,Basic,49000,2,13,Otomatis,488000,,0
+1739,15,Basic,49000,1,2,Otomatis,441000,,0
+1740,40,Plus,89000,2,6,Manual,2481000,,0
+1741,37,Pro,149000,2,6,Otomatis,3633000,,0
+1742,5,Plus,89000,1,7,Otomatis,483000,,0
+1743,39,Pro,149000,1,10,Manual,3781000,,0
+1744,13,Plus,89000,0,10,Otomatis,913000,,0
+1745,13,Pro,149000,0,6,Otomatis,1365000,,0
+1746,42,Plus,89000,0,6,Manual,2265000,,0
+1747,20,Plus,89000,1,10,Otomatis,1259000,,0
+1748,18,Pro,149000,2,10,Otomatis,1943000,,0
+1749,46,Basic,49000,0,3,Otomatis,1363000,Harga,1
+1750,15,Basic,49000,0,7,Otomatis,554000,Jarang dipakai,1
+1751,29,Basic,49000,0,19,Manual,1130000,,0
+1752,36,Plus,89000,1,6,Manual,2201000,,0
+1753,43,Plus,89000,0,12,Otomatis,2500000,,0
+1754,24,Plus,89000,0,13,Manual,1573000,,0
+1755,13,Plus,89000,2,6,Otomatis,978000,,0
+1756,35,Plus,89000,2,3,Otomatis,2049000,,0
+1757,13,Pro,149000,3,8,Manual,1368000,Harga,1
+1758,19,Basic,49000,1,7,Manual,512000,,0
+1759,8,Basic,49000,1,12,Otomatis,585000,,0
+1760,32,Basic,49000,0,8,Otomatis,1040000,,0
+1761,28,Basic,49000,1,8,Otomatis,1072000,,0
+1762,11,Pro,149000,0,14,Otomatis,1131000,,0
+1763,48,Basic,49000,1,5,Manual,1419000,,0
+1764,16,Basic,49000,2,18,Manual,448000,,0
+1765,40,Plus,89000,1,7,Otomatis,2417000,,0
+1766,25,Plus,89000,1,10,Otomatis,1617000,,0
+1767,19,Basic,49000,1,7,Manual,517000,,0
+1768,1,Basic,49000,0,26,Otomatis,261000,,0
+1769,28,Basic,49000,2,10,Manual,1136000,Pindah layanan,1
+1770,38,Basic,49000,1,9,Otomatis,1272000,,0
+1771,26,Basic,49000,0,7,Manual,1112000,Pindah layanan,1
+1772,8,Basic,49000,3,2,Manual,362000,Jarang dipakai,1
+1773,17,Basic,49000,0,9,Otomatis,527000,,0
+1774,45,Plus,89000,3,12,Otomatis,2677000,Harga,1
+1775,27,Plus,89000,1,8,Otomatis,1342000,,0
+1776,23,Pro,149000,1,12,Manual,2199000,,0
+1777,48,Pro,149000,1,11,Otomatis,4790000,,0
+1778,43,Plus,89000,2,8,Otomatis,2663000,,0
+1779,16,Basic,49000,4,9,Otomatis,794000,,0
+1780,38,Plus,89000,0,16,Otomatis,2434000,,0
+1781,4,Plus,89000,2,12,Otomatis,534000,,0
+1782,23,Basic,49000,1,15,Otomatis,850000,,0
+1783,11,Plus,89000,3,2,Manual,781000,Harga,1
+1784,20,Plus,89000,4,10,Manual,1413000,Harga,1
+1785,11,Basic,49000,1,9,Manual,483000,,0
+1786,29,Plus,89000,0,9,Otomatis,1670000,,0
+1787,15,Basic,49000,1,17,Otomatis,541000,,0
+1788,32,Plus,89000,0,7,Manual,1815000,,0
+1789,14,Plus,89000,1,17,Otomatis,1190000,,0
+1790,44,Plus,89000,1,14,Otomatis,2735000,,0
+1791,28,Plus,89000,0,10,Otomatis,1745000,,0
+1792,25,Basic,49000,2,14,Otomatis,845000,,0
+1793,46,Basic,49000,0,18,Manual,1756000,Jarang dipakai,1
+1794,22,Basic,49000,2,11,Manual,647000,Jarang dipakai,1
+1795,31,Pro,149000,0,17,Otomatis,3229000,,0
+1796,9,Plus,89000,0,10,Otomatis,828000,,0
+1797,32,Basic,49000,1,12,Otomatis,1215000,,0
+1798,40,Basic,49000,1,7,Otomatis,1454000,,0
+1799,9,Pro,149000,2,10,Otomatis,1143000,,0
+1800,16,Basic,49000,1,5,Manual,663000,,0
+1801,34,Basic,49000,2,5,Manual,998000,,0
+1802,31,Basic,49000,2,4,Otomatis,1065000,Harga,1
+1803,25,Plus,89000,0,9,Manual,1593000,,0
+1804,18,Basic,49000,1,5,Manual,618000,,0
+1805,40,Basic,49000,0,4,Otomatis,1251000,,0
+1806,26,Plus,89000,1,13,Otomatis,1813000,,0
+1807,22,Basic,49000,1,12,Otomatis,605000,,0
+1808,33,Plus,89000,0,11,Manual,2188000,,0
+1809,31,Plus,89000,3,8,Otomatis,1630000,,0
+1810,15,Basic,49000,0,3,Manual,507000,,0
+1811,32,Pro,149000,1,14,Otomatis,3123000,,0
+1812,9,Basic,49000,2,11,Otomatis,403000,,0
+1813,13,Basic,49000,2,2,Otomatis,547000,,0
+1814,10,Basic,49000,2,5,Otomatis,244000,Harga,1
+1815,10,Pro,149000,0,15,Manual,1494000,Jarang dipakai,1
+1816,36,Basic,49000,4,9,Otomatis,1053000,,0
+1817,17,Plus,89000,0,13,Manual,1208000,,0
+1818,29,Basic,49000,1,13,Otomatis,1157000,Jarang dipakai,1
+1819,2,Pro,149000,0,12,Otomatis,631000,,0
+1820,34,Basic,49000,0,8,Otomatis,1197000,,0
+1821,14,Plus,89000,1,5,Manual,974000,,0
+1822,37,Pro,149000,3,1,Otomatis,3569000,Harga,1
+1823,25,Basic,49000,1,12,Manual,868000,,0
+1824,24,Basic,49000,0,4,Otomatis,795000,Jarang dipakai,1
+1825,18,Basic,49000,0,15,Otomatis,582000,,0
+1826,26,Basic,49000,1,25,Manual,939000,,0
+1827,43,Pro,149000,1,7,Manual,4211000,,0
+1828,10,Plus,89000,0,11,Otomatis,1044000,Harga,1
+1829,12,Basic,49000,3,7,Otomatis,469000,Pindah layanan,1
+1830,32,Basic,49000,2,0,Manual,1108000,,0
+1831,4,Plus,89000,1,12,Otomatis,216000,,0
+1832,3,Plus,89000,4,5,Manual,247000,,0
+1833,14,Basic,49000,0,10,Manual,515000,Pindah layanan,1
+1834,26,Plus,89000,0,6,Otomatis,1744000,,0
+1835,19,Basic,49000,2,7,Manual,673000,,0
+1836,42,Basic,49000,2,2,Otomatis,1211000,,0
+1837,14,Basic,49000,1,8,Manual,522000,Jarang dipakai,1
+1838,1,Basic,49000,2,6,Manual,180000,Pindah layanan,1
+1839,37,Pro,149000,0,13,Manual,3537000,,0
+1840,30,Plus,89000,2,8,Otomatis,1616000,,0
+1841,19,Plus,89000,0,11,Otomatis,1326000,,0
+1842,15,Pro,149000,2,6,Otomatis,1713000,Harga,1
+1843,42,Plus,89000,2,7,Manual,2359000,,0
+1844,37,Basic,49000,1,8,Otomatis,1177000,,0
+1845,4,Plus,89000,2,16,Otomatis,569000,Pindah layanan,1
+1846,11,Plus,89000,0,6,Otomatis,893000,,0
+1847,43,Basic,49000,2,7,Otomatis,1334000,Pindah layanan,1
+1848,11,Basic,49000,0,8,Otomatis,398000,,0
+1849,39,Basic,49000,2,10,Otomatis,1187000,,0
+1850,14,Plus,89000,0,10,Manual,885000,,0
+1851,32,Basic,49000,4,0,Otomatis,830000,,0
+1852,13,Plus,89000,0,12,Manual,883000,,0
+1853,16,Basic,49000,2,7,Manual,561000,,0
+1854,46,Basic,49000,0,13,Otomatis,1647000,,0
+1855,32,Basic,49000,0,10,Manual,721000,Jarang dipakai,1
+1856,1,Plus,89000,2,9,Otomatis,345000,,0
+1857,2,Pro,149000,0,9,Manual,665000,,0
+1858,30,Pro,149000,0,18,Otomatis,3141000,,0
+1859,22,Pro,149000,1,9,Otomatis,2115000,,0
+1860,43,Plus,89000,0,12,Manual,2330000,,0
+1861,46,Plus,89000,2,1,Otomatis,2554000,,0
+1862,35,Basic,49000,0,17,Otomatis,1202000,,0
+1863,40,Plus,89000,1,10,Manual,2288000,,0
+1864,36,Basic,49000,1,9,Otomatis,1241000,,0
+1865,34,Basic,49000,0,10,Manual,1184000,,0
+1866,7,Basic,49000,1,1,Otomatis,299000,Jarang dipakai,1
+1867,13,Plus,89000,3,13,Otomatis,799000,Pindah layanan,1
+1868,23,Basic,49000,3,8,Otomatis,730000,Pindah layanan,1
+1869,22,Basic,49000,5,4,Otomatis,630000,Pindah layanan,1
+1870,36,Plus,89000,2,4,Manual,2020000,Jarang dipakai,1
+1871,39,Basic,49000,1,14,Otomatis,1311000,,0
+1872,15,Basic,49000,0,10,Otomatis,710000,Pindah layanan,1
+1873,23,Basic,49000,2,5,Manual,871000,Harga,1
+1874,27,Plus,89000,3,11,Manual,1703000,Pindah layanan,1
+1875,41,Basic,49000,1,4,Manual,1173000,,0
+1876,15,Plus,89000,2,11,Otomatis,977000,,0
+1877,34,Basic,49000,0,21,Otomatis,1224000,,0
+1878,17,Basic,49000,3,5,Otomatis,544000,Jarang dipakai,1
+1879,37,Pro,149000,6,2,Otomatis,3516000,Harga,1
+1880,47,Basic,49000,1,3,Otomatis,1579000,,0
+1881,37,Basic,49000,2,10,Otomatis,1387000,,0
+1882,1,Basic,49000,2,5,Otomatis,49000,,0
+1883,47,Basic,49000,1,12,Otomatis,1693000,,0
+1884,25,Pro,149000,3,3,Otomatis,2547000,Pindah layanan,1
+1885,23,Basic,49000,2,12,Otomatis,626000,,0
+1886,28,Pro,149000,1,17,Manual,3021000,,0
+1887,36,Plus,89000,1,9,Otomatis,2339000,,0
+1888,11,Plus,89000,1,11,Otomatis,812000,,0
+1889,4,Plus,89000,0,10,Otomatis,463000,,0
+1890,47,Plus,89000,2,0,Manual,2710000,,0
+1891,11,Plus,89000,1,7,Manual,886000,,0
+1892,1,Basic,49000,3,6,Otomatis,20000,Harga,1
+1893,47,Plus,89000,0,8,Otomatis,2628000,,0
+1894,35,Basic,49000,1,9,Otomatis,1232000,Jarang dipakai,1
+1895,10,Basic,49000,0,13,Otomatis,466000,Jarang dipakai,1
+1896,9,Basic,49000,0,6,Otomatis,577000,,0
+1897,28,Plus,89000,2,4,Otomatis,1853000,,0
+1898,43,Basic,49000,2,9,Otomatis,1478000,Harga,1
+1899,36,Plus,89000,3,14,Otomatis,2112000,,0
+1900,10,Basic,49000,1,4,Manual,358000,Jarang dipakai,1
+1901,11,Plus,89000,1,9,Otomatis,617000,,0
+1902,46,Basic,49000,4,0,Otomatis,1608000,Pindah layanan,1
+1903,6,Basic,49000,3,0,Manual,29000,Pindah layanan,1
+1904,24,Basic,49000,0,4,Manual,579000,,0
+1905,4,Basic,49000,1,7,Otomatis,374000,Jarang dipakai,1
+1906,9,Basic,49000,1,6,Otomatis,272000,,0
+1907,13,Basic,49000,0,9,Otomatis,436000,Jarang dipakai,1
+1908,43,Plus,89000,1,11,Manual,2638000,,0
+1909,35,Basic,49000,1,8,Otomatis,1159000,,0
+1910,15,Basic,49000,0,11,Manual,787000,,0
+1911,45,Pro,149000,0,9,Otomatis,4263000,,0
+1912,19,Pro,149000,1,13,Otomatis,1990000,,0
+1913,42,Basic,49000,1,6,Manual,1254000,,0
+1914,17,Basic,49000,1,11,Manual,675000,Harga,1
+1915,30,Plus,89000,0,7,Otomatis,1923000,,0
+1916,34,Basic,49000,1,11,Otomatis,1267000,,0
+1917,24,Pro,149000,1,8,Otomatis,2746000,Jarang dipakai,1
+1918,37,Basic,49000,2,11,Otomatis,1422000,,0
+1919,17,Pro,149000,0,8,Otomatis,1789000,,0
+1920,37,Basic,49000,2,1,Otomatis,1146000,,0
+1921,28,Plus,89000,0,16,Manual,1846000,,0
+1922,47,Plus,89000,2,5,Otomatis,2869000,,0
+1923,28,Basic,49000,4,1,Otomatis,1009000,Jarang dipakai,1
+1924,45,Basic,49000,1,17,Otomatis,1608000,,0
+1925,1,Basic,49000,0,10,Manual,396000,,0
+1926,35,Basic,49000,2,5,Otomatis,1125000,Harga,1
+1927,20,Plus,89000,1,13,Otomatis,1323000,,0
+1928,24,Plus,89000,0,12,Otomatis,1689000,,0
+1929,16,Basic,49000,1,13,Otomatis,489000,,0
+1930,28,Plus,89000,1,11,Otomatis,1562000,,0
+1931,19,Basic,49000,1,3,Manual,615000,,0
+1932,24,Basic,49000,2,13,Otomatis,891000,,0
+1933,42,Basic,49000,2,20,Otomatis,1466000,,0
+1934,5,Basic,49000,1,7,Otomatis,512000,,0
+1935,19,Plus,89000,1,9,Manual,1295000,,0
+1936,41,Basic,49000,0,19,Manual,1161000,,0
+1937,28,Basic,49000,2,12,Manual,1187000,,0
+1938,18,Basic,49000,0,5,Manual,824000,,0
+1939,21,Basic,49000,1,8,Otomatis,918000,,0
+1940,46,Plus,89000,0,17,Manual,2852000,,0
+1941,42,Basic,49000,0,18,Otomatis,1267000,,0
+1942,32,Basic,49000,1,9,Otomatis,894000,,0
+1943,26,Plus,89000,1,12,Otomatis,1882000,,0
+1944,37,Plus,89000,1,17,Otomatis,2441000,,0
+1945,3,Basic,49000,2,9,Manual,96000,Jarang dipakai,1
+1946,21,Basic,49000,0,19,Otomatis,851000,Pindah layanan,1
+1947,43,Basic,49000,2,13,Otomatis,1392000,,0
+1948,3,Basic,49000,0,8,Manual,433000,,0
+1949,37,Pro,149000,3,5,Otomatis,3385000,Pindah layanan,1
+1950,41,Plus,89000,0,13,Otomatis,2607000,,0
+1951,48,Pro,149000,3,9,Otomatis,4617000,,0
+1952,25,Plus,89000,0,18,Otomatis,1642000,,0
+1953,34,Basic,49000,0,5,Otomatis,1169000,,0
+1954,9,Basic,49000,2,8,Otomatis,335000,Harga,1
+1955,22,Plus,89000,1,6,Manual,1428000,,0
+1956,46,Plus,89000,2,4,Manual,2370000,,0
+1957,36,Basic,49000,1,5,Manual,1205000,,0
+1958,7,Basic,49000,2,7,Otomatis,368000,Jarang dipakai,1
+1959,28,Pro,149000,1,9,Otomatis,2973000,,0
+1960,11,Pro,149000,1,17,Manual,1387000,,0
+1961,14,Plus,89000,0,15,Otomatis,1323000,,0
+1962,9,Plus,89000,1,13,Otomatis,895000,,0
+1963,36,Plus,89000,1,14,Manual,2383000,,0
+1964,41,Pro,149000,1,10,Manual,4119000,Pindah layanan,1
+1965,43,Basic,49000,0,16,Otomatis,1603000,,0
+1966,4,Basic,49000,0,12,Manual,344000,,0
+1967,35,Plus,89000,1,6,Otomatis,2426000,Harga,1
+1968,36,Basic,49000,2,12,Manual,998000,,0
+1969,4,Basic,49000,0,11,Otomatis,475000,,0
+1970,41,Basic,49000,0,11,Otomatis,1412000,,0
+1971,28,Plus,89000,0,15,Manual,1789000,,0
+1972,36,Basic,49000,1,9,Otomatis,1051000,,0
+1973,41,Basic,49000,1,9,Otomatis,1293000,,0
+1974,14,Plus,89000,0,9,Otomatis,932000,,0
+1975,15,Plus,89000,0,10,Manual,1242000,,0
+1976,3,Basic,49000,1,15,Otomatis,404000,,0
+1977,29,Plus,89000,1,7,Otomatis,1860000,,0
+1978,32,Basic,49000,1,7,Otomatis,1077000,,0
+1979,46,Plus,89000,1,10,Otomatis,2790000,,0
+1980,44,Basic,49000,1,17,Manual,1619000,,0
+1981,48,Plus,89000,1,8,Manual,2815000,,0
+1982,38,Basic,49000,3,16,Manual,1276000,,0
+1983,14,Pro,149000,3,10,Otomatis,1600000,,0
+1984,26,Basic,49000,0,8,Otomatis,907000,,0
+1985,12,Basic,49000,1,5,Manual,810000,,0
+1986,10,Plus,89000,2,11,Otomatis,676000,Jarang dipakai,1
+1987,5,Plus,89000,0,19,Manual,753000,,0
+1988,27,Basic,49000,1,12,Otomatis,889000,,0
+1989,6,Plus,89000,1,17,Manual,651000,,0
+1990,46,Plus,89000,1,6,Manual,2705000,Pindah layanan,1
+1991,45,Plus,89000,0,10,Otomatis,2503000,Pindah layanan,1
+1992,10,Basic,49000,2,11,Otomatis,386000,,0
+1993,12,Basic,49000,1,20,Otomatis,619000,,0
+1994,8,Plus,89000,3,2,Otomatis,667000,,0
+1995,30,Pro,149000,0,10,Otomatis,2931000,,0
+1996,41,Basic,49000,1,6,Manual,1338000,,0
+1997,37,Pro,149000,1,14,Otomatis,3690000,,0
+1998,10,Pro,149000,1,6,Manual,1252000,Jarang dipakai,1
+1999,41,Basic,49000,2,2,Otomatis,1354000,,0
+2000,41,Plus,89000,1,9,Otomatis,2552000,,0

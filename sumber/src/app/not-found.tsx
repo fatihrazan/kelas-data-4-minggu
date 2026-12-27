@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function N() { return <div className="mx-auto max-w-xl px-6 py-24"><h1 className="text-4xl text-lav2">Halaman ini tidak ada</h1><p className="mt-3 text-redup">Alamatnya mungkin berubah sejak situs diperbarui.</p><Link href="/" className="mt-6 inline-block text-lav underline">Kembali ke peta</Link></div>; }
