@@ -1,6 +1,6 @@
-:HL["/kelas-data-4-minggu/_next/static/chunks/2xhncynjhp66u.css","style"]
+:HL["/kelas-data-4-minggu/_next/static/chunks/3ocmx_9v6hpld.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"p","t":"d","k":"6","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"proyek","h":262240,"c":"$Q2"}]]
-0:{"b":"GN-jkpj7-8HC_qAy6gOf_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"g1dYHNc0PNBQPw9qN0U7m","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

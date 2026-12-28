@@ -10,7 +10,7 @@ Versi pertama (4 minggu): https://fatihrazan.github.io/kelas-data-4-minggu/lama/
 | Folder | Isi |
 | --- | --- |
 | `sumber/` | Kode Next.js dan isi pelajaran. Ubah di sini |
-| `sumber/isi/` | Materi dan soal: `p1.mjs` sampai `p7.mjs`, `studio.mjs`, `ujian.mjs`, `proyek.mjs` |
+| `sumber/isi/` | Materi dan soal: `p1.mjs` sampai `p7.mjs`, `latihan.mjs`, `studio.mjs`, `ujian.mjs`, `proyek.mjs` |
 | `py/` | Python untuk browser (Pyodide 0.28.3, pandas, matplotlib, scipy, scikit-learn, Beautiful Soup) |
 | `sql/` | DuckDB-Wasm 1.33.1-dev57.0, disalin dari paket npm |
 | `konfigurasi.json` | Alamat Supabase untuk sinkronisasi. Hanya Project URL dan publishable key |

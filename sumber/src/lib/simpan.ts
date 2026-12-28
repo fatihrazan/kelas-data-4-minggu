@@ -55,6 +55,7 @@ export const daftarSalah = (): Salah[] => semua().filter(([k]) => k.startsWith('
 export const jatuhTempo = () => daftarSalah().filter(s => !s.tuntas && s.tempo <= hariIni()).sort((a, b) => a.tempo.localeCompare(b.tempo));
 /* ---------- Kemajuan ---------- */
 export const sesiSelesai = (id: string, n: number) => { const j = ambil('sesi/' + id)?.j || {}; let k = 0; for (let i = 0; i < n; i++) if (j[i]?.ok || j[i]?.kunci) k++; return { k, n, beres: k >= n }; };
+export const latihanSelesai = (id: string, n: number) => { const j = ambil('sesi/' + id)?.j || {}; let k = 0; for (let i = 0; i < n; i++) if (j[100 + i]?.ok || j[100 + i]?.kunci) k++; return k; };
 export const studioSelesai = (m: number) => !!ambil('studio/' + m)?.versi?.length;
 export const ujianSelesai = (m: number) => !!ambil('ujian/' + m)?.riwayat?.length;
 export const revisiSelesai = (m: number) => !!ambil('revisi/' + m)?.selesai;

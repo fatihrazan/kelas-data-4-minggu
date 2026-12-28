@@ -239,7 +239,7 @@ export function acak(isi: Isi, benih = 7): Isi {
   const o = { ...isi }, baris = Array.from({ length: 40 }, (_, i) => i + 2);
   let s = benih; const r = () => (s = (s * 1103515245 + 12345) % 2147483648) / 2147483648;
   const urut = baris.map(b => [r(), b] as const).sort((p, q) => p[0] - q[0]).map(x => x[1]);
-  baris.forEach((b, i) => { const d = urut[Math.floor(i * .6)]; for (const k of 'BDEFHI') if (isi[k + d] !== undefined) o[k + b] = isi[k + d]; if (isi['G' + b] !== undefined) o['G' + b] = String(1 + Math.floor(r() * 5)); if (isi['C' + b] !== undefined) o['C' + b] = String(7 + Math.floor(r() * 15)); });
+  baris.forEach((b, i) => { const d = urut[Math.floor(i * .6)]; for (const k of 'BDEFHI') if (isi[k + d] !== undefined) o[k + b] = isi[k + d]; if (isi['H' + d] !== undefined) o['H' + b] = String(+isi['H' + d] + 500 * Math.floor(r() * 9)); if (isi['B' + d]) o['B' + b] = iso(seri(+isi['B' + d].slice(0, 4), +isi['B' + d].slice(5, 7), +isi['B' + d].slice(8, 10)) + Math.floor(r() * 80)); if (isi['G' + b] !== undefined) o['G' + b] = String(1 + Math.floor(r() * 5)); if (isi['C' + b] !== undefined) o['C' + b] = String(7 + Math.floor(r() * 15)); });
   for (let b = 2; b < 8; b++) for (const k of 'LM') if (isi[k + b] && !isi[k + b].startsWith('=')) o[k + b] = String(+isi[k + b] + 500 * b);
   if (isi.P1) o.P1 = '  kALIURANG   '; if (isi.P3 === 'Rp24.500') o.P3 = 'Rp31.250';
   return o;

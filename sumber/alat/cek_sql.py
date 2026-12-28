@@ -16,7 +16,9 @@ for s in json.load(open(AKAR+'/.uji/sesi.json')):
     for i,q in enumerate(s['soal']):
         if q['t']!='sql':continue
         for k,x in (('',q),('v',q.get('v') or {})):
-            if not x:print('tanpa v',s['m'],s['h'],i);continue
+            if not x:
+                if not q.get('lat'):print('tanpa v',s['m'],s['h'],i)
+                continue
             h,f=j(x['sol'],(s['m'],s['h'],i,k));print(f"  {s['m']}.{s['h']}.{i+1}{k}",len(f),f[:3])
             for p in q['salah']:
                 try:

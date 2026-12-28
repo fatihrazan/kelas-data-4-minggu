@@ -13,8 +13,12 @@ export type Salah = [string | number, Jenis, string];
 export type Versi = { q: string; s?: string; sol?: string; cek?: string; sel?: string; kunci?: any; isi?: Record<string, string>; urut?: number };
 export type Soal = { t: 'sheet' | 'pivot' | 'sql' | 'py' | 'pil' | 'kasus' | 'tulis' | 'ketik' | 'isi'; q: string; sel?: string; sol?: string; s?: string; h?: string; salah?: Salah[]; v?: Versi; urut?: number; cek?: string; kunci?: any; isi?: Record<string, string>; o?: string[]; a?: any; e?: string; k?: (string | null)[]; d?: [string, number, string][]; rubrik?: string[]; c?: string; img?: string; alt?: string; tol?: number; satuan?: string; teks?: number };
 export type Materi = { j: string; t: string; k?: string; b?: string; hasil?: { teks?: string; gbr?: string[]; kolom?: string[]; baris?: any[][]; n?: number } };
-export type Sesi = { id: string; p: number; m: number; h: number; judul: string; alat: 'sheet' | 'pivot' | 'sql' | 'py' | 'luar'; app?: string; data: string[]; unduh?: string[]; siap?: string; catat: string; sumber: [string, string][]; pesan: string; materi: Materi[]; soal: Soal[]; olist?: number; tanya?: [string, string][] };
+export type Sesi = { id: string; p: number; m: number; h: number; judul: string; alat: 'sheet' | 'pivot' | 'sql' | 'py' | 'luar'; app?: string; data: string[]; unduh?: string[]; siap?: string; catat: string; sumber: [string, string][]; pesan: string; materi: Materi[]; soal: Soal[]; latihan: Soal[]; olist?: number; tanya?: [string, string][] };
 export type SoalUjian = { id: string; q: string; t: 'angka' | 'teks' | 'pil'; cara: string; tol?: number; o?: string[]; a?: number };
 export type Ujian = { m: number; judul: string; ds: string; url: string; berkas: string[]; wajib: string[]; alat: string; sql?: number; cerita: string; kunci: string; soal: SoalUjian[]; uraian: string; rubrik: string[] };
+/** Latihan tambahan memakai nomor 100 ke atas, supaya nomor soal utama tidak pernah bergeser. */
+export const LAT = 100;
+export const soalKe = (s: Sesi, i: number): Soal | undefined => i >= LAT ? s.latihan[i - LAT] : s.soal[i];
+export const namaSoal = (i: number) => i >= LAT ? `latihan ${i - LAT + 1}` : `soal ${i + 1}`;
 /** Hasil memeriksa satu jawaban. */
 export type Nilai = { ok: boolean; pesan: string; jenis?: Jenis };
